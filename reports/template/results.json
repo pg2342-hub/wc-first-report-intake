@@ -26,7 +26,7 @@
     ],
     "total_cost_usd": 0.0,
     "total_judge_cost_usd": 0.0,
-    "mean_latency_s": 0.00972
+    "mean_latency_s": 0.014914
   },
   "gate_result": {
     "decision": "no-go",
@@ -205,7 +205,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0126,
+          "latency_s": 0.023,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -321,7 +321,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0114,
+          "latency_s": 0.0187,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -437,7 +437,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.011,
+          "latency_s": 0.0186,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -560,7 +560,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0123,
+          "latency_s": 0.0216,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -676,7 +676,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0116,
+          "latency_s": 0.0251,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -792,7 +792,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0116,
+          "latency_s": 0.0187,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -915,7 +915,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0116,
+          "latency_s": 0.0194,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -1031,7 +1031,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0111,
+          "latency_s": 0.0184,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -1147,7 +1147,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0109,
+          "latency_s": 0.0187,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -1270,7 +1270,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0118,
+          "latency_s": 0.0183,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -1386,7 +1386,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0152,
+          "latency_s": 0.0185,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -1502,7 +1502,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0116,
+          "latency_s": 0.0185,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -1625,7 +1625,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0087,
+          "latency_s": 0.0146,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -1741,7 +1741,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0125,
+          "latency_s": 0.0147,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -1857,7 +1857,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0087,
+          "latency_s": 0.0147,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -1980,7 +1980,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0119,
+          "latency_s": 0.0185,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -2096,7 +2096,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0164,
+          "latency_s": 0.019,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -2212,7 +2212,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0115,
+          "latency_s": 0.0185,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -2335,7 +2335,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0119,
+          "latency_s": 0.0186,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -2451,7 +2451,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0157,
+          "latency_s": 0.0183,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -2567,7 +2567,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0113,
+          "latency_s": 0.0187,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -2690,7 +2690,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0114,
+          "latency_s": 0.0188,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -2806,7 +2806,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0162,
+          "latency_s": 0.0185,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -2922,7 +2922,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0115,
+          "latency_s": 0.019,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -3045,7 +3045,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0118,
+          "latency_s": 0.0185,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -3161,7 +3161,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0159,
+          "latency_s": 0.0187,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -3277,7 +3277,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.011,
+          "latency_s": 0.0219,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -3400,7 +3400,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0114,
+          "latency_s": 0.0184,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -3516,7 +3516,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0163,
+          "latency_s": 0.0189,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -3632,7 +3632,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0115,
+          "latency_s": 0.0186,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -4258,7 +4258,7 @@
             "dates"
           ],
           "error": "",
-          "latency_s": 0.0,
+          "latency_s": 0.0001,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -4461,7 +4461,7 @@
             "dates"
           ],
           "error": "",
-          "latency_s": 0.0,
+          "latency_s": 0.0001,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -4559,7 +4559,7 @@
             "dates"
           ],
           "error": "",
-          "latency_s": 0.0,
+          "latency_s": 0.0001,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -4661,7 +4661,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0117,
+          "latency_s": 0.0183,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -4777,7 +4777,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0158,
+          "latency_s": 0.0185,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -4893,7 +4893,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0116,
+          "latency_s": 0.0184,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -5320,7 +5320,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0116,
+          "latency_s": 0.0187,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -5442,7 +5442,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0161,
+          "latency_s": 0.0183,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -5564,7 +5564,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0117,
+          "latency_s": 0.0189,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -5693,7 +5693,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0087,
+          "latency_s": 0.0145,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -5815,7 +5815,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0124,
+          "latency_s": 0.0144,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -5937,7 +5937,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0087,
+          "latency_s": 0.0143,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -6066,7 +6066,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0113,
+          "latency_s": 0.0184,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -6188,7 +6188,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0163,
+          "latency_s": 0.0188,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -6310,7 +6310,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0114,
+          "latency_s": 0.0182,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -6439,7 +6439,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0036,
+          "latency_s": 0.0057,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -6537,7 +6537,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0048,
+          "latency_s": 0.0057,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -6635,7 +6635,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0033,
+          "latency_s": 0.0067,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -6744,7 +6744,7 @@
             "reasons"
           ],
           "error": "",
-          "latency_s": 0.0118,
+          "latency_s": 0.0189,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -6864,7 +6864,7 @@
             "reasons"
           ],
           "error": "",
-          "latency_s": 0.0162,
+          "latency_s": 0.019,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -6984,7 +6984,7 @@
             "reasons"
           ],
           "error": "",
-          "latency_s": 0.0114,
+          "latency_s": 0.0188,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -7111,7 +7111,7 @@
             "reasons"
           ],
           "error": "",
-          "latency_s": 0.0121,
+          "latency_s": 0.0184,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -7231,7 +7231,7 @@
             "reasons"
           ],
           "error": "",
-          "latency_s": 0.0116,
+          "latency_s": 0.0186,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -7351,7 +7351,7 @@
             "reasons"
           ],
           "error": "",
-          "latency_s": 0.0115,
+          "latency_s": 0.0184,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -7474,7 +7474,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0116,
+          "latency_s": 0.0195,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -7596,7 +7596,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.011,
+          "latency_s": 0.0184,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -7718,7 +7718,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0109,
+          "latency_s": 0.0187,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -7851,7 +7851,7 @@
             "reasons"
           ],
           "error": "",
-          "latency_s": 0.0125,
+          "latency_s": 0.0198,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -7971,7 +7971,7 @@
             "reasons"
           ],
           "error": "",
-          "latency_s": 0.0115,
+          "latency_s": 0.019,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -8091,7 +8091,7 @@
             "reasons"
           ],
           "error": "",
-          "latency_s": 0.0114,
+          "latency_s": 0.0186,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -8214,7 +8214,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0116,
+          "latency_s": 0.0186,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -8336,7 +8336,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.011,
+          "latency_s": 0.0184,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -8458,7 +8458,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0111,
+          "latency_s": 0.0186,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -8591,7 +8591,7 @@
             "reasons"
           ],
           "error": "",
-          "latency_s": 0.0099,
+          "latency_s": 0.0149,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -8711,7 +8711,7 @@
             "reasons"
           ],
           "error": "",
-          "latency_s": 0.0092,
+          "latency_s": 0.015,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -8831,7 +8831,7 @@
             "reasons"
           ],
           "error": "",
-          "latency_s": 0.0093,
+          "latency_s": 0.0149,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -8954,7 +8954,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0119,
+          "latency_s": 0.0186,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -9072,7 +9072,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.011,
+          "latency_s": 0.0183,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -9190,7 +9190,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0109,
+          "latency_s": 0.0188,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -9318,7 +9318,7 @@
             "lost_time"
           ],
           "error": "",
-          "latency_s": 0.0118,
+          "latency_s": 0.0188,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -9437,7 +9437,7 @@
             "lost_time"
           ],
           "error": "",
-          "latency_s": 0.0114,
+          "latency_s": 0.0185,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -9556,7 +9556,7 @@
             "lost_time"
           ],
           "error": "",
-          "latency_s": 0.0114,
+          "latency_s": 0.0184,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -9681,7 +9681,7 @@
             "time_correction"
           ],
           "error": "",
-          "latency_s": 0.011,
+          "latency_s": 0.0183,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -9799,7 +9799,7 @@
             "time_correction"
           ],
           "error": "",
-          "latency_s": 0.0116,
+          "latency_s": 0.019,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -9917,7 +9917,7 @@
             "time_correction"
           ],
           "error": "",
-          "latency_s": 0.011,
+          "latency_s": 0.0185,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -10040,7 +10040,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0139,
+          "latency_s": 0.0182,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -10156,7 +10156,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0124,
+          "latency_s": 0.0183,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -10272,7 +10272,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0122,
+          "latency_s": 0.0184,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {

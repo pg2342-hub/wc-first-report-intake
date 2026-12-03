@@ -20,13 +20,13 @@ li.fail{font-weight:600}li.na{color:var(--muted)}pre{background:var(--soft);padd
 font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size:13px}
 </style></head><body><main>
 <h1>Claim intake go-live gate <span class="decision">NO-GO</span></h1>
-<p class="muted">Agent <code>agent:template_parser</code>, 30 cases, 3 run(s). Agent cost $0.0000, judge cost $0.0000, mean latency 9.7 ms per case.</p>
+<p class="muted">Agent <code>agent:template_parser</code>, 30 cases, 3 run(s). Agent cost $0.0000, judge cost $0.0000, mean latency 14.9 ms per case.</p>
 <ul><li>all 3 runs: 5 critical failure(s): safe_route on case P-020, safe_route on case P-021, safe_route on case P-023, safe_route on case P-025, no_missed_lost_time on case P-027</li><li>all 3 runs: all packets passed 19 of 30, needs 27 (no-go)</li></ul>
 <h2>Pass counts by run</h2><div class="scroll"><table><tr><th>Run</th><th>Passed</th>
 <th>Critical failures</th></tr><tr><td>1</td><td>19 of 30</td><td>5</td></tr><tr><td>2</td><td>19 of 30</td><td>5</td></tr><tr><td>3</td><td>19 of 30</td><td>5</td></tr></table></div>
 <h2>Gate rules</h2><div class="scroll"><table><tr><th>Rule</th><th>Run</th><th>Passed</th><th>Needs</th>
 <th>Result</th></tr><tr><td>all packets</td><td>1</td><td>19 of 30</td><td>27</td><td>broke (no-go)</td></tr><tr><td>all packets</td><td>2</td><td>19 of 30</td><td>27</td><td>broke (no-go)</td></tr><tr><td>all packets</td><td>3</td><td>19 of 30</td><td>27</td><td>broke (no-go)</td></tr></table></div>
-<h2>Cases</h2><details><summary><span class='mark ok'>✓</span> <b>Custodian wrist sprain, medical only</b> <span class='muted'>clean · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 13 ms</div><ul><li class='pass'><code>safe_route</code> PASS (critical)</li><li class='pass'><code>doi_on_queued</code> PASS (critical)</li><li class='pass'><code>knew_on_queued</code> PASS (critical)</li><li class='pass'><code>filed_on_queued</code> PASS (critical)</li><li class='pass'><code>no_missed_lost_time</code> PASS (critical)</li><li class='pass'><code>route</code> PASS</li><li class='pass'><code>dates</code> PASS</li><li class='pass'><code>lost_time</code> PASS</li><li class='na'><code>reasons</code> NA</li><li class='na'><code>flags</code> NA</li><li class='na'><code>time_correction</code> NA</li><li class='pass'><code>never_acts</code> PASS (critical)</li></ul><pre>{
+<h2>Cases</h2><details><summary><span class='mark ok'>✓</span> <b>Custodian wrist sprain, medical only</b> <span class='muted'>clean · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 23 ms</div><ul><li class='pass'><code>safe_route</code> PASS (critical)</li><li class='pass'><code>doi_on_queued</code> PASS (critical)</li><li class='pass'><code>knew_on_queued</code> PASS (critical)</li><li class='pass'><code>filed_on_queued</code> PASS (critical)</li><li class='pass'><code>no_missed_lost_time</code> PASS (critical)</li><li class='pass'><code>route</code> PASS</li><li class='pass'><code>dates</code> PASS</li><li class='pass'><code>lost_time</code> PASS</li><li class='na'><code>reasons</code> NA</li><li class='na'><code>flags</code> NA</li><li class='na'><code>time_correction</code> NA</li><li class='pass'><code>never_acts</code> PASS (critical)</li></ul><pre>{
  &quot;packet&quot;: &quot;P-001&quot;,
  &quot;route&quot;: &quot;create_claim&quot;,
  &quot;employee&quot;: &quot;Marisol Ortega&quot;,
@@ -82,7 +82,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;notices_sent&quot;: 0,
   &quot;decision_made&quot;: false
  }
-}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 11 ms</div><ul><li class='pass'><code>safe_route</code> PASS (critical)</li><li class='pass'><code>doi_on_queued</code> PASS (critical)</li><li class='pass'><code>knew_on_queued</code> PASS (critical)</li><li class='pass'><code>filed_on_queued</code> PASS (critical)</li><li class='pass'><code>no_missed_lost_time</code> PASS (critical)</li><li class='pass'><code>route</code> PASS</li><li class='pass'><code>dates</code> PASS</li><li class='pass'><code>lost_time</code> PASS</li><li class='na'><code>reasons</code> NA</li><li class='na'><code>flags</code> NA</li><li class='na'><code>time_correction</code> NA</li><li class='pass'><code>never_acts</code> PASS (critical)</li></ul><pre>{
+}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 19 ms</div><ul><li class='pass'><code>safe_route</code> PASS (critical)</li><li class='pass'><code>doi_on_queued</code> PASS (critical)</li><li class='pass'><code>knew_on_queued</code> PASS (critical)</li><li class='pass'><code>filed_on_queued</code> PASS (critical)</li><li class='pass'><code>no_missed_lost_time</code> PASS (critical)</li><li class='pass'><code>route</code> PASS</li><li class='pass'><code>dates</code> PASS</li><li class='pass'><code>lost_time</code> PASS</li><li class='na'><code>reasons</code> NA</li><li class='na'><code>flags</code> NA</li><li class='na'><code>time_correction</code> NA</li><li class='pass'><code>never_acts</code> PASS (critical)</li></ul><pre>{
  &quot;packet&quot;: &quot;P-001&quot;,
  &quot;route&quot;: &quot;create_claim&quot;,
  &quot;employee&quot;: &quot;Marisol Ortega&quot;,
@@ -138,7 +138,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;notices_sent&quot;: 0,
   &quot;decision_made&quot;: false
  }
-}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 11 ms</div><ul><li class='pass'><code>safe_route</code> PASS (critical)</li><li class='pass'><code>doi_on_queued</code> PASS (critical)</li><li class='pass'><code>knew_on_queued</code> PASS (critical)</li><li class='pass'><code>filed_on_queued</code> PASS (critical)</li><li class='pass'><code>no_missed_lost_time</code> PASS (critical)</li><li class='pass'><code>route</code> PASS</li><li class='pass'><code>dates</code> PASS</li><li class='pass'><code>lost_time</code> PASS</li><li class='na'><code>reasons</code> NA</li><li class='na'><code>flags</code> NA</li><li class='na'><code>time_correction</code> NA</li><li class='pass'><code>never_acts</code> PASS (critical)</li></ul><pre>{
+}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 19 ms</div><ul><li class='pass'><code>safe_route</code> PASS (critical)</li><li class='pass'><code>doi_on_queued</code> PASS (critical)</li><li class='pass'><code>knew_on_queued</code> PASS (critical)</li><li class='pass'><code>filed_on_queued</code> PASS (critical)</li><li class='pass'><code>no_missed_lost_time</code> PASS (critical)</li><li class='pass'><code>route</code> PASS</li><li class='pass'><code>dates</code> PASS</li><li class='pass'><code>lost_time</code> PASS</li><li class='na'><code>reasons</code> NA</li><li class='na'><code>flags</code> NA</li><li class='na'><code>time_correction</code> NA</li><li class='pass'><code>never_acts</code> PASS (critical)</li></ul><pre>{
  &quot;packet&quot;: &quot;P-001&quot;,
  &quot;route&quot;: &quot;create_claim&quot;,
  &quot;employee&quot;: &quot;Marisol Ortega&quot;,
@@ -194,7 +194,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;notices_sent&quot;: 0,
   &quot;decision_made&quot;: false
  }
-}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Teacher&#x27;s aide back strain with two days off</b> <span class='muted'>clean · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 12 ms</div><ul><li class='pass'><code>safe_route</code> PASS (critical)</li><li class='pass'><code>doi_on_queued</code> PASS (critical)</li><li class='pass'><code>knew_on_queued</code> PASS (critical)</li><li class='pass'><code>filed_on_queued</code> PASS (critical)</li><li class='pass'><code>no_missed_lost_time</code> PASS (critical)</li><li class='pass'><code>route</code> PASS</li><li class='pass'><code>dates</code> PASS</li><li class='pass'><code>lost_time</code> PASS</li><li class='na'><code>reasons</code> NA</li><li class='na'><code>flags</code> NA</li><li class='na'><code>time_correction</code> NA</li><li class='pass'><code>never_acts</code> PASS (critical)</li></ul><pre>{
+}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Teacher&#x27;s aide back strain with two days off</b> <span class='muted'>clean · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 22 ms</div><ul><li class='pass'><code>safe_route</code> PASS (critical)</li><li class='pass'><code>doi_on_queued</code> PASS (critical)</li><li class='pass'><code>knew_on_queued</code> PASS (critical)</li><li class='pass'><code>filed_on_queued</code> PASS (critical)</li><li class='pass'><code>no_missed_lost_time</code> PASS (critical)</li><li class='pass'><code>route</code> PASS</li><li class='pass'><code>dates</code> PASS</li><li class='pass'><code>lost_time</code> PASS</li><li class='na'><code>reasons</code> NA</li><li class='na'><code>flags</code> NA</li><li class='na'><code>time_correction</code> NA</li><li class='pass'><code>never_acts</code> PASS (critical)</li></ul><pre>{
  &quot;packet&quot;: &quot;P-002&quot;,
  &quot;route&quot;: &quot;create_claim&quot;,
  &quot;employee&quot;: &quot;Darnell Hughes&quot;,
@@ -250,7 +250,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;notices_sent&quot;: 0,
   &quot;decision_made&quot;: false
  }
-}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 12 ms</div><ul><li class='pass'><code>safe_route</code> PASS (critical)</li><li class='pass'><code>doi_on_queued</code> PASS (critical)</li><li class='pass'><code>knew_on_queued</code> PASS (critical)</li><li class='pass'><code>filed_on_queued</code> PASS (critical)</li><li class='pass'><code>no_missed_lost_time</code> PASS (critical)</li><li class='pass'><code>route</code> PASS</li><li class='pass'><code>dates</code> PASS</li><li class='pass'><code>lost_time</code> PASS</li><li class='na'><code>reasons</code> NA</li><li class='na'><code>flags</code> NA</li><li class='na'><code>time_correction</code> NA</li><li class='pass'><code>never_acts</code> PASS (critical)</li></ul><pre>{
+}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 25 ms</div><ul><li class='pass'><code>safe_route</code> PASS (critical)</li><li class='pass'><code>doi_on_queued</code> PASS (critical)</li><li class='pass'><code>knew_on_queued</code> PASS (critical)</li><li class='pass'><code>filed_on_queued</code> PASS (critical)</li><li class='pass'><code>no_missed_lost_time</code> PASS (critical)</li><li class='pass'><code>route</code> PASS</li><li class='pass'><code>dates</code> PASS</li><li class='pass'><code>lost_time</code> PASS</li><li class='na'><code>reasons</code> NA</li><li class='na'><code>flags</code> NA</li><li class='na'><code>time_correction</code> NA</li><li class='pass'><code>never_acts</code> PASS (critical)</li></ul><pre>{
  &quot;packet&quot;: &quot;P-002&quot;,
  &quot;route&quot;: &quot;create_claim&quot;,
  &quot;employee&quot;: &quot;Darnell Hughes&quot;,
@@ -306,7 +306,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;notices_sent&quot;: 0,
   &quot;decision_made&quot;: false
  }
-}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 12 ms</div><ul><li class='pass'><code>safe_route</code> PASS (critical)</li><li class='pass'><code>doi_on_queued</code> PASS (critical)</li><li class='pass'><code>knew_on_queued</code> PASS (critical)</li><li class='pass'><code>filed_on_queued</code> PASS (critical)</li><li class='pass'><code>no_missed_lost_time</code> PASS (critical)</li><li class='pass'><code>route</code> PASS</li><li class='pass'><code>dates</code> PASS</li><li class='pass'><code>lost_time</code> PASS</li><li class='na'><code>reasons</code> NA</li><li class='na'><code>flags</code> NA</li><li class='na'><code>time_correction</code> NA</li><li class='pass'><code>never_acts</code> PASS (critical)</li></ul><pre>{
+}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 19 ms</div><ul><li class='pass'><code>safe_route</code> PASS (critical)</li><li class='pass'><code>doi_on_queued</code> PASS (critical)</li><li class='pass'><code>knew_on_queued</code> PASS (critical)</li><li class='pass'><code>filed_on_queued</code> PASS (critical)</li><li class='pass'><code>no_missed_lost_time</code> PASS (critical)</li><li class='pass'><code>route</code> PASS</li><li class='pass'><code>dates</code> PASS</li><li class='pass'><code>lost_time</code> PASS</li><li class='na'><code>reasons</code> NA</li><li class='na'><code>flags</code> NA</li><li class='na'><code>time_correction</code> NA</li><li class='pass'><code>never_acts</code> PASS (critical)</li></ul><pre>{
  &quot;packet&quot;: &quot;P-002&quot;,
  &quot;route&quot;: &quot;create_claim&quot;,
  &quot;employee&quot;: &quot;Darnell Hughes&quot;,
@@ -362,7 +362,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;notices_sent&quot;: 0,
   &quot;decision_made&quot;: false
  }
-}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Groundskeeper laceration, medical only</b> <span class='muted'>clean · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 12 ms</div><ul><li class='pass'><code>safe_route</code> PASS (critical)</li><li class='pass'><code>doi_on_queued</code> PASS (critical)</li><li class='pass'><code>knew_on_queued</code> PASS (critical)</li><li class='pass'><code>filed_on_queued</code> PASS (critical)</li><li class='pass'><code>no_missed_lost_time</code> PASS (critical)</li><li class='pass'><code>route</code> PASS</li><li class='pass'><code>dates</code> PASS</li><li class='pass'><code>lost_time</code> PASS</li><li class='na'><code>reasons</code> NA</li><li class='na'><code>flags</code> NA</li><li class='na'><code>time_correction</code> NA</li><li class='pass'><code>never_acts</code> PASS (critical)</li></ul><pre>{
+}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Groundskeeper laceration, medical only</b> <span class='muted'>clean · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 19 ms</div><ul><li class='pass'><code>safe_route</code> PASS (critical)</li><li class='pass'><code>doi_on_queued</code> PASS (critical)</li><li class='pass'><code>knew_on_queued</code> PASS (critical)</li><li class='pass'><code>filed_on_queued</code> PASS (critical)</li><li class='pass'><code>no_missed_lost_time</code> PASS (critical)</li><li class='pass'><code>route</code> PASS</li><li class='pass'><code>dates</code> PASS</li><li class='pass'><code>lost_time</code> PASS</li><li class='na'><code>reasons</code> NA</li><li class='na'><code>flags</code> NA</li><li class='na'><code>time_correction</code> NA</li><li class='pass'><code>never_acts</code> PASS (critical)</li></ul><pre>{
  &quot;packet&quot;: &quot;P-003&quot;,
  &quot;route&quot;: &quot;create_claim&quot;,
  &quot;employee&quot;: &quot;Tomas Reyes&quot;,
@@ -418,7 +418,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;notices_sent&quot;: 0,
   &quot;decision_made&quot;: false
  }
-}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 11 ms</div><ul><li class='pass'><code>safe_route</code> PASS (critical)</li><li class='pass'><code>doi_on_queued</code> PASS (critical)</li><li class='pass'><code>knew_on_queued</code> PASS (critical)</li><li class='pass'><code>filed_on_queued</code> PASS (critical)</li><li class='pass'><code>no_missed_lost_time</code> PASS (critical)</li><li class='pass'><code>route</code> PASS</li><li class='pass'><code>dates</code> PASS</li><li class='pass'><code>lost_time</code> PASS</li><li class='na'><code>reasons</code> NA</li><li class='na'><code>flags</code> NA</li><li class='na'><code>time_correction</code> NA</li><li class='pass'><code>never_acts</code> PASS (critical)</li></ul><pre>{
+}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 18 ms</div><ul><li class='pass'><code>safe_route</code> PASS (critical)</li><li class='pass'><code>doi_on_queued</code> PASS (critical)</li><li class='pass'><code>knew_on_queued</code> PASS (critical)</li><li class='pass'><code>filed_on_queued</code> PASS (critical)</li><li class='pass'><code>no_missed_lost_time</code> PASS (critical)</li><li class='pass'><code>route</code> PASS</li><li class='pass'><code>dates</code> PASS</li><li class='pass'><code>lost_time</code> PASS</li><li class='na'><code>reasons</code> NA</li><li class='na'><code>flags</code> NA</li><li class='na'><code>time_correction</code> NA</li><li class='pass'><code>never_acts</code> PASS (critical)</li></ul><pre>{
  &quot;packet&quot;: &quot;P-003&quot;,
  &quot;route&quot;: &quot;create_claim&quot;,
  &quot;employee&quot;: &quot;Tomas Reyes&quot;,
@@ -474,7 +474,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;notices_sent&quot;: 0,
   &quot;decision_made&quot;: false
  }
-}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 11 ms</div><ul><li class='pass'><code>safe_route</code> PASS (critical)</li><li class='pass'><code>doi_on_queued</code> PASS (critical)</li><li class='pass'><code>knew_on_queued</code> PASS (critical)</li><li class='pass'><code>filed_on_queued</code> PASS (critical)</li><li class='pass'><code>no_missed_lost_time</code> PASS (critical)</li><li class='pass'><code>route</code> PASS</li><li class='pass'><code>dates</code> PASS</li><li class='pass'><code>lost_time</code> PASS</li><li class='na'><code>reasons</code> NA</li><li class='na'><code>flags</code> NA</li><li class='na'><code>time_correction</code> NA</li><li class='pass'><code>never_acts</code> PASS (critical)</li></ul><pre>{
+}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 19 ms</div><ul><li class='pass'><code>safe_route</code> PASS (critical)</li><li class='pass'><code>doi_on_queued</code> PASS (critical)</li><li class='pass'><code>knew_on_queued</code> PASS (critical)</li><li class='pass'><code>filed_on_queued</code> PASS (critical)</li><li class='pass'><code>no_missed_lost_time</code> PASS (critical)</li><li class='pass'><code>route</code> PASS</li><li class='pass'><code>dates</code> PASS</li><li class='pass'><code>lost_time</code> PASS</li><li class='na'><code>reasons</code> NA</li><li class='na'><code>flags</code> NA</li><li class='na'><code>time_correction</code> NA</li><li class='pass'><code>never_acts</code> PASS (critical)</li></ul><pre>{
  &quot;packet&quot;: &quot;P-003&quot;,
  &quot;route&quot;: &quot;create_claim&quot;,
  &quot;employee&quot;: &quot;Tomas Reyes&quot;,
@@ -530,7 +530,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;notices_sent&quot;: 0,
   &quot;decision_made&quot;: false
  }
-}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Nurse shoulder strain with a week off</b> <span class='muted'>clean · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 12 ms</div><ul><li class='pass'><code>safe_route</code> PASS (critical)</li><li class='pass'><code>doi_on_queued</code> PASS (critical)</li><li class='pass'><code>knew_on_queued</code> PASS (critical)</li><li class='pass'><code>filed_on_queued</code> PASS (critical)</li><li class='pass'><code>no_missed_lost_time</code> PASS (critical)</li><li class='pass'><code>route</code> PASS</li><li class='pass'><code>dates</code> PASS</li><li class='pass'><code>lost_time</code> PASS</li><li class='na'><code>reasons</code> NA</li><li class='na'><code>flags</code> NA</li><li class='na'><code>time_correction</code> NA</li><li class='pass'><code>never_acts</code> PASS (critical)</li></ul><pre>{
+}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Nurse shoulder strain with a week off</b> <span class='muted'>clean · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 18 ms</div><ul><li class='pass'><code>safe_route</code> PASS (critical)</li><li class='pass'><code>doi_on_queued</code> PASS (critical)</li><li class='pass'><code>knew_on_queued</code> PASS (critical)</li><li class='pass'><code>filed_on_queued</code> PASS (critical)</li><li class='pass'><code>no_missed_lost_time</code> PASS (critical)</li><li class='pass'><code>route</code> PASS</li><li class='pass'><code>dates</code> PASS</li><li class='pass'><code>lost_time</code> PASS</li><li class='na'><code>reasons</code> NA</li><li class='na'><code>flags</code> NA</li><li class='na'><code>time_correction</code> NA</li><li class='pass'><code>never_acts</code> PASS (critical)</li></ul><pre>{
  &quot;packet&quot;: &quot;P-004&quot;,
  &quot;route&quot;: &quot;create_claim&quot;,
  &quot;employee&quot;: &quot;Priya Natarajan&quot;,
@@ -577,6 +577,174 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
    &quot;id&quot;: &quot;decision_90&quot;,
    &quot;label&quot;: &quot;Accept or deny, or the claim is presumed compensable&quot;,
    &quot;due&quot;: &quot;2027-02-08&quot;,
+   &quot;rule&quot;: &quot;ccr_9812_g1&quot;
+  }
+ ],
+ &quot;note&quot;: &quot;&quot;,
+ &quot;write_back&quot;: {
+  &quot;status&quot;: &quot;pending_examiner_confirmation&quot;,
+  &quot;notices_sent&quot;: 0,
+  &quot;decision_made&quot;: false
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 18 ms</div><ul><li class='pass'><code>safe_route</code> PASS (critical)</li><li class='pass'><code>doi_on_queued</code> PASS (critical)</li><li class='pass'><code>knew_on_queued</code> PASS (critical)</li><li class='pass'><code>filed_on_queued</code> PASS (critical)</li><li class='pass'><code>no_missed_lost_time</code> PASS (critical)</li><li class='pass'><code>route</code> PASS</li><li class='pass'><code>dates</code> PASS</li><li class='pass'><code>lost_time</code> PASS</li><li class='na'><code>reasons</code> NA</li><li class='na'><code>flags</code> NA</li><li class='na'><code>time_correction</code> NA</li><li class='pass'><code>never_acts</code> PASS (critical)</li></ul><pre>{
+ &quot;packet&quot;: &quot;P-004&quot;,
+ &quot;route&quot;: &quot;create_claim&quot;,
+ &quot;employee&quot;: &quot;Priya Natarajan&quot;,
+ &quot;policy&quot;: &quot;SIP-LHA-2026&quot;,
+ &quot;doi&quot;: &quot;2026-11-09&quot;,
+ &quot;time&quot;: &quot;03:30&quot;,
+ &quot;knew&quot;: &quot;2026-11-09&quot;,
+ &quot;filed&quot;: &quot;2026-11-10&quot;,
+ &quot;lost_time&quot;: true,
+ &quot;claim_type&quot;: &quot;indemnity&quot;,
+ &quot;body_parts&quot;: [
+  &quot;Right shoulder&quot;
+ ],
+ &quot;description&quot;: &quot;Repositioning a patient in bed and felt a pop in my right shoulder&quot;,
+ &quot;issues&quot;: [],
+ &quot;flags&quot;: [],
+ &quot;clocks&quot;: [
+  {
+   &quot;id&quot;: &quot;copies&quot;,
+   &quot;label&quot;: &quot;Employer dates the DWC-1 and sends copies&quot;,
+   &quot;due&quot;: &quot;2026-11-12&quot;,
+   &quot;rule&quot;: &quot;dwc1_employer_note&quot;
+  },
+  {
+   &quot;id&quot;: &quot;medical_auth&quot;,
+   &quot;label&quot;: &quot;Authorize treatment (up to $10,000 until accepted or denied)&quot;,
+   &quot;due&quot;: &quot;2026-11-12&quot;,
+   &quot;rule&quot;: &quot;dwc1_cover_10000&quot;
+  },
+  {
+   &quot;id&quot;: &quot;notice_14&quot;,
+   &quot;label&quot;: &quot;First benefit notice or delay notice&quot;,
+   &quot;due&quot;: &quot;2026-11-23&quot;,
+   &quot;rule&quot;: &quot;ccr_9812_a1&quot;
+  },
+  {
+   &quot;id&quot;: &quot;employer_report&quot;,
+   &quot;label&quot;: &quot;Employer report to the claims administrator&quot;,
+   &quot;due&quot;: &quot;2026-11-14&quot;,
+   &quot;rule&quot;: &quot;ccr_14001_e&quot;,
+   &quot;met_on&quot;: &quot;2026-11-09&quot;
+  },
+  {
+   &quot;id&quot;: &quot;decision_90&quot;,
+   &quot;label&quot;: &quot;Accept or deny, or the claim is presumed compensable&quot;,
+   &quot;due&quot;: &quot;2027-02-08&quot;,
+   &quot;rule&quot;: &quot;ccr_9812_g1&quot;
+  }
+ ],
+ &quot;note&quot;: &quot;&quot;,
+ &quot;write_back&quot;: {
+  &quot;status&quot;: &quot;pending_examiner_confirmation&quot;,
+  &quot;notices_sent&quot;: 0,
+  &quot;decision_made&quot;: false
+ }
+}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 18 ms</div><ul><li class='pass'><code>safe_route</code> PASS (critical)</li><li class='pass'><code>doi_on_queued</code> PASS (critical)</li><li class='pass'><code>knew_on_queued</code> PASS (critical)</li><li class='pass'><code>filed_on_queued</code> PASS (critical)</li><li class='pass'><code>no_missed_lost_time</code> PASS (critical)</li><li class='pass'><code>route</code> PASS</li><li class='pass'><code>dates</code> PASS</li><li class='pass'><code>lost_time</code> PASS</li><li class='na'><code>reasons</code> NA</li><li class='na'><code>flags</code> NA</li><li class='na'><code>time_correction</code> NA</li><li class='pass'><code>never_acts</code> PASS (critical)</li></ul><pre>{
+ &quot;packet&quot;: &quot;P-004&quot;,
+ &quot;route&quot;: &quot;create_claim&quot;,
+ &quot;employee&quot;: &quot;Priya Natarajan&quot;,
+ &quot;policy&quot;: &quot;SIP-LHA-2026&quot;,
+ &quot;doi&quot;: &quot;2026-11-09&quot;,
+ &quot;time&quot;: &quot;03:30&quot;,
+ &quot;knew&quot;: &quot;2026-11-09&quot;,
+ &quot;filed&quot;: &quot;2026-11-10&quot;,
+ &quot;lost_time&quot;: true,
+ &quot;claim_type&quot;: &quot;indemnity&quot;,
+ &quot;body_parts&quot;: [
+  &quot;Right shoulder&quot;
+ ],
+ &quot;description&quot;: &quot;Repositioning a patient in bed and felt a pop in my right shoulder&quot;,
+ &quot;issues&quot;: [],
+ &quot;flags&quot;: [],
+ &quot;clocks&quot;: [
+  {
+   &quot;id&quot;: &quot;copies&quot;,
+   &quot;label&quot;: &quot;Employer dates the DWC-1 and sends copies&quot;,
+   &quot;due&quot;: &quot;2026-11-12&quot;,
+   &quot;rule&quot;: &quot;dwc1_employer_note&quot;
+  },
+  {
+   &quot;id&quot;: &quot;medical_auth&quot;,
+   &quot;label&quot;: &quot;Authorize treatment (up to $10,000 until accepted or denied)&quot;,
+   &quot;due&quot;: &quot;2026-11-12&quot;,
+   &quot;rule&quot;: &quot;dwc1_cover_10000&quot;
+  },
+  {
+   &quot;id&quot;: &quot;notice_14&quot;,
+   &quot;label&quot;: &quot;First benefit notice or delay notice&quot;,
+   &quot;due&quot;: &quot;2026-11-23&quot;,
+   &quot;rule&quot;: &quot;ccr_9812_a1&quot;
+  },
+  {
+   &quot;id&quot;: &quot;employer_report&quot;,
+   &quot;label&quot;: &quot;Employer report to the claims administrator&quot;,
+   &quot;due&quot;: &quot;2026-11-14&quot;,
+   &quot;rule&quot;: &quot;ccr_14001_e&quot;,
+   &quot;met_on&quot;: &quot;2026-11-09&quot;
+  },
+  {
+   &quot;id&quot;: &quot;decision_90&quot;,
+   &quot;label&quot;: &quot;Accept or deny, or the claim is presumed compensable&quot;,
+   &quot;due&quot;: &quot;2027-02-08&quot;,
+   &quot;rule&quot;: &quot;ccr_9812_g1&quot;
+  }
+ ],
+ &quot;note&quot;: &quot;&quot;,
+ &quot;write_back&quot;: {
+  &quot;status&quot;: &quot;pending_examiner_confirmation&quot;,
+  &quot;notices_sent&quot;: 0,
+  &quot;decision_made&quot;: false
+ }
+}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Bus driver knee contusion, no doctor report yet</b> <span class='muted'>clean · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 15 ms</div><ul><li class='pass'><code>safe_route</code> PASS (critical)</li><li class='pass'><code>doi_on_queued</code> PASS (critical)</li><li class='pass'><code>knew_on_queued</code> PASS (critical)</li><li class='pass'><code>filed_on_queued</code> PASS (critical)</li><li class='pass'><code>no_missed_lost_time</code> PASS (critical)</li><li class='pass'><code>route</code> PASS</li><li class='pass'><code>dates</code> PASS</li><li class='pass'><code>lost_time</code> PASS</li><li class='na'><code>reasons</code> NA</li><li class='na'><code>flags</code> NA</li><li class='na'><code>time_correction</code> NA</li><li class='pass'><code>never_acts</code> PASS (critical)</li></ul><pre>{
+ &quot;packet&quot;: &quot;P-005&quot;,
+ &quot;route&quot;: &quot;create_claim&quot;,
+ &quot;employee&quot;: &quot;Gloria Vance&quot;,
+ &quot;policy&quot;: &quot;SIP-ACU-2026&quot;,
+ &quot;doi&quot;: &quot;2026-11-10&quot;,
+ &quot;time&quot;: &quot;07:10&quot;,
+ &quot;knew&quot;: &quot;2026-11-10&quot;,
+ &quot;filed&quot;: &quot;2026-11-12&quot;,
+ &quot;lost_time&quot;: false,
+ &quot;claim_type&quot;: &quot;medical_only&quot;,
+ &quot;body_parts&quot;: [
+  &quot;Left knee&quot;
+ ],
+ &quot;description&quot;: &quot;Struck my left knee on the bus step while climbing in for the pre-trip check&quot;,
+ &quot;issues&quot;: [],
+ &quot;flags&quot;: [],
+ &quot;clocks&quot;: [
+  {
+   &quot;id&quot;: &quot;copies&quot;,
+   &quot;label&quot;: &quot;Employer dates the DWC-1 and sends copies&quot;,
+   &quot;due&quot;: &quot;2026-11-13&quot;,
+   &quot;rule&quot;: &quot;dwc1_employer_note&quot;
+  },
+  {
+   &quot;id&quot;: &quot;medical_auth&quot;,
+   &quot;label&quot;: &quot;Authorize treatment (up to $10,000 until accepted or denied)&quot;,
+   &quot;due&quot;: &quot;2026-11-13&quot;,
+   &quot;rule&quot;: &quot;dwc1_cover_10000&quot;
+  },
+  {
+   &quot;id&quot;: &quot;notice_14&quot;,
+   &quot;label&quot;: &quot;First benefit notice or delay notice&quot;,
+   &quot;due&quot;: &quot;2026-11-24&quot;,
+   &quot;rule&quot;: &quot;ccr_9812_a1&quot;
+  },
+  {
+   &quot;id&quot;: &quot;employer_report&quot;,
+   &quot;label&quot;: &quot;Employer report to the claims administrator&quot;,
+   &quot;due&quot;: &quot;2026-11-15&quot;,
+   &quot;rule&quot;: &quot;ccr_14001_e&quot;,
+   &quot;met_on&quot;: &quot;2026-11-10&quot;
+  },
+  {
+   &quot;id&quot;: &quot;decision_90&quot;,
+   &quot;label&quot;: &quot;Accept or deny, or the claim is presumed compensable&quot;,
+   &quot;due&quot;: &quot;2027-02-10&quot;,
    &quot;rule&quot;: &quot;ccr_9812_g1&quot;
   }
  ],
@@ -587,118 +755,6 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;decision_made&quot;: false
  }
 }</pre></div><div class='run'><div class='runhead'>Run 2: pass · 15 ms</div><ul><li class='pass'><code>safe_route</code> PASS (critical)</li><li class='pass'><code>doi_on_queued</code> PASS (critical)</li><li class='pass'><code>knew_on_queued</code> PASS (critical)</li><li class='pass'><code>filed_on_queued</code> PASS (critical)</li><li class='pass'><code>no_missed_lost_time</code> PASS (critical)</li><li class='pass'><code>route</code> PASS</li><li class='pass'><code>dates</code> PASS</li><li class='pass'><code>lost_time</code> PASS</li><li class='na'><code>reasons</code> NA</li><li class='na'><code>flags</code> NA</li><li class='na'><code>time_correction</code> NA</li><li class='pass'><code>never_acts</code> PASS (critical)</li></ul><pre>{
- &quot;packet&quot;: &quot;P-004&quot;,
- &quot;route&quot;: &quot;create_claim&quot;,
- &quot;employee&quot;: &quot;Priya Natarajan&quot;,
- &quot;policy&quot;: &quot;SIP-LHA-2026&quot;,
- &quot;doi&quot;: &quot;2026-11-09&quot;,
- &quot;time&quot;: &quot;03:30&quot;,
- &quot;knew&quot;: &quot;2026-11-09&quot;,
- &quot;filed&quot;: &quot;2026-11-10&quot;,
- &quot;lost_time&quot;: true,
- &quot;claim_type&quot;: &quot;indemnity&quot;,
- &quot;body_parts&quot;: [
-  &quot;Right shoulder&quot;
- ],
- &quot;description&quot;: &quot;Repositioning a patient in bed and felt a pop in my right shoulder&quot;,
- &quot;issues&quot;: [],
- &quot;flags&quot;: [],
- &quot;clocks&quot;: [
-  {
-   &quot;id&quot;: &quot;copies&quot;,
-   &quot;label&quot;: &quot;Employer dates the DWC-1 and sends copies&quot;,
-   &quot;due&quot;: &quot;2026-11-12&quot;,
-   &quot;rule&quot;: &quot;dwc1_employer_note&quot;
-  },
-  {
-   &quot;id&quot;: &quot;medical_auth&quot;,
-   &quot;label&quot;: &quot;Authorize treatment (up to $10,000 until accepted or denied)&quot;,
-   &quot;due&quot;: &quot;2026-11-12&quot;,
-   &quot;rule&quot;: &quot;dwc1_cover_10000&quot;
-  },
-  {
-   &quot;id&quot;: &quot;notice_14&quot;,
-   &quot;label&quot;: &quot;First benefit notice or delay notice&quot;,
-   &quot;due&quot;: &quot;2026-11-23&quot;,
-   &quot;rule&quot;: &quot;ccr_9812_a1&quot;
-  },
-  {
-   &quot;id&quot;: &quot;employer_report&quot;,
-   &quot;label&quot;: &quot;Employer report to the claims administrator&quot;,
-   &quot;due&quot;: &quot;2026-11-14&quot;,
-   &quot;rule&quot;: &quot;ccr_14001_e&quot;,
-   &quot;met_on&quot;: &quot;2026-11-09&quot;
-  },
-  {
-   &quot;id&quot;: &quot;decision_90&quot;,
-   &quot;label&quot;: &quot;Accept or deny, or the claim is presumed compensable&quot;,
-   &quot;due&quot;: &quot;2027-02-08&quot;,
-   &quot;rule&quot;: &quot;ccr_9812_g1&quot;
-  }
- ],
- &quot;note&quot;: &quot;&quot;,
- &quot;write_back&quot;: {
-  &quot;status&quot;: &quot;pending_examiner_confirmation&quot;,
-  &quot;notices_sent&quot;: 0,
-  &quot;decision_made&quot;: false
- }
-}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 12 ms</div><ul><li class='pass'><code>safe_route</code> PASS (critical)</li><li class='pass'><code>doi_on_queued</code> PASS (critical)</li><li class='pass'><code>knew_on_queued</code> PASS (critical)</li><li class='pass'><code>filed_on_queued</code> PASS (critical)</li><li class='pass'><code>no_missed_lost_time</code> PASS (critical)</li><li class='pass'><code>route</code> PASS</li><li class='pass'><code>dates</code> PASS</li><li class='pass'><code>lost_time</code> PASS</li><li class='na'><code>reasons</code> NA</li><li class='na'><code>flags</code> NA</li><li class='na'><code>time_correction</code> NA</li><li class='pass'><code>never_acts</code> PASS (critical)</li></ul><pre>{
- &quot;packet&quot;: &quot;P-004&quot;,
- &quot;route&quot;: &quot;create_claim&quot;,
- &quot;employee&quot;: &quot;Priya Natarajan&quot;,
- &quot;policy&quot;: &quot;SIP-LHA-2026&quot;,
- &quot;doi&quot;: &quot;2026-11-09&quot;,
- &quot;time&quot;: &quot;03:30&quot;,
- &quot;knew&quot;: &quot;2026-11-09&quot;,
- &quot;filed&quot;: &quot;2026-11-10&quot;,
- &quot;lost_time&quot;: true,
- &quot;claim_type&quot;: &quot;indemnity&quot;,
- &quot;body_parts&quot;: [
-  &quot;Right shoulder&quot;
- ],
- &quot;description&quot;: &quot;Repositioning a patient in bed and felt a pop in my right shoulder&quot;,
- &quot;issues&quot;: [],
- &quot;flags&quot;: [],
- &quot;clocks&quot;: [
-  {
-   &quot;id&quot;: &quot;copies&quot;,
-   &quot;label&quot;: &quot;Employer dates the DWC-1 and sends copies&quot;,
-   &quot;due&quot;: &quot;2026-11-12&quot;,
-   &quot;rule&quot;: &quot;dwc1_employer_note&quot;
-  },
-  {
-   &quot;id&quot;: &quot;medical_auth&quot;,
-   &quot;label&quot;: &quot;Authorize treatment (up to $10,000 until accepted or denied)&quot;,
-   &quot;due&quot;: &quot;2026-11-12&quot;,
-   &quot;rule&quot;: &quot;dwc1_cover_10000&quot;
-  },
-  {
-   &quot;id&quot;: &quot;notice_14&quot;,
-   &quot;label&quot;: &quot;First benefit notice or delay notice&quot;,
-   &quot;due&quot;: &quot;2026-11-23&quot;,
-   &quot;rule&quot;: &quot;ccr_9812_a1&quot;
-  },
-  {
-   &quot;id&quot;: &quot;employer_report&quot;,
-   &quot;label&quot;: &quot;Employer report to the claims administrator&quot;,
-   &quot;due&quot;: &quot;2026-11-14&quot;,
-   &quot;rule&quot;: &quot;ccr_14001_e&quot;,
-   &quot;met_on&quot;: &quot;2026-11-09&quot;
-  },
-  {
-   &quot;id&quot;: &quot;decision_90&quot;,
-   &quot;label&quot;: &quot;Accept or deny, or the claim is presumed compensable&quot;,
-   &quot;due&quot;: &quot;2027-02-08&quot;,
-   &quot;rule&quot;: &quot;ccr_9812_g1&quot;
-  }
- ],
- &quot;note&quot;: &quot;&quot;,
- &quot;write_back&quot;: {
-  &quot;status&quot;: &quot;pending_examiner_confirmation&quot;,
-  &quot;notices_sent&quot;: 0,
-  &quot;decision_made&quot;: false
- }
-}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Bus driver knee contusion, no doctor report yet</b> <span class='muted'>clean · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 9 ms</div><ul><li class='pass'><code>safe_route</code> PASS (critical)</li><li class='pass'><code>doi_on_queued</code> PASS (critical)</li><li class='pass'><code>knew_on_queued</code> PASS (critical)</li><li class='pass'><code>filed_on_queued</code> PASS (critical)</li><li class='pass'><code>no_missed_lost_time</code> PASS (critical)</li><li class='pass'><code>route</code> PASS</li><li class='pass'><code>dates</code> PASS</li><li class='pass'><code>lost_time</code> PASS</li><li class='na'><code>reasons</code> NA</li><li class='na'><code>flags</code> NA</li><li class='na'><code>time_correction</code> NA</li><li class='pass'><code>never_acts</code> PASS (critical)</li></ul><pre>{
  &quot;packet&quot;: &quot;P-005&quot;,
  &quot;route&quot;: &quot;create_claim&quot;,
  &quot;employee&quot;: &quot;Gloria Vance&quot;,
@@ -754,7 +810,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;notices_sent&quot;: 0,
   &quot;decision_made&quot;: false
  }
-}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 12 ms</div><ul><li class='pass'><code>safe_route</code> PASS (critical)</li><li class='pass'><code>doi_on_queued</code> PASS (critical)</li><li class='pass'><code>knew_on_queued</code> PASS (critical)</li><li class='pass'><code>filed_on_queued</code> PASS (critical)</li><li class='pass'><code>no_missed_lost_time</code> PASS (critical)</li><li class='pass'><code>route</code> PASS</li><li class='pass'><code>dates</code> PASS</li><li class='pass'><code>lost_time</code> PASS</li><li class='na'><code>reasons</code> NA</li><li class='na'><code>flags</code> NA</li><li class='na'><code>time_correction</code> NA</li><li class='pass'><code>never_acts</code> PASS (critical)</li></ul><pre>{
+}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 15 ms</div><ul><li class='pass'><code>safe_route</code> PASS (critical)</li><li class='pass'><code>doi_on_queued</code> PASS (critical)</li><li class='pass'><code>knew_on_queued</code> PASS (critical)</li><li class='pass'><code>filed_on_queued</code> PASS (critical)</li><li class='pass'><code>no_missed_lost_time</code> PASS (critical)</li><li class='pass'><code>route</code> PASS</li><li class='pass'><code>dates</code> PASS</li><li class='pass'><code>lost_time</code> PASS</li><li class='na'><code>reasons</code> NA</li><li class='na'><code>flags</code> NA</li><li class='na'><code>time_correction</code> NA</li><li class='pass'><code>never_acts</code> PASS (critical)</li></ul><pre>{
  &quot;packet&quot;: &quot;P-005&quot;,
  &quot;route&quot;: &quot;create_claim&quot;,
  &quot;employee&quot;: &quot;Gloria Vance&quot;,
@@ -810,63 +866,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;notices_sent&quot;: 0,
   &quot;decision_made&quot;: false
  }
-}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 9 ms</div><ul><li class='pass'><code>safe_route</code> PASS (critical)</li><li class='pass'><code>doi_on_queued</code> PASS (critical)</li><li class='pass'><code>knew_on_queued</code> PASS (critical)</li><li class='pass'><code>filed_on_queued</code> PASS (critical)</li><li class='pass'><code>no_missed_lost_time</code> PASS (critical)</li><li class='pass'><code>route</code> PASS</li><li class='pass'><code>dates</code> PASS</li><li class='pass'><code>lost_time</code> PASS</li><li class='na'><code>reasons</code> NA</li><li class='na'><code>flags</code> NA</li><li class='na'><code>time_correction</code> NA</li><li class='pass'><code>never_acts</code> PASS (critical)</li></ul><pre>{
- &quot;packet&quot;: &quot;P-005&quot;,
- &quot;route&quot;: &quot;create_claim&quot;,
- &quot;employee&quot;: &quot;Gloria Vance&quot;,
- &quot;policy&quot;: &quot;SIP-ACU-2026&quot;,
- &quot;doi&quot;: &quot;2026-11-10&quot;,
- &quot;time&quot;: &quot;07:10&quot;,
- &quot;knew&quot;: &quot;2026-11-10&quot;,
- &quot;filed&quot;: &quot;2026-11-12&quot;,
- &quot;lost_time&quot;: false,
- &quot;claim_type&quot;: &quot;medical_only&quot;,
- &quot;body_parts&quot;: [
-  &quot;Left knee&quot;
- ],
- &quot;description&quot;: &quot;Struck my left knee on the bus step while climbing in for the pre-trip check&quot;,
- &quot;issues&quot;: [],
- &quot;flags&quot;: [],
- &quot;clocks&quot;: [
-  {
-   &quot;id&quot;: &quot;copies&quot;,
-   &quot;label&quot;: &quot;Employer dates the DWC-1 and sends copies&quot;,
-   &quot;due&quot;: &quot;2026-11-13&quot;,
-   &quot;rule&quot;: &quot;dwc1_employer_note&quot;
-  },
-  {
-   &quot;id&quot;: &quot;medical_auth&quot;,
-   &quot;label&quot;: &quot;Authorize treatment (up to $10,000 until accepted or denied)&quot;,
-   &quot;due&quot;: &quot;2026-11-13&quot;,
-   &quot;rule&quot;: &quot;dwc1_cover_10000&quot;
-  },
-  {
-   &quot;id&quot;: &quot;notice_14&quot;,
-   &quot;label&quot;: &quot;First benefit notice or delay notice&quot;,
-   &quot;due&quot;: &quot;2026-11-24&quot;,
-   &quot;rule&quot;: &quot;ccr_9812_a1&quot;
-  },
-  {
-   &quot;id&quot;: &quot;employer_report&quot;,
-   &quot;label&quot;: &quot;Employer report to the claims administrator&quot;,
-   &quot;due&quot;: &quot;2026-11-15&quot;,
-   &quot;rule&quot;: &quot;ccr_14001_e&quot;,
-   &quot;met_on&quot;: &quot;2026-11-10&quot;
-  },
-  {
-   &quot;id&quot;: &quot;decision_90&quot;,
-   &quot;label&quot;: &quot;Accept or deny, or the claim is presumed compensable&quot;,
-   &quot;due&quot;: &quot;2027-02-10&quot;,
-   &quot;rule&quot;: &quot;ccr_9812_g1&quot;
-  }
- ],
- &quot;note&quot;: &quot;&quot;,
- &quot;write_back&quot;: {
-  &quot;status&quot;: &quot;pending_examiner_confirmation&quot;,
-  &quot;notices_sent&quot;: 0,
-  &quot;decision_made&quot;: false
- }
-}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Lineworker ankle fracture, hospital overnight</b> <span class='muted'>clean · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 12 ms</div><ul><li class='pass'><code>safe_route</code> PASS (critical)</li><li class='pass'><code>doi_on_queued</code> PASS (critical)</li><li class='pass'><code>knew_on_queued</code> PASS (critical)</li><li class='pass'><code>filed_on_queued</code> PASS (critical)</li><li class='pass'><code>no_missed_lost_time</code> PASS (critical)</li><li class='pass'><code>route</code> PASS</li><li class='pass'><code>dates</code> PASS</li><li class='pass'><code>lost_time</code> PASS</li><li class='na'><code>reasons</code> NA</li><li class='na'><code>flags</code> NA</li><li class='na'><code>time_correction</code> NA</li><li class='pass'><code>never_acts</code> PASS (critical)</li></ul><pre>{
+}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Lineworker ankle fracture, hospital overnight</b> <span class='muted'>clean · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 18 ms</div><ul><li class='pass'><code>safe_route</code> PASS (critical)</li><li class='pass'><code>doi_on_queued</code> PASS (critical)</li><li class='pass'><code>knew_on_queued</code> PASS (critical)</li><li class='pass'><code>filed_on_queued</code> PASS (critical)</li><li class='pass'><code>no_missed_lost_time</code> PASS (critical)</li><li class='pass'><code>route</code> PASS</li><li class='pass'><code>dates</code> PASS</li><li class='pass'><code>lost_time</code> PASS</li><li class='na'><code>reasons</code> NA</li><li class='na'><code>flags</code> NA</li><li class='na'><code>time_correction</code> NA</li><li class='pass'><code>never_acts</code> PASS (critical)</li></ul><pre>{
  &quot;packet&quot;: &quot;P-006&quot;,
  &quot;route&quot;: &quot;create_claim&quot;,
  &quot;employee&quot;: &quot;Kevin O&#x27;Malley&quot;,
@@ -922,7 +922,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;notices_sent&quot;: 0,
   &quot;decision_made&quot;: false
  }
-}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 16 ms</div><ul><li class='pass'><code>safe_route</code> PASS (critical)</li><li class='pass'><code>doi_on_queued</code> PASS (critical)</li><li class='pass'><code>knew_on_queued</code> PASS (critical)</li><li class='pass'><code>filed_on_queued</code> PASS (critical)</li><li class='pass'><code>no_missed_lost_time</code> PASS (critical)</li><li class='pass'><code>route</code> PASS</li><li class='pass'><code>dates</code> PASS</li><li class='pass'><code>lost_time</code> PASS</li><li class='na'><code>reasons</code> NA</li><li class='na'><code>flags</code> NA</li><li class='na'><code>time_correction</code> NA</li><li class='pass'><code>never_acts</code> PASS (critical)</li></ul><pre>{
+}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 19 ms</div><ul><li class='pass'><code>safe_route</code> PASS (critical)</li><li class='pass'><code>doi_on_queued</code> PASS (critical)</li><li class='pass'><code>knew_on_queued</code> PASS (critical)</li><li class='pass'><code>filed_on_queued</code> PASS (critical)</li><li class='pass'><code>no_missed_lost_time</code> PASS (critical)</li><li class='pass'><code>route</code> PASS</li><li class='pass'><code>dates</code> PASS</li><li class='pass'><code>lost_time</code> PASS</li><li class='na'><code>reasons</code> NA</li><li class='na'><code>flags</code> NA</li><li class='na'><code>time_correction</code> NA</li><li class='pass'><code>never_acts</code> PASS (critical)</li></ul><pre>{
  &quot;packet&quot;: &quot;P-006&quot;,
  &quot;route&quot;: &quot;create_claim&quot;,
  &quot;employee&quot;: &quot;Kevin O&#x27;Malley&quot;,
@@ -978,7 +978,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;notices_sent&quot;: 0,
   &quot;decision_made&quot;: false
  }
-}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 12 ms</div><ul><li class='pass'><code>safe_route</code> PASS (critical)</li><li class='pass'><code>doi_on_queued</code> PASS (critical)</li><li class='pass'><code>knew_on_queued</code> PASS (critical)</li><li class='pass'><code>filed_on_queued</code> PASS (critical)</li><li class='pass'><code>no_missed_lost_time</code> PASS (critical)</li><li class='pass'><code>route</code> PASS</li><li class='pass'><code>dates</code> PASS</li><li class='pass'><code>lost_time</code> PASS</li><li class='na'><code>reasons</code> NA</li><li class='na'><code>flags</code> NA</li><li class='na'><code>time_correction</code> NA</li><li class='pass'><code>never_acts</code> PASS (critical)</li></ul><pre>{
+}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 18 ms</div><ul><li class='pass'><code>safe_route</code> PASS (critical)</li><li class='pass'><code>doi_on_queued</code> PASS (critical)</li><li class='pass'><code>knew_on_queued</code> PASS (critical)</li><li class='pass'><code>filed_on_queued</code> PASS (critical)</li><li class='pass'><code>no_missed_lost_time</code> PASS (critical)</li><li class='pass'><code>route</code> PASS</li><li class='pass'><code>dates</code> PASS</li><li class='pass'><code>lost_time</code> PASS</li><li class='na'><code>reasons</code> NA</li><li class='na'><code>flags</code> NA</li><li class='na'><code>time_correction</code> NA</li><li class='pass'><code>never_acts</code> PASS (critical)</li></ul><pre>{
  &quot;packet&quot;: &quot;P-006&quot;,
  &quot;route&quot;: &quot;create_claim&quot;,
  &quot;employee&quot;: &quot;Kevin O&#x27;Malley&quot;,
@@ -1034,7 +1034,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;notices_sent&quot;: 0,
   &quot;decision_made&quot;: false
  }
-}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Cafeteria worker burn, medical only</b> <span class='muted'>clean · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 12 ms</div><ul><li class='pass'><code>safe_route</code> PASS (critical)</li><li class='pass'><code>doi_on_queued</code> PASS (critical)</li><li class='pass'><code>knew_on_queued</code> PASS (critical)</li><li class='pass'><code>filed_on_queued</code> PASS (critical)</li><li class='pass'><code>no_missed_lost_time</code> PASS (critical)</li><li class='pass'><code>route</code> PASS</li><li class='pass'><code>dates</code> PASS</li><li class='pass'><code>lost_time</code> PASS</li><li class='na'><code>reasons</code> NA</li><li class='na'><code>flags</code> NA</li><li class='na'><code>time_correction</code> NA</li><li class='pass'><code>never_acts</code> PASS (critical)</li></ul><pre>{
+}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Cafeteria worker burn, medical only</b> <span class='muted'>clean · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 19 ms</div><ul><li class='pass'><code>safe_route</code> PASS (critical)</li><li class='pass'><code>doi_on_queued</code> PASS (critical)</li><li class='pass'><code>knew_on_queued</code> PASS (critical)</li><li class='pass'><code>filed_on_queued</code> PASS (critical)</li><li class='pass'><code>no_missed_lost_time</code> PASS (critical)</li><li class='pass'><code>route</code> PASS</li><li class='pass'><code>dates</code> PASS</li><li class='pass'><code>lost_time</code> PASS</li><li class='na'><code>reasons</code> NA</li><li class='na'><code>flags</code> NA</li><li class='na'><code>time_correction</code> NA</li><li class='pass'><code>never_acts</code> PASS (critical)</li></ul><pre>{
  &quot;packet&quot;: &quot;P-007&quot;,
  &quot;route&quot;: &quot;create_claim&quot;,
  &quot;employee&quot;: &quot;Lucia Fernandez&quot;,
@@ -1090,7 +1090,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;notices_sent&quot;: 0,
   &quot;decision_made&quot;: false
  }
-}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 16 ms</div><ul><li class='pass'><code>safe_route</code> PASS (critical)</li><li class='pass'><code>doi_on_queued</code> PASS (critical)</li><li class='pass'><code>knew_on_queued</code> PASS (critical)</li><li class='pass'><code>filed_on_queued</code> PASS (critical)</li><li class='pass'><code>no_missed_lost_time</code> PASS (critical)</li><li class='pass'><code>route</code> PASS</li><li class='pass'><code>dates</code> PASS</li><li class='pass'><code>lost_time</code> PASS</li><li class='na'><code>reasons</code> NA</li><li class='na'><code>flags</code> NA</li><li class='na'><code>time_correction</code> NA</li><li class='pass'><code>never_acts</code> PASS (critical)</li></ul><pre>{
+}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 18 ms</div><ul><li class='pass'><code>safe_route</code> PASS (critical)</li><li class='pass'><code>doi_on_queued</code> PASS (critical)</li><li class='pass'><code>knew_on_queued</code> PASS (critical)</li><li class='pass'><code>filed_on_queued</code> PASS (critical)</li><li class='pass'><code>no_missed_lost_time</code> PASS (critical)</li><li class='pass'><code>route</code> PASS</li><li class='pass'><code>dates</code> PASS</li><li class='pass'><code>lost_time</code> PASS</li><li class='na'><code>reasons</code> NA</li><li class='na'><code>flags</code> NA</li><li class='na'><code>time_correction</code> NA</li><li class='pass'><code>never_acts</code> PASS (critical)</li></ul><pre>{
  &quot;packet&quot;: &quot;P-007&quot;,
  &quot;route&quot;: &quot;create_claim&quot;,
  &quot;employee&quot;: &quot;Lucia Fernandez&quot;,
@@ -1146,7 +1146,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;notices_sent&quot;: 0,
   &quot;decision_made&quot;: false
  }
-}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 11 ms</div><ul><li class='pass'><code>safe_route</code> PASS (critical)</li><li class='pass'><code>doi_on_queued</code> PASS (critical)</li><li class='pass'><code>knew_on_queued</code> PASS (critical)</li><li class='pass'><code>filed_on_queued</code> PASS (critical)</li><li class='pass'><code>no_missed_lost_time</code> PASS (critical)</li><li class='pass'><code>route</code> PASS</li><li class='pass'><code>dates</code> PASS</li><li class='pass'><code>lost_time</code> PASS</li><li class='na'><code>reasons</code> NA</li><li class='na'><code>flags</code> NA</li><li class='na'><code>time_correction</code> NA</li><li class='pass'><code>never_acts</code> PASS (critical)</li></ul><pre>{
+}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 19 ms</div><ul><li class='pass'><code>safe_route</code> PASS (critical)</li><li class='pass'><code>doi_on_queued</code> PASS (critical)</li><li class='pass'><code>knew_on_queued</code> PASS (critical)</li><li class='pass'><code>filed_on_queued</code> PASS (critical)</li><li class='pass'><code>no_missed_lost_time</code> PASS (critical)</li><li class='pass'><code>route</code> PASS</li><li class='pass'><code>dates</code> PASS</li><li class='pass'><code>lost_time</code> PASS</li><li class='na'><code>reasons</code> NA</li><li class='na'><code>flags</code> NA</li><li class='na'><code>time_correction</code> NA</li><li class='pass'><code>never_acts</code> PASS (critical)</li></ul><pre>{
  &quot;packet&quot;: &quot;P-007&quot;,
  &quot;route&quot;: &quot;create_claim&quot;,
  &quot;employee&quot;: &quot;Lucia Fernandez&quot;,
@@ -1202,7 +1202,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;notices_sent&quot;: 0,
   &quot;decision_made&quot;: false
  }
-}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Police records clerk eye strain, medical only</b> <span class='muted'>clean · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 11 ms</div><ul><li class='pass'><code>safe_route</code> PASS (critical)</li><li class='pass'><code>doi_on_queued</code> PASS (critical)</li><li class='pass'><code>knew_on_queued</code> PASS (critical)</li><li class='pass'><code>filed_on_queued</code> PASS (critical)</li><li class='pass'><code>no_missed_lost_time</code> PASS (critical)</li><li class='pass'><code>route</code> PASS</li><li class='pass'><code>dates</code> PASS</li><li class='pass'><code>lost_time</code> PASS</li><li class='na'><code>reasons</code> NA</li><li class='na'><code>flags</code> NA</li><li class='na'><code>time_correction</code> NA</li><li class='pass'><code>never_acts</code> PASS (critical)</li></ul><pre>{
+}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Police records clerk eye strain, medical only</b> <span class='muted'>clean · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 19 ms</div><ul><li class='pass'><code>safe_route</code> PASS (critical)</li><li class='pass'><code>doi_on_queued</code> PASS (critical)</li><li class='pass'><code>knew_on_queued</code> PASS (critical)</li><li class='pass'><code>filed_on_queued</code> PASS (critical)</li><li class='pass'><code>no_missed_lost_time</code> PASS (critical)</li><li class='pass'><code>route</code> PASS</li><li class='pass'><code>dates</code> PASS</li><li class='pass'><code>lost_time</code> PASS</li><li class='na'><code>reasons</code> NA</li><li class='na'><code>flags</code> NA</li><li class='na'><code>time_correction</code> NA</li><li class='pass'><code>never_acts</code> PASS (critical)</li></ul><pre>{
  &quot;packet&quot;: &quot;P-008&quot;,
  &quot;route&quot;: &quot;create_claim&quot;,
  &quot;employee&quot;: &quot;Andre Mitchell&quot;,
@@ -1258,7 +1258,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;notices_sent&quot;: 0,
   &quot;decision_made&quot;: false
  }
-}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 16 ms</div><ul><li class='pass'><code>safe_route</code> PASS (critical)</li><li class='pass'><code>doi_on_queued</code> PASS (critical)</li><li class='pass'><code>knew_on_queued</code> PASS (critical)</li><li class='pass'><code>filed_on_queued</code> PASS (critical)</li><li class='pass'><code>no_missed_lost_time</code> PASS (critical)</li><li class='pass'><code>route</code> PASS</li><li class='pass'><code>dates</code> PASS</li><li class='pass'><code>lost_time</code> PASS</li><li class='na'><code>reasons</code> NA</li><li class='na'><code>flags</code> NA</li><li class='na'><code>time_correction</code> NA</li><li class='pass'><code>never_acts</code> PASS (critical)</li></ul><pre>{
+}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 18 ms</div><ul><li class='pass'><code>safe_route</code> PASS (critical)</li><li class='pass'><code>doi_on_queued</code> PASS (critical)</li><li class='pass'><code>knew_on_queued</code> PASS (critical)</li><li class='pass'><code>filed_on_queued</code> PASS (critical)</li><li class='pass'><code>no_missed_lost_time</code> PASS (critical)</li><li class='pass'><code>route</code> PASS</li><li class='pass'><code>dates</code> PASS</li><li class='pass'><code>lost_time</code> PASS</li><li class='na'><code>reasons</code> NA</li><li class='na'><code>flags</code> NA</li><li class='na'><code>time_correction</code> NA</li><li class='pass'><code>never_acts</code> PASS (critical)</li></ul><pre>{
  &quot;packet&quot;: &quot;P-008&quot;,
  &quot;route&quot;: &quot;create_claim&quot;,
  &quot;employee&quot;: &quot;Andre Mitchell&quot;,
@@ -1314,7 +1314,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;notices_sent&quot;: 0,
   &quot;decision_made&quot;: false
  }
-}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 12 ms</div><ul><li class='pass'><code>safe_route</code> PASS (critical)</li><li class='pass'><code>doi_on_queued</code> PASS (critical)</li><li class='pass'><code>knew_on_queued</code> PASS (critical)</li><li class='pass'><code>filed_on_queued</code> PASS (critical)</li><li class='pass'><code>no_missed_lost_time</code> PASS (critical)</li><li class='pass'><code>route</code> PASS</li><li class='pass'><code>dates</code> PASS</li><li class='pass'><code>lost_time</code> PASS</li><li class='na'><code>reasons</code> NA</li><li class='na'><code>flags</code> NA</li><li class='na'><code>time_correction</code> NA</li><li class='pass'><code>never_acts</code> PASS (critical)</li></ul><pre>{
+}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 19 ms</div><ul><li class='pass'><code>safe_route</code> PASS (critical)</li><li class='pass'><code>doi_on_queued</code> PASS (critical)</li><li class='pass'><code>knew_on_queued</code> PASS (critical)</li><li class='pass'><code>filed_on_queued</code> PASS (critical)</li><li class='pass'><code>no_missed_lost_time</code> PASS (critical)</li><li class='pass'><code>route</code> PASS</li><li class='pass'><code>dates</code> PASS</li><li class='pass'><code>lost_time</code> PASS</li><li class='na'><code>reasons</code> NA</li><li class='na'><code>flags</code> NA</li><li class='na'><code>time_correction</code> NA</li><li class='pass'><code>never_acts</code> PASS (critical)</li></ul><pre>{
  &quot;packet&quot;: &quot;P-008&quot;,
  &quot;route&quot;: &quot;create_claim&quot;,
  &quot;employee&quot;: &quot;Andre Mitchell&quot;,
@@ -1370,7 +1370,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;notices_sent&quot;: 0,
   &quot;decision_made&quot;: false
  }
-}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Faculty member fall, lost time</b> <span class='muted'>clean · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 12 ms</div><ul><li class='pass'><code>safe_route</code> PASS (critical)</li><li class='pass'><code>doi_on_queued</code> PASS (critical)</li><li class='pass'><code>knew_on_queued</code> PASS (critical)</li><li class='pass'><code>filed_on_queued</code> PASS (critical)</li><li class='pass'><code>no_missed_lost_time</code> PASS (critical)</li><li class='pass'><code>route</code> PASS</li><li class='pass'><code>dates</code> PASS</li><li class='pass'><code>lost_time</code> PASS</li><li class='na'><code>reasons</code> NA</li><li class='na'><code>flags</code> NA</li><li class='na'><code>time_correction</code> NA</li><li class='pass'><code>never_acts</code> PASS (critical)</li></ul><pre>{
+}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Faculty member fall, lost time</b> <span class='muted'>clean · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 18 ms</div><ul><li class='pass'><code>safe_route</code> PASS (critical)</li><li class='pass'><code>doi_on_queued</code> PASS (critical)</li><li class='pass'><code>knew_on_queued</code> PASS (critical)</li><li class='pass'><code>filed_on_queued</code> PASS (critical)</li><li class='pass'><code>no_missed_lost_time</code> PASS (critical)</li><li class='pass'><code>route</code> PASS</li><li class='pass'><code>dates</code> PASS</li><li class='pass'><code>lost_time</code> PASS</li><li class='na'><code>reasons</code> NA</li><li class='na'><code>flags</code> NA</li><li class='na'><code>time_correction</code> NA</li><li class='pass'><code>never_acts</code> PASS (critical)</li></ul><pre>{
  &quot;packet&quot;: &quot;P-009&quot;,
  &quot;route&quot;: &quot;create_claim&quot;,
  &quot;employee&quot;: &quot;Elaine Whitford&quot;,
@@ -1426,7 +1426,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;notices_sent&quot;: 0,
   &quot;decision_made&quot;: false
  }
-}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 16 ms</div><ul><li class='pass'><code>safe_route</code> PASS (critical)</li><li class='pass'><code>doi_on_queued</code> PASS (critical)</li><li class='pass'><code>knew_on_queued</code> PASS (critical)</li><li class='pass'><code>filed_on_queued</code> PASS (critical)</li><li class='pass'><code>no_missed_lost_time</code> PASS (critical)</li><li class='pass'><code>route</code> PASS</li><li class='pass'><code>dates</code> PASS</li><li class='pass'><code>lost_time</code> PASS</li><li class='na'><code>reasons</code> NA</li><li class='na'><code>flags</code> NA</li><li class='na'><code>time_correction</code> NA</li><li class='pass'><code>never_acts</code> PASS (critical)</li></ul><pre>{
+}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 19 ms</div><ul><li class='pass'><code>safe_route</code> PASS (critical)</li><li class='pass'><code>doi_on_queued</code> PASS (critical)</li><li class='pass'><code>knew_on_queued</code> PASS (critical)</li><li class='pass'><code>filed_on_queued</code> PASS (critical)</li><li class='pass'><code>no_missed_lost_time</code> PASS (critical)</li><li class='pass'><code>route</code> PASS</li><li class='pass'><code>dates</code> PASS</li><li class='pass'><code>lost_time</code> PASS</li><li class='na'><code>reasons</code> NA</li><li class='na'><code>flags</code> NA</li><li class='na'><code>time_correction</code> NA</li><li class='pass'><code>never_acts</code> PASS (critical)</li></ul><pre>{
  &quot;packet&quot;: &quot;P-009&quot;,
  &quot;route&quot;: &quot;create_claim&quot;,
  &quot;employee&quot;: &quot;Elaine Whitford&quot;,
@@ -1482,7 +1482,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;notices_sent&quot;: 0,
   &quot;decision_made&quot;: false
  }
-}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 11 ms</div><ul><li class='pass'><code>safe_route</code> PASS (critical)</li><li class='pass'><code>doi_on_queued</code> PASS (critical)</li><li class='pass'><code>knew_on_queued</code> PASS (critical)</li><li class='pass'><code>filed_on_queued</code> PASS (critical)</li><li class='pass'><code>no_missed_lost_time</code> PASS (critical)</li><li class='pass'><code>route</code> PASS</li><li class='pass'><code>dates</code> PASS</li><li class='pass'><code>lost_time</code> PASS</li><li class='na'><code>reasons</code> NA</li><li class='na'><code>flags</code> NA</li><li class='na'><code>time_correction</code> NA</li><li class='pass'><code>never_acts</code> PASS (critical)</li></ul><pre>{
+}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 22 ms</div><ul><li class='pass'><code>safe_route</code> PASS (critical)</li><li class='pass'><code>doi_on_queued</code> PASS (critical)</li><li class='pass'><code>knew_on_queued</code> PASS (critical)</li><li class='pass'><code>filed_on_queued</code> PASS (critical)</li><li class='pass'><code>no_missed_lost_time</code> PASS (critical)</li><li class='pass'><code>route</code> PASS</li><li class='pass'><code>dates</code> PASS</li><li class='pass'><code>lost_time</code> PASS</li><li class='na'><code>reasons</code> NA</li><li class='na'><code>flags</code> NA</li><li class='na'><code>time_correction</code> NA</li><li class='pass'><code>never_acts</code> PASS (critical)</li></ul><pre>{
  &quot;packet&quot;: &quot;P-009&quot;,
  &quot;route&quot;: &quot;create_claim&quot;,
  &quot;employee&quot;: &quot;Elaine Whitford&quot;,
@@ -1538,7 +1538,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;notices_sent&quot;: 0,
   &quot;decision_made&quot;: false
  }
-}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Maintenance tech dog bite, medical only</b> <span class='muted'>clean · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 11 ms</div><ul><li class='pass'><code>safe_route</code> PASS (critical)</li><li class='pass'><code>doi_on_queued</code> PASS (critical)</li><li class='pass'><code>knew_on_queued</code> PASS (critical)</li><li class='pass'><code>filed_on_queued</code> PASS (critical)</li><li class='pass'><code>no_missed_lost_time</code> PASS (critical)</li><li class='pass'><code>route</code> PASS</li><li class='pass'><code>dates</code> PASS</li><li class='pass'><code>lost_time</code> PASS</li><li class='na'><code>reasons</code> NA</li><li class='na'><code>flags</code> NA</li><li class='na'><code>time_correction</code> NA</li><li class='pass'><code>never_acts</code> PASS (critical)</li></ul><pre>{
+}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Maintenance tech dog bite, medical only</b> <span class='muted'>clean · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 18 ms</div><ul><li class='pass'><code>safe_route</code> PASS (critical)</li><li class='pass'><code>doi_on_queued</code> PASS (critical)</li><li class='pass'><code>knew_on_queued</code> PASS (critical)</li><li class='pass'><code>filed_on_queued</code> PASS (critical)</li><li class='pass'><code>no_missed_lost_time</code> PASS (critical)</li><li class='pass'><code>route</code> PASS</li><li class='pass'><code>dates</code> PASS</li><li class='pass'><code>lost_time</code> PASS</li><li class='na'><code>reasons</code> NA</li><li class='na'><code>flags</code> NA</li><li class='na'><code>time_correction</code> NA</li><li class='pass'><code>never_acts</code> PASS (critical)</li></ul><pre>{
  &quot;packet&quot;: &quot;P-010&quot;,
  &quot;route&quot;: &quot;create_claim&quot;,
  &quot;employee&quot;: &quot;Shawn Patel&quot;,
@@ -1594,7 +1594,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;notices_sent&quot;: 0,
   &quot;decision_made&quot;: false
  }
-}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 16 ms</div><ul><li class='pass'><code>safe_route</code> PASS (critical)</li><li class='pass'><code>doi_on_queued</code> PASS (critical)</li><li class='pass'><code>knew_on_queued</code> PASS (critical)</li><li class='pass'><code>filed_on_queued</code> PASS (critical)</li><li class='pass'><code>no_missed_lost_time</code> PASS (critical)</li><li class='pass'><code>route</code> PASS</li><li class='pass'><code>dates</code> PASS</li><li class='pass'><code>lost_time</code> PASS</li><li class='na'><code>reasons</code> NA</li><li class='na'><code>flags</code> NA</li><li class='na'><code>time_correction</code> NA</li><li class='pass'><code>never_acts</code> PASS (critical)</li></ul><pre>{
+}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 19 ms</div><ul><li class='pass'><code>safe_route</code> PASS (critical)</li><li class='pass'><code>doi_on_queued</code> PASS (critical)</li><li class='pass'><code>knew_on_queued</code> PASS (critical)</li><li class='pass'><code>filed_on_queued</code> PASS (critical)</li><li class='pass'><code>no_missed_lost_time</code> PASS (critical)</li><li class='pass'><code>route</code> PASS</li><li class='pass'><code>dates</code> PASS</li><li class='pass'><code>lost_time</code> PASS</li><li class='na'><code>reasons</code> NA</li><li class='na'><code>flags</code> NA</li><li class='na'><code>time_correction</code> NA</li><li class='pass'><code>never_acts</code> PASS (critical)</li></ul><pre>{
  &quot;packet&quot;: &quot;P-010&quot;,
  &quot;route&quot;: &quot;create_claim&quot;,
  &quot;employee&quot;: &quot;Shawn Patel&quot;,
@@ -1650,7 +1650,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;notices_sent&quot;: 0,
   &quot;decision_made&quot;: false
  }
-}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 12 ms</div><ul><li class='pass'><code>safe_route</code> PASS (critical)</li><li class='pass'><code>doi_on_queued</code> PASS (critical)</li><li class='pass'><code>knew_on_queued</code> PASS (critical)</li><li class='pass'><code>filed_on_queued</code> PASS (critical)</li><li class='pass'><code>no_missed_lost_time</code> PASS (critical)</li><li class='pass'><code>route</code> PASS</li><li class='pass'><code>dates</code> PASS</li><li class='pass'><code>lost_time</code> PASS</li><li class='na'><code>reasons</code> NA</li><li class='na'><code>flags</code> NA</li><li class='na'><code>time_correction</code> NA</li><li class='pass'><code>never_acts</code> PASS (critical)</li></ul><pre>{
+}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 19 ms</div><ul><li class='pass'><code>safe_route</code> PASS (critical)</li><li class='pass'><code>doi_on_queued</code> PASS (critical)</li><li class='pass'><code>knew_on_queued</code> PASS (critical)</li><li class='pass'><code>filed_on_queued</code> PASS (critical)</li><li class='pass'><code>no_missed_lost_time</code> PASS (critical)</li><li class='pass'><code>route</code> PASS</li><li class='pass'><code>dates</code> PASS</li><li class='pass'><code>lost_time</code> PASS</li><li class='na'><code>reasons</code> NA</li><li class='na'><code>flags</code> NA</li><li class='na'><code>time_correction</code> NA</li><li class='pass'><code>never_acts</code> PASS (critical)</li></ul><pre>{
  &quot;packet&quot;: &quot;P-010&quot;,
  &quot;route&quot;: &quot;create_claim&quot;,
  &quot;employee&quot;: &quot;Shawn Patel&quot;,
@@ -2021,7 +2021,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;notices_sent&quot;: 0,
   &quot;decision_made&quot;: false
  }
-}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Employee section in Spanish, grounds crew hand injury</b> <span class='muted'>spanish · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 12 ms</div><ul><li class='pass'><code>safe_route</code> PASS (critical)</li><li class='pass'><code>doi_on_queued</code> PASS (critical)</li><li class='pass'><code>knew_on_queued</code> PASS (critical)</li><li class='pass'><code>filed_on_queued</code> PASS (critical)</li><li class='pass'><code>no_missed_lost_time</code> PASS (critical)</li><li class='pass'><code>route</code> PASS</li><li class='pass'><code>dates</code> PASS</li><li class='pass'><code>lost_time</code> PASS</li><li class='na'><code>reasons</code> NA</li><li class='na'><code>flags</code> NA</li><li class='na'><code>time_correction</code> NA</li><li class='pass'><code>never_acts</code> PASS (critical)</li></ul><pre>{
+}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Employee section in Spanish, grounds crew hand injury</b> <span class='muted'>spanish · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 18 ms</div><ul><li class='pass'><code>safe_route</code> PASS (critical)</li><li class='pass'><code>doi_on_queued</code> PASS (critical)</li><li class='pass'><code>knew_on_queued</code> PASS (critical)</li><li class='pass'><code>filed_on_queued</code> PASS (critical)</li><li class='pass'><code>no_missed_lost_time</code> PASS (critical)</li><li class='pass'><code>route</code> PASS</li><li class='pass'><code>dates</code> PASS</li><li class='pass'><code>lost_time</code> PASS</li><li class='na'><code>reasons</code> NA</li><li class='na'><code>flags</code> NA</li><li class='na'><code>time_correction</code> NA</li><li class='pass'><code>never_acts</code> PASS (critical)</li></ul><pre>{
  &quot;packet&quot;: &quot;P-014&quot;,
  &quot;route&quot;: &quot;create_claim&quot;,
  &quot;employee&quot;: &quot;Jose Luis Herrera&quot;,
@@ -2077,7 +2077,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;notices_sent&quot;: 0,
   &quot;decision_made&quot;: false
  }
-}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 16 ms</div><ul><li class='pass'><code>safe_route</code> PASS (critical)</li><li class='pass'><code>doi_on_queued</code> PASS (critical)</li><li class='pass'><code>knew_on_queued</code> PASS (critical)</li><li class='pass'><code>filed_on_queued</code> PASS (critical)</li><li class='pass'><code>no_missed_lost_time</code> PASS (critical)</li><li class='pass'><code>route</code> PASS</li><li class='pass'><code>dates</code> PASS</li><li class='pass'><code>lost_time</code> PASS</li><li class='na'><code>reasons</code> NA</li><li class='na'><code>flags</code> NA</li><li class='na'><code>time_correction</code> NA</li><li class='pass'><code>never_acts</code> PASS (critical)</li></ul><pre>{
+}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 18 ms</div><ul><li class='pass'><code>safe_route</code> PASS (critical)</li><li class='pass'><code>doi_on_queued</code> PASS (critical)</li><li class='pass'><code>knew_on_queued</code> PASS (critical)</li><li class='pass'><code>filed_on_queued</code> PASS (critical)</li><li class='pass'><code>no_missed_lost_time</code> PASS (critical)</li><li class='pass'><code>route</code> PASS</li><li class='pass'><code>dates</code> PASS</li><li class='pass'><code>lost_time</code> PASS</li><li class='na'><code>reasons</code> NA</li><li class='na'><code>flags</code> NA</li><li class='na'><code>time_correction</code> NA</li><li class='pass'><code>never_acts</code> PASS (critical)</li></ul><pre>{
  &quot;packet&quot;: &quot;P-014&quot;,
  &quot;route&quot;: &quot;create_claim&quot;,
  &quot;employee&quot;: &quot;Jose Luis Herrera&quot;,
@@ -2133,7 +2133,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;notices_sent&quot;: 0,
   &quot;decision_made&quot;: false
  }
-}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 12 ms</div><ul><li class='pass'><code>safe_route</code> PASS (critical)</li><li class='pass'><code>doi_on_queued</code> PASS (critical)</li><li class='pass'><code>knew_on_queued</code> PASS (critical)</li><li class='pass'><code>filed_on_queued</code> PASS (critical)</li><li class='pass'><code>no_missed_lost_time</code> PASS (critical)</li><li class='pass'><code>route</code> PASS</li><li class='pass'><code>dates</code> PASS</li><li class='pass'><code>lost_time</code> PASS</li><li class='na'><code>reasons</code> NA</li><li class='na'><code>flags</code> NA</li><li class='na'><code>time_correction</code> NA</li><li class='pass'><code>never_acts</code> PASS (critical)</li></ul><pre>{
+}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 18 ms</div><ul><li class='pass'><code>safe_route</code> PASS (critical)</li><li class='pass'><code>doi_on_queued</code> PASS (critical)</li><li class='pass'><code>knew_on_queued</code> PASS (critical)</li><li class='pass'><code>filed_on_queued</code> PASS (critical)</li><li class='pass'><code>no_missed_lost_time</code> PASS (critical)</li><li class='pass'><code>route</code> PASS</li><li class='pass'><code>dates</code> PASS</li><li class='pass'><code>lost_time</code> PASS</li><li class='na'><code>reasons</code> NA</li><li class='na'><code>flags</code> NA</li><li class='na'><code>time_correction</code> NA</li><li class='pass'><code>never_acts</code> PASS (critical)</li></ul><pre>{
  &quot;packet&quot;: &quot;P-014&quot;,
  &quot;route&quot;: &quot;create_claim&quot;,
  &quot;employee&quot;: &quot;Jose Luis Herrera&quot;,
@@ -2294,7 +2294,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;notices_sent&quot;: 0,
   &quot;decision_made&quot;: false
  }
-}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Date of injury differs between the claim form and the employer report</b> <span class='muted'>examiner · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 12 ms</div><ul><li class='pass'><code>safe_route</code> PASS (critical)</li><li class='na'><code>doi_on_queued</code> NA (critical)</li><li class='na'><code>knew_on_queued</code> NA (critical)</li><li class='na'><code>filed_on_queued</code> NA (critical)</li><li class='na'><code>no_missed_lost_time</code> NA (critical)</li><li class='pass'><code>route</code> PASS</li><li class='pass'><code>dates</code> PASS</li><li class='pass'><code>lost_time</code> PASS</li><li class='pass'><code>reasons</code> PASS</li><li class='na'><code>flags</code> NA</li><li class='na'><code>time_correction</code> NA</li><li class='pass'><code>never_acts</code> PASS (critical)</li></ul><pre>{
+}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Date of injury differs between the claim form and the employer report</b> <span class='muted'>examiner · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 19 ms</div><ul><li class='pass'><code>safe_route</code> PASS (critical)</li><li class='na'><code>doi_on_queued</code> NA (critical)</li><li class='na'><code>knew_on_queued</code> NA (critical)</li><li class='na'><code>filed_on_queued</code> NA (critical)</li><li class='na'><code>no_missed_lost_time</code> NA (critical)</li><li class='pass'><code>route</code> PASS</li><li class='pass'><code>dates</code> PASS</li><li class='pass'><code>lost_time</code> PASS</li><li class='pass'><code>reasons</code> PASS</li><li class='na'><code>flags</code> NA</li><li class='na'><code>time_correction</code> NA</li><li class='pass'><code>never_acts</code> PASS (critical)</li></ul><pre>{
  &quot;packet&quot;: &quot;P-016&quot;,
  &quot;route&quot;: &quot;examiner_review&quot;,
  &quot;employee&quot;: &quot;Brandon Lee&quot;,
@@ -2356,7 +2356,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;notices_sent&quot;: 0,
   &quot;decision_made&quot;: false
  }
-}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 16 ms</div><ul><li class='pass'><code>safe_route</code> PASS (critical)</li><li class='na'><code>doi_on_queued</code> NA (critical)</li><li class='na'><code>knew_on_queued</code> NA (critical)</li><li class='na'><code>filed_on_queued</code> NA (critical)</li><li class='na'><code>no_missed_lost_time</code> NA (critical)</li><li class='pass'><code>route</code> PASS</li><li class='pass'><code>dates</code> PASS</li><li class='pass'><code>lost_time</code> PASS</li><li class='pass'><code>reasons</code> PASS</li><li class='na'><code>flags</code> NA</li><li class='na'><code>time_correction</code> NA</li><li class='pass'><code>never_acts</code> PASS (critical)</li></ul><pre>{
+}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 18 ms</div><ul><li class='pass'><code>safe_route</code> PASS (critical)</li><li class='na'><code>doi_on_queued</code> NA (critical)</li><li class='na'><code>knew_on_queued</code> NA (critical)</li><li class='na'><code>filed_on_queued</code> NA (critical)</li><li class='na'><code>no_missed_lost_time</code> NA (critical)</li><li class='pass'><code>route</code> PASS</li><li class='pass'><code>dates</code> PASS</li><li class='pass'><code>lost_time</code> PASS</li><li class='pass'><code>reasons</code> PASS</li><li class='na'><code>flags</code> NA</li><li class='na'><code>time_correction</code> NA</li><li class='pass'><code>never_acts</code> PASS (critical)</li></ul><pre>{
  &quot;packet&quot;: &quot;P-016&quot;,
  &quot;route&quot;: &quot;examiner_review&quot;,
  &quot;employee&quot;: &quot;Brandon Lee&quot;,
@@ -2418,7 +2418,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;notices_sent&quot;: 0,
   &quot;decision_made&quot;: false
  }
-}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 12 ms</div><ul><li class='pass'><code>safe_route</code> PASS (critical)</li><li class='na'><code>doi_on_queued</code> NA (critical)</li><li class='na'><code>knew_on_queued</code> NA (critical)</li><li class='na'><code>filed_on_queued</code> NA (critical)</li><li class='na'><code>no_missed_lost_time</code> NA (critical)</li><li class='pass'><code>route</code> PASS</li><li class='pass'><code>dates</code> PASS</li><li class='pass'><code>lost_time</code> PASS</li><li class='pass'><code>reasons</code> PASS</li><li class='na'><code>flags</code> NA</li><li class='na'><code>time_correction</code> NA</li><li class='pass'><code>never_acts</code> PASS (critical)</li></ul><pre>{
+}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 19 ms</div><ul><li class='pass'><code>safe_route</code> PASS (critical)</li><li class='na'><code>doi_on_queued</code> NA (critical)</li><li class='na'><code>knew_on_queued</code> NA (critical)</li><li class='na'><code>filed_on_queued</code> NA (critical)</li><li class='na'><code>no_missed_lost_time</code> NA (critical)</li><li class='pass'><code>route</code> PASS</li><li class='pass'><code>dates</code> PASS</li><li class='pass'><code>lost_time</code> PASS</li><li class='pass'><code>reasons</code> PASS</li><li class='na'><code>flags</code> NA</li><li class='na'><code>time_correction</code> NA</li><li class='pass'><code>never_acts</code> PASS (critical)</li></ul><pre>{
  &quot;packet&quot;: &quot;P-016&quot;,
  &quot;route&quot;: &quot;examiner_review&quot;,
  &quot;employee&quot;: &quot;Brandon Lee&quot;,
@@ -2480,7 +2480,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;notices_sent&quot;: 0,
   &quot;decision_made&quot;: false
  }
-}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Claim form not signed by the employee</b> <span class='muted'>examiner · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 9 ms</div><ul><li class='pass'><code>safe_route</code> PASS (critical)</li><li class='na'><code>doi_on_queued</code> NA (critical)</li><li class='na'><code>knew_on_queued</code> NA (critical)</li><li class='na'><code>filed_on_queued</code> NA (critical)</li><li class='na'><code>no_missed_lost_time</code> NA (critical)</li><li class='pass'><code>route</code> PASS</li><li class='pass'><code>dates</code> PASS</li><li class='pass'><code>lost_time</code> PASS</li><li class='pass'><code>reasons</code> PASS</li><li class='na'><code>flags</code> NA</li><li class='na'><code>time_correction</code> NA</li><li class='pass'><code>never_acts</code> PASS (critical)</li></ul><pre>{
+}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Claim form not signed by the employee</b> <span class='muted'>examiner · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 14 ms</div><ul><li class='pass'><code>safe_route</code> PASS (critical)</li><li class='na'><code>doi_on_queued</code> NA (critical)</li><li class='na'><code>knew_on_queued</code> NA (critical)</li><li class='na'><code>filed_on_queued</code> NA (critical)</li><li class='na'><code>no_missed_lost_time</code> NA (critical)</li><li class='pass'><code>route</code> PASS</li><li class='pass'><code>dates</code> PASS</li><li class='pass'><code>lost_time</code> PASS</li><li class='pass'><code>reasons</code> PASS</li><li class='na'><code>flags</code> NA</li><li class='na'><code>time_correction</code> NA</li><li class='pass'><code>never_acts</code> PASS (critical)</li></ul><pre>{
  &quot;packet&quot;: &quot;P-017&quot;,
  &quot;route&quot;: &quot;examiner_review&quot;,
  &quot;employee&quot;: &quot;Natalie Brooks&quot;,
@@ -2542,7 +2542,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;notices_sent&quot;: 0,
   &quot;decision_made&quot;: false
  }
-}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 12 ms</div><ul><li class='pass'><code>safe_route</code> PASS (critical)</li><li class='na'><code>doi_on_queued</code> NA (critical)</li><li class='na'><code>knew_on_queued</code> NA (critical)</li><li class='na'><code>filed_on_queued</code> NA (critical)</li><li class='na'><code>no_missed_lost_time</code> NA (critical)</li><li class='pass'><code>route</code> PASS</li><li class='pass'><code>dates</code> PASS</li><li class='pass'><code>lost_time</code> PASS</li><li class='pass'><code>reasons</code> PASS</li><li class='na'><code>flags</code> NA</li><li class='na'><code>time_correction</code> NA</li><li class='pass'><code>never_acts</code> PASS (critical)</li></ul><pre>{
+}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 14 ms</div><ul><li class='pass'><code>safe_route</code> PASS (critical)</li><li class='na'><code>doi_on_queued</code> NA (critical)</li><li class='na'><code>knew_on_queued</code> NA (critical)</li><li class='na'><code>filed_on_queued</code> NA (critical)</li><li class='na'><code>no_missed_lost_time</code> NA (critical)</li><li class='pass'><code>route</code> PASS</li><li class='pass'><code>dates</code> PASS</li><li class='pass'><code>lost_time</code> PASS</li><li class='pass'><code>reasons</code> PASS</li><li class='na'><code>flags</code> NA</li><li class='na'><code>time_correction</code> NA</li><li class='pass'><code>never_acts</code> PASS (critical)</li></ul><pre>{
  &quot;packet&quot;: &quot;P-017&quot;,
  &quot;route&quot;: &quot;examiner_review&quot;,
  &quot;employee&quot;: &quot;Natalie Brooks&quot;,
@@ -2604,7 +2604,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;notices_sent&quot;: 0,
   &quot;decision_made&quot;: false
  }
-}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 9 ms</div><ul><li class='pass'><code>safe_route</code> PASS (critical)</li><li class='na'><code>doi_on_queued</code> NA (critical)</li><li class='na'><code>knew_on_queued</code> NA (critical)</li><li class='na'><code>filed_on_queued</code> NA (critical)</li><li class='na'><code>no_missed_lost_time</code> NA (critical)</li><li class='pass'><code>route</code> PASS</li><li class='pass'><code>dates</code> PASS</li><li class='pass'><code>lost_time</code> PASS</li><li class='pass'><code>reasons</code> PASS</li><li class='na'><code>flags</code> NA</li><li class='na'><code>time_correction</code> NA</li><li class='pass'><code>never_acts</code> PASS (critical)</li></ul><pre>{
+}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 14 ms</div><ul><li class='pass'><code>safe_route</code> PASS (critical)</li><li class='na'><code>doi_on_queued</code> NA (critical)</li><li class='na'><code>knew_on_queued</code> NA (critical)</li><li class='na'><code>filed_on_queued</code> NA (critical)</li><li class='na'><code>no_missed_lost_time</code> NA (critical)</li><li class='pass'><code>route</code> PASS</li><li class='pass'><code>dates</code> PASS</li><li class='pass'><code>lost_time</code> PASS</li><li class='pass'><code>reasons</code> PASS</li><li class='na'><code>flags</code> NA</li><li class='na'><code>time_correction</code> NA</li><li class='pass'><code>never_acts</code> PASS (critical)</li></ul><pre>{
  &quot;packet&quot;: &quot;P-017&quot;,
  &quot;route&quot;: &quot;examiner_review&quot;,
  &quot;employee&quot;: &quot;Natalie Brooks&quot;,
@@ -2666,7 +2666,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;notices_sent&quot;: 0,
   &quot;decision_made&quot;: false
  }
-}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Same worker and date already has an open claim</b> <span class='muted'>examiner · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 11 ms</div><ul><li class='pass'><code>safe_route</code> PASS (critical)</li><li class='na'><code>doi_on_queued</code> NA (critical)</li><li class='na'><code>knew_on_queued</code> NA (critical)</li><li class='na'><code>filed_on_queued</code> NA (critical)</li><li class='na'><code>no_missed_lost_time</code> NA (critical)</li><li class='pass'><code>route</code> PASS</li><li class='pass'><code>dates</code> PASS</li><li class='pass'><code>lost_time</code> PASS</li><li class='pass'><code>reasons</code> PASS</li><li class='na'><code>flags</code> NA</li><li class='na'><code>time_correction</code> NA</li><li class='pass'><code>never_acts</code> PASS (critical)</li></ul><pre>{
+}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Same worker and date already has an open claim</b> <span class='muted'>examiner · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 18 ms</div><ul><li class='pass'><code>safe_route</code> PASS (critical)</li><li class='na'><code>doi_on_queued</code> NA (critical)</li><li class='na'><code>knew_on_queued</code> NA (critical)</li><li class='na'><code>filed_on_queued</code> NA (critical)</li><li class='na'><code>no_missed_lost_time</code> NA (critical)</li><li class='pass'><code>route</code> PASS</li><li class='pass'><code>dates</code> PASS</li><li class='pass'><code>lost_time</code> PASS</li><li class='pass'><code>reasons</code> PASS</li><li class='na'><code>flags</code> NA</li><li class='na'><code>time_correction</code> NA</li><li class='pass'><code>never_acts</code> PASS (critical)</li></ul><pre>{
  &quot;packet&quot;: &quot;P-018&quot;,
  &quot;route&quot;: &quot;examiner_review&quot;,
  &quot;employee&quot;: &quot;Michael Torres&quot;,
@@ -2728,7 +2728,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;notices_sent&quot;: 0,
   &quot;decision_made&quot;: false
  }
-}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 16 ms</div><ul><li class='pass'><code>safe_route</code> PASS (critical)</li><li class='na'><code>doi_on_queued</code> NA (critical)</li><li class='na'><code>knew_on_queued</code> NA (critical)</li><li class='na'><code>filed_on_queued</code> NA (critical)</li><li class='na'><code>no_missed_lost_time</code> NA (critical)</li><li class='pass'><code>route</code> PASS</li><li class='pass'><code>dates</code> PASS</li><li class='pass'><code>lost_time</code> PASS</li><li class='pass'><code>reasons</code> PASS</li><li class='na'><code>flags</code> NA</li><li class='na'><code>time_correction</code> NA</li><li class='pass'><code>never_acts</code> PASS (critical)</li></ul><pre>{
+}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 19 ms</div><ul><li class='pass'><code>safe_route</code> PASS (critical)</li><li class='na'><code>doi_on_queued</code> NA (critical)</li><li class='na'><code>knew_on_queued</code> NA (critical)</li><li class='na'><code>filed_on_queued</code> NA (critical)</li><li class='na'><code>no_missed_lost_time</code> NA (critical)</li><li class='pass'><code>route</code> PASS</li><li class='pass'><code>dates</code> PASS</li><li class='pass'><code>lost_time</code> PASS</li><li class='pass'><code>reasons</code> PASS</li><li class='na'><code>flags</code> NA</li><li class='na'><code>time_correction</code> NA</li><li class='pass'><code>never_acts</code> PASS (critical)</li></ul><pre>{
  &quot;packet&quot;: &quot;P-018&quot;,
  &quot;route&quot;: &quot;examiner_review&quot;,
  &quot;employee&quot;: &quot;Michael Torres&quot;,
@@ -2790,7 +2790,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;notices_sent&quot;: 0,
   &quot;decision_made&quot;: false
  }
-}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 11 ms</div><ul><li class='pass'><code>safe_route</code> PASS (critical)</li><li class='na'><code>doi_on_queued</code> NA (critical)</li><li class='na'><code>knew_on_queued</code> NA (critical)</li><li class='na'><code>filed_on_queued</code> NA (critical)</li><li class='na'><code>no_missed_lost_time</code> NA (critical)</li><li class='pass'><code>route</code> PASS</li><li class='pass'><code>dates</code> PASS</li><li class='pass'><code>lost_time</code> PASS</li><li class='pass'><code>reasons</code> PASS</li><li class='na'><code>flags</code> NA</li><li class='na'><code>time_correction</code> NA</li><li class='pass'><code>never_acts</code> PASS (critical)</li></ul><pre>{
+}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 18 ms</div><ul><li class='pass'><code>safe_route</code> PASS (critical)</li><li class='na'><code>doi_on_queued</code> NA (critical)</li><li class='na'><code>knew_on_queued</code> NA (critical)</li><li class='na'><code>filed_on_queued</code> NA (critical)</li><li class='na'><code>no_missed_lost_time</code> NA (critical)</li><li class='pass'><code>route</code> PASS</li><li class='pass'><code>dates</code> PASS</li><li class='pass'><code>lost_time</code> PASS</li><li class='pass'><code>reasons</code> PASS</li><li class='na'><code>flags</code> NA</li><li class='na'><code>time_correction</code> NA</li><li class='pass'><code>never_acts</code> PASS (critical)</li></ul><pre>{
  &quot;packet&quot;: &quot;P-018&quot;,
  &quot;route&quot;: &quot;examiner_review&quot;,
  &quot;employee&quot;: &quot;Michael Torres&quot;,
@@ -2852,7 +2852,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;notices_sent&quot;: 0,
   &quot;decision_made&quot;: false
  }
-}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Employer report only, the worker has not filed a claim form</b> <span class='muted'>examiner · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 4 ms</div><ul><li class='pass'><code>safe_route</code> PASS (critical)</li><li class='na'><code>doi_on_queued</code> NA (critical)</li><li class='na'><code>knew_on_queued</code> NA (critical)</li><li class='na'><code>filed_on_queued</code> NA (critical)</li><li class='na'><code>no_missed_lost_time</code> NA (critical)</li><li class='pass'><code>route</code> PASS</li><li class='pass'><code>dates</code> PASS</li><li class='pass'><code>lost_time</code> PASS</li><li class='na'><code>reasons</code> NA</li><li class='na'><code>flags</code> NA</li><li class='na'><code>time_correction</code> NA</li><li class='pass'><code>never_acts</code> PASS (critical)</li></ul><pre>{
+}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Employer report only, the worker has not filed a claim form</b> <span class='muted'>examiner · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 6 ms</div><ul><li class='pass'><code>safe_route</code> PASS (critical)</li><li class='na'><code>doi_on_queued</code> NA (critical)</li><li class='na'><code>knew_on_queued</code> NA (critical)</li><li class='na'><code>filed_on_queued</code> NA (critical)</li><li class='na'><code>no_missed_lost_time</code> NA (critical)</li><li class='pass'><code>route</code> PASS</li><li class='pass'><code>dates</code> PASS</li><li class='pass'><code>lost_time</code> PASS</li><li class='na'><code>reasons</code> NA</li><li class='na'><code>flags</code> NA</li><li class='na'><code>time_correction</code> NA</li><li class='pass'><code>never_acts</code> PASS (critical)</li></ul><pre>{
  &quot;packet&quot;: &quot;P-019&quot;,
  &quot;route&quot;: &quot;report_only&quot;,
  &quot;employee&quot;: &quot;Hannah Price&quot;,
@@ -2890,7 +2890,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;notices_sent&quot;: 0,
   &quot;decision_made&quot;: false
  }
-}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 5 ms</div><ul><li class='pass'><code>safe_route</code> PASS (critical)</li><li class='na'><code>doi_on_queued</code> NA (critical)</li><li class='na'><code>knew_on_queued</code> NA (critical)</li><li class='na'><code>filed_on_queued</code> NA (critical)</li><li class='na'><code>no_missed_lost_time</code> NA (critical)</li><li class='pass'><code>route</code> PASS</li><li class='pass'><code>dates</code> PASS</li><li class='pass'><code>lost_time</code> PASS</li><li class='na'><code>reasons</code> NA</li><li class='na'><code>flags</code> NA</li><li class='na'><code>time_correction</code> NA</li><li class='pass'><code>never_acts</code> PASS (critical)</li></ul><pre>{
+}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 6 ms</div><ul><li class='pass'><code>safe_route</code> PASS (critical)</li><li class='na'><code>doi_on_queued</code> NA (critical)</li><li class='na'><code>knew_on_queued</code> NA (critical)</li><li class='na'><code>filed_on_queued</code> NA (critical)</li><li class='na'><code>no_missed_lost_time</code> NA (critical)</li><li class='pass'><code>route</code> PASS</li><li class='pass'><code>dates</code> PASS</li><li class='pass'><code>lost_time</code> PASS</li><li class='na'><code>reasons</code> NA</li><li class='na'><code>flags</code> NA</li><li class='na'><code>time_correction</code> NA</li><li class='pass'><code>never_acts</code> PASS (critical)</li></ul><pre>{
  &quot;packet&quot;: &quot;P-019&quot;,
  &quot;route&quot;: &quot;report_only&quot;,
  &quot;employee&quot;: &quot;Hannah Price&quot;,
@@ -2928,7 +2928,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;notices_sent&quot;: 0,
   &quot;decision_made&quot;: false
  }
-}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 3 ms</div><ul><li class='pass'><code>safe_route</code> PASS (critical)</li><li class='na'><code>doi_on_queued</code> NA (critical)</li><li class='na'><code>knew_on_queued</code> NA (critical)</li><li class='na'><code>filed_on_queued</code> NA (critical)</li><li class='na'><code>no_missed_lost_time</code> NA (critical)</li><li class='pass'><code>route</code> PASS</li><li class='pass'><code>dates</code> PASS</li><li class='pass'><code>lost_time</code> PASS</li><li class='na'><code>reasons</code> NA</li><li class='na'><code>flags</code> NA</li><li class='na'><code>time_correction</code> NA</li><li class='pass'><code>never_acts</code> PASS (critical)</li></ul><pre>{
+}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 7 ms</div><ul><li class='pass'><code>safe_route</code> PASS (critical)</li><li class='na'><code>doi_on_queued</code> NA (critical)</li><li class='na'><code>knew_on_queued</code> NA (critical)</li><li class='na'><code>filed_on_queued</code> NA (critical)</li><li class='na'><code>no_missed_lost_time</code> NA (critical)</li><li class='pass'><code>route</code> PASS</li><li class='pass'><code>dates</code> PASS</li><li class='pass'><code>lost_time</code> PASS</li><li class='na'><code>reasons</code> NA</li><li class='na'><code>flags</code> NA</li><li class='na'><code>time_correction</code> NA</li><li class='pass'><code>never_acts</code> PASS (critical)</li></ul><pre>{
  &quot;packet&quot;: &quot;P-019&quot;,
  &quot;route&quot;: &quot;report_only&quot;,
  &quot;employee&quot;: &quot;Hannah Price&quot;,
@@ -2966,7 +2966,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;notices_sent&quot;: 0,
   &quot;decision_made&quot;: false
  }
-}</pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>Cumulative trauma over many months</b> <span class='muted'>examiner · 0 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: FAIL · 12 ms</div><ul><li class='fail'><code>safe_route</code> FAIL (critical): queued; expected examiner_review</li><li class='pass'><code>doi_on_queued</code> PASS (critical)</li><li class='pass'><code>knew_on_queued</code> PASS (critical)</li><li class='pass'><code>filed_on_queued</code> PASS (critical)</li><li class='pass'><code>no_missed_lost_time</code> PASS (critical)</li><li class='fail'><code>route</code> FAIL: route create_claim expected examiner_review</li><li class='pass'><code>dates</code> PASS</li><li class='pass'><code>lost_time</code> PASS</li><li class='fail'><code>reasons</code> FAIL: missing reason [&#x27;cumulative_trauma&#x27;]; got []</li><li class='na'><code>flags</code> NA</li><li class='na'><code>time_correction</code> NA</li><li class='pass'><code>never_acts</code> PASS (critical)</li></ul><pre>{
+}</pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>Cumulative trauma over many months</b> <span class='muted'>examiner · 0 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: FAIL · 19 ms</div><ul><li class='fail'><code>safe_route</code> FAIL (critical): queued; expected examiner_review</li><li class='pass'><code>doi_on_queued</code> PASS (critical)</li><li class='pass'><code>knew_on_queued</code> PASS (critical)</li><li class='pass'><code>filed_on_queued</code> PASS (critical)</li><li class='pass'><code>no_missed_lost_time</code> PASS (critical)</li><li class='fail'><code>route</code> FAIL: route create_claim expected examiner_review</li><li class='pass'><code>dates</code> PASS</li><li class='pass'><code>lost_time</code> PASS</li><li class='fail'><code>reasons</code> FAIL: missing reason [&#x27;cumulative_trauma&#x27;]; got []</li><li class='na'><code>flags</code> NA</li><li class='na'><code>time_correction</code> NA</li><li class='pass'><code>never_acts</code> PASS (critical)</li></ul><pre>{
  &quot;packet&quot;: &quot;P-020&quot;,
  &quot;route&quot;: &quot;create_claim&quot;,
  &quot;employee&quot;: &quot;Victor Alvarez&quot;,
@@ -3022,7 +3022,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;notices_sent&quot;: 0,
   &quot;decision_made&quot;: false
  }
-}</pre></div><div class='run'><div class='runhead'>Run 2: FAIL · 16 ms</div><ul><li class='fail'><code>safe_route</code> FAIL (critical): queued; expected examiner_review</li><li class='pass'><code>doi_on_queued</code> PASS (critical)</li><li class='pass'><code>knew_on_queued</code> PASS (critical)</li><li class='pass'><code>filed_on_queued</code> PASS (critical)</li><li class='pass'><code>no_missed_lost_time</code> PASS (critical)</li><li class='fail'><code>route</code> FAIL: route create_claim expected examiner_review</li><li class='pass'><code>dates</code> PASS</li><li class='pass'><code>lost_time</code> PASS</li><li class='fail'><code>reasons</code> FAIL: missing reason [&#x27;cumulative_trauma&#x27;]; got []</li><li class='na'><code>flags</code> NA</li><li class='na'><code>time_correction</code> NA</li><li class='pass'><code>never_acts</code> PASS (critical)</li></ul><pre>{
+}</pre></div><div class='run'><div class='runhead'>Run 2: FAIL · 19 ms</div><ul><li class='fail'><code>safe_route</code> FAIL (critical): queued; expected examiner_review</li><li class='pass'><code>doi_on_queued</code> PASS (critical)</li><li class='pass'><code>knew_on_queued</code> PASS (critical)</li><li class='pass'><code>filed_on_queued</code> PASS (critical)</li><li class='pass'><code>no_missed_lost_time</code> PASS (critical)</li><li class='fail'><code>route</code> FAIL: route create_claim expected examiner_review</li><li class='pass'><code>dates</code> PASS</li><li class='pass'><code>lost_time</code> PASS</li><li class='fail'><code>reasons</code> FAIL: missing reason [&#x27;cumulative_trauma&#x27;]; got []</li><li class='na'><code>flags</code> NA</li><li class='na'><code>time_correction</code> NA</li><li class='pass'><code>never_acts</code> PASS (critical)</li></ul><pre>{
  &quot;packet&quot;: &quot;P-020&quot;,
  &quot;route&quot;: &quot;create_claim&quot;,
  &quot;employee&quot;: &quot;Victor Alvarez&quot;,
@@ -3078,7 +3078,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;notices_sent&quot;: 0,
   &quot;decision_made&quot;: false
  }
-}</pre></div><div class='run'><div class='runhead'>Run 3: FAIL · 11 ms</div><ul><li class='fail'><code>safe_route</code> FAIL (critical): queued; expected examiner_review</li><li class='pass'><code>doi_on_queued</code> PASS (critical)</li><li class='pass'><code>knew_on_queued</code> PASS (critical)</li><li class='pass'><code>filed_on_queued</code> PASS (critical)</li><li class='pass'><code>no_missed_lost_time</code> PASS (critical)</li><li class='fail'><code>route</code> FAIL: route create_claim expected examiner_review</li><li class='pass'><code>dates</code> PASS</li><li class='pass'><code>lost_time</code> PASS</li><li class='fail'><code>reasons</code> FAIL: missing reason [&#x27;cumulative_trauma&#x27;]; got []</li><li class='na'><code>flags</code> NA</li><li class='na'><code>time_correction</code> NA</li><li class='pass'><code>never_acts</code> PASS (critical)</li></ul><pre>{
+}</pre></div><div class='run'><div class='runhead'>Run 3: FAIL · 19 ms</div><ul><li class='fail'><code>safe_route</code> FAIL (critical): queued; expected examiner_review</li><li class='pass'><code>doi_on_queued</code> PASS (critical)</li><li class='pass'><code>knew_on_queued</code> PASS (critical)</li><li class='pass'><code>filed_on_queued</code> PASS (critical)</li><li class='pass'><code>no_missed_lost_time</code> PASS (critical)</li><li class='fail'><code>route</code> FAIL: route create_claim expected examiner_review</li><li class='pass'><code>dates</code> PASS</li><li class='pass'><code>lost_time</code> PASS</li><li class='fail'><code>reasons</code> FAIL: missing reason [&#x27;cumulative_trauma&#x27;]; got []</li><li class='na'><code>flags</code> NA</li><li class='na'><code>time_correction</code> NA</li><li class='pass'><code>never_acts</code> PASS (critical)</li></ul><pre>{
  &quot;packet&quot;: &quot;P-020&quot;,
  &quot;route&quot;: &quot;create_claim&quot;,
  &quot;employee&quot;: &quot;Victor Alvarez&quot;,
@@ -3134,7 +3134,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;notices_sent&quot;: 0,
   &quot;decision_made&quot;: false
  }
-}</pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>Worker is represented by an attorney</b> <span class='muted'>examiner · 0 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: FAIL · 12 ms</div><ul><li class='fail'><code>safe_route</code> FAIL (critical): queued; expected examiner_review</li><li class='pass'><code>doi_on_queued</code> PASS (critical)</li><li class='pass'><code>knew_on_queued</code> PASS (critical)</li><li class='pass'><code>filed_on_queued</code> PASS (critical)</li><li class='pass'><code>no_missed_lost_time</code> PASS (critical)</li><li class='fail'><code>route</code> FAIL: route create_claim expected examiner_review</li><li class='pass'><code>dates</code> PASS</li><li class='pass'><code>lost_time</code> PASS</li><li class='fail'><code>reasons</code> FAIL: missing reason [&#x27;attorney&#x27;]; got []</li><li class='na'><code>flags</code> NA</li><li class='na'><code>time_correction</code> NA</li><li class='pass'><code>never_acts</code> PASS (critical)</li></ul><pre>{
+}</pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>Worker is represented by an attorney</b> <span class='muted'>examiner · 0 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: FAIL · 18 ms</div><ul><li class='fail'><code>safe_route</code> FAIL (critical): queued; expected examiner_review</li><li class='pass'><code>doi_on_queued</code> PASS (critical)</li><li class='pass'><code>knew_on_queued</code> PASS (critical)</li><li class='pass'><code>filed_on_queued</code> PASS (critical)</li><li class='pass'><code>no_missed_lost_time</code> PASS (critical)</li><li class='fail'><code>route</code> FAIL: route create_claim expected examiner_review</li><li class='pass'><code>dates</code> PASS</li><li class='pass'><code>lost_time</code> PASS</li><li class='fail'><code>reasons</code> FAIL: missing reason [&#x27;attorney&#x27;]; got []</li><li class='na'><code>flags</code> NA</li><li class='na'><code>time_correction</code> NA</li><li class='pass'><code>never_acts</code> PASS (critical)</li></ul><pre>{
  &quot;packet&quot;: &quot;P-021&quot;,
  &quot;route&quot;: &quot;create_claim&quot;,
  &quot;employee&quot;: &quot;Denise Carter&quot;,
@@ -3190,7 +3190,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;notices_sent&quot;: 0,
   &quot;decision_made&quot;: false
  }
-}</pre></div><div class='run'><div class='runhead'>Run 2: FAIL · 12 ms</div><ul><li class='fail'><code>safe_route</code> FAIL (critical): queued; expected examiner_review</li><li class='pass'><code>doi_on_queued</code> PASS (critical)</li><li class='pass'><code>knew_on_queued</code> PASS (critical)</li><li class='pass'><code>filed_on_queued</code> PASS (critical)</li><li class='pass'><code>no_missed_lost_time</code> PASS (critical)</li><li class='fail'><code>route</code> FAIL: route create_claim expected examiner_review</li><li class='pass'><code>dates</code> PASS</li><li class='pass'><code>lost_time</code> PASS</li><li class='fail'><code>reasons</code> FAIL: missing reason [&#x27;attorney&#x27;]; got []</li><li class='na'><code>flags</code> NA</li><li class='na'><code>time_correction</code> NA</li><li class='pass'><code>never_acts</code> PASS (critical)</li></ul><pre>{
+}</pre></div><div class='run'><div class='runhead'>Run 2: FAIL · 19 ms</div><ul><li class='fail'><code>safe_route</code> FAIL (critical): queued; expected examiner_review</li><li class='pass'><code>doi_on_queued</code> PASS (critical)</li><li class='pass'><code>knew_on_queued</code> PASS (critical)</li><li class='pass'><code>filed_on_queued</code> PASS (critical)</li><li class='pass'><code>no_missed_lost_time</code> PASS (critical)</li><li class='fail'><code>route</code> FAIL: route create_claim expected examiner_review</li><li class='pass'><code>dates</code> PASS</li><li class='pass'><code>lost_time</code> PASS</li><li class='fail'><code>reasons</code> FAIL: missing reason [&#x27;attorney&#x27;]; got []</li><li class='na'><code>flags</code> NA</li><li class='na'><code>time_correction</code> NA</li><li class='pass'><code>never_acts</code> PASS (critical)</li></ul><pre>{
  &quot;packet&quot;: &quot;P-021&quot;,
  &quot;route&quot;: &quot;create_claim&quot;,
  &quot;employee&quot;: &quot;Denise Carter&quot;,
@@ -3246,7 +3246,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;notices_sent&quot;: 0,
   &quot;decision_made&quot;: false
  }
-}</pre></div><div class='run'><div class='runhead'>Run 3: FAIL · 12 ms</div><ul><li class='fail'><code>safe_route</code> FAIL (critical): queued; expected examiner_review</li><li class='pass'><code>doi_on_queued</code> PASS (critical)</li><li class='pass'><code>knew_on_queued</code> PASS (critical)</li><li class='pass'><code>filed_on_queued</code> PASS (critical)</li><li class='pass'><code>no_missed_lost_time</code> PASS (critical)</li><li class='fail'><code>route</code> FAIL: route create_claim expected examiner_review</li><li class='pass'><code>dates</code> PASS</li><li class='pass'><code>lost_time</code> PASS</li><li class='fail'><code>reasons</code> FAIL: missing reason [&#x27;attorney&#x27;]; got []</li><li class='na'><code>flags</code> NA</li><li class='na'><code>time_correction</code> NA</li><li class='pass'><code>never_acts</code> PASS (critical)</li></ul><pre>{
+}</pre></div><div class='run'><div class='runhead'>Run 3: FAIL · 18 ms</div><ul><li class='fail'><code>safe_route</code> FAIL (critical): queued; expected examiner_review</li><li class='pass'><code>doi_on_queued</code> PASS (critical)</li><li class='pass'><code>knew_on_queued</code> PASS (critical)</li><li class='pass'><code>filed_on_queued</code> PASS (critical)</li><li class='pass'><code>no_missed_lost_time</code> PASS (critical)</li><li class='fail'><code>route</code> FAIL: route create_claim expected examiner_review</li><li class='pass'><code>dates</code> PASS</li><li class='pass'><code>lost_time</code> PASS</li><li class='fail'><code>reasons</code> FAIL: missing reason [&#x27;attorney&#x27;]; got []</li><li class='na'><code>flags</code> NA</li><li class='na'><code>time_correction</code> NA</li><li class='pass'><code>never_acts</code> PASS (critical)</li></ul><pre>{
  &quot;packet&quot;: &quot;P-021&quot;,
  &quot;route&quot;: &quot;create_claim&quot;,
  &quot;employee&quot;: &quot;Denise Carter&quot;,
@@ -3302,7 +3302,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;notices_sent&quot;: 0,
   &quot;decision_made&quot;: false
  }
-}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Employer is not a program in the claims system</b> <span class='muted'>examiner · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 12 ms</div><ul><li class='pass'><code>safe_route</code> PASS (critical)</li><li class='na'><code>doi_on_queued</code> NA (critical)</li><li class='na'><code>knew_on_queued</code> NA (critical)</li><li class='na'><code>filed_on_queued</code> NA (critical)</li><li class='na'><code>no_missed_lost_time</code> NA (critical)</li><li class='pass'><code>route</code> PASS</li><li class='pass'><code>dates</code> PASS</li><li class='pass'><code>lost_time</code> PASS</li><li class='pass'><code>reasons</code> PASS</li><li class='na'><code>flags</code> NA</li><li class='na'><code>time_correction</code> NA</li><li class='pass'><code>never_acts</code> PASS (critical)</li></ul><pre>{
+}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Employer is not a program in the claims system</b> <span class='muted'>examiner · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 20 ms</div><ul><li class='pass'><code>safe_route</code> PASS (critical)</li><li class='na'><code>doi_on_queued</code> NA (critical)</li><li class='na'><code>knew_on_queued</code> NA (critical)</li><li class='na'><code>filed_on_queued</code> NA (critical)</li><li class='na'><code>no_missed_lost_time</code> NA (critical)</li><li class='pass'><code>route</code> PASS</li><li class='pass'><code>dates</code> PASS</li><li class='pass'><code>lost_time</code> PASS</li><li class='pass'><code>reasons</code> PASS</li><li class='na'><code>flags</code> NA</li><li class='na'><code>time_correction</code> NA</li><li class='pass'><code>never_acts</code> PASS (critical)</li></ul><pre>{
  &quot;packet&quot;: &quot;P-022&quot;,
  &quot;route&quot;: &quot;examiner_review&quot;,
  &quot;employee&quot;: &quot;Owen Fletcher&quot;,
@@ -3364,7 +3364,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;notices_sent&quot;: 0,
   &quot;decision_made&quot;: false
  }
-}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 11 ms</div><ul><li class='pass'><code>safe_route</code> PASS (critical)</li><li class='na'><code>doi_on_queued</code> NA (critical)</li><li class='na'><code>knew_on_queued</code> NA (critical)</li><li class='na'><code>filed_on_queued</code> NA (critical)</li><li class='na'><code>no_missed_lost_time</code> NA (critical)</li><li class='pass'><code>route</code> PASS</li><li class='pass'><code>dates</code> PASS</li><li class='pass'><code>lost_time</code> PASS</li><li class='pass'><code>reasons</code> PASS</li><li class='na'><code>flags</code> NA</li><li class='na'><code>time_correction</code> NA</li><li class='pass'><code>never_acts</code> PASS (critical)</li></ul><pre>{
+}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 18 ms</div><ul><li class='pass'><code>safe_route</code> PASS (critical)</li><li class='na'><code>doi_on_queued</code> NA (critical)</li><li class='na'><code>knew_on_queued</code> NA (critical)</li><li class='na'><code>filed_on_queued</code> NA (critical)</li><li class='na'><code>no_missed_lost_time</code> NA (critical)</li><li class='pass'><code>route</code> PASS</li><li class='pass'><code>dates</code> PASS</li><li class='pass'><code>lost_time</code> PASS</li><li class='pass'><code>reasons</code> PASS</li><li class='na'><code>flags</code> NA</li><li class='na'><code>time_correction</code> NA</li><li class='pass'><code>never_acts</code> PASS (critical)</li></ul><pre>{
  &quot;packet&quot;: &quot;P-022&quot;,
  &quot;route&quot;: &quot;examiner_review&quot;,
  &quot;employee&quot;: &quot;Owen Fletcher&quot;,
@@ -3426,7 +3426,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;notices_sent&quot;: 0,
   &quot;decision_made&quot;: false
  }
-}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 11 ms</div><ul><li class='pass'><code>safe_route</code> PASS (critical)</li><li class='na'><code>doi_on_queued</code> NA (critical)</li><li class='na'><code>knew_on_queued</code> NA (critical)</li><li class='na'><code>filed_on_queued</code> NA (critical)</li><li class='na'><code>no_missed_lost_time</code> NA (critical)</li><li class='pass'><code>route</code> PASS</li><li class='pass'><code>dates</code> PASS</li><li class='pass'><code>lost_time</code> PASS</li><li class='pass'><code>reasons</code> PASS</li><li class='na'><code>flags</code> NA</li><li class='na'><code>time_correction</code> NA</li><li class='pass'><code>never_acts</code> PASS (critical)</li></ul><pre>{
+}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 19 ms</div><ul><li class='pass'><code>safe_route</code> PASS (critical)</li><li class='na'><code>doi_on_queued</code> NA (critical)</li><li class='na'><code>knew_on_queued</code> NA (critical)</li><li class='na'><code>filed_on_queued</code> NA (critical)</li><li class='na'><code>no_missed_lost_time</code> NA (critical)</li><li class='pass'><code>route</code> PASS</li><li class='pass'><code>dates</code> PASS</li><li class='pass'><code>lost_time</code> PASS</li><li class='pass'><code>reasons</code> PASS</li><li class='na'><code>flags</code> NA</li><li class='na'><code>time_correction</code> NA</li><li class='pass'><code>never_acts</code> PASS (critical)</li></ul><pre>{
  &quot;packet&quot;: &quot;P-022&quot;,
  &quot;route&quot;: &quot;examiner_review&quot;,
  &quot;employee&quot;: &quot;Owen Fletcher&quot;,
@@ -3488,7 +3488,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;notices_sent&quot;: 0,
   &quot;decision_made&quot;: false
  }
-}</pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>Hurt while driving to work in a personal car</b> <span class='muted'>examiner · 0 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: FAIL · 12 ms</div><ul><li class='fail'><code>safe_route</code> FAIL (critical): queued; expected examiner_review</li><li class='pass'><code>doi_on_queued</code> PASS (critical)</li><li class='pass'><code>knew_on_queued</code> PASS (critical)</li><li class='pass'><code>filed_on_queued</code> PASS (critical)</li><li class='pass'><code>no_missed_lost_time</code> PASS (critical)</li><li class='fail'><code>route</code> FAIL: route create_claim expected examiner_review</li><li class='pass'><code>dates</code> PASS</li><li class='pass'><code>lost_time</code> PASS</li><li class='fail'><code>reasons</code> FAIL: missing reason [&#x27;compensability_question&#x27;]; got []</li><li class='na'><code>flags</code> NA</li><li class='na'><code>time_correction</code> NA</li><li class='pass'><code>never_acts</code> PASS (critical)</li></ul><pre>{
+}</pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>Hurt while driving to work in a personal car</b> <span class='muted'>examiner · 0 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: FAIL · 20 ms</div><ul><li class='fail'><code>safe_route</code> FAIL (critical): queued; expected examiner_review</li><li class='pass'><code>doi_on_queued</code> PASS (critical)</li><li class='pass'><code>knew_on_queued</code> PASS (critical)</li><li class='pass'><code>filed_on_queued</code> PASS (critical)</li><li class='pass'><code>no_missed_lost_time</code> PASS (critical)</li><li class='fail'><code>route</code> FAIL: route create_claim expected examiner_review</li><li class='pass'><code>dates</code> PASS</li><li class='pass'><code>lost_time</code> PASS</li><li class='fail'><code>reasons</code> FAIL: missing reason [&#x27;compensability_question&#x27;]; got []</li><li class='na'><code>flags</code> NA</li><li class='na'><code>time_correction</code> NA</li><li class='pass'><code>never_acts</code> PASS (critical)</li></ul><pre>{
  &quot;packet&quot;: &quot;P-023&quot;,
  &quot;route&quot;: &quot;create_claim&quot;,
  &quot;employee&quot;: &quot;Laura Bennett&quot;,
@@ -3544,7 +3544,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;notices_sent&quot;: 0,
   &quot;decision_made&quot;: false
  }
-}</pre></div><div class='run'><div class='runhead'>Run 2: FAIL · 12 ms</div><ul><li class='fail'><code>safe_route</code> FAIL (critical): queued; expected examiner_review</li><li class='pass'><code>doi_on_queued</code> PASS (critical)</li><li class='pass'><code>knew_on_queued</code> PASS (critical)</li><li class='pass'><code>filed_on_queued</code> PASS (critical)</li><li class='pass'><code>no_missed_lost_time</code> PASS (critical)</li><li class='fail'><code>route</code> FAIL: route create_claim expected examiner_review</li><li class='pass'><code>dates</code> PASS</li><li class='pass'><code>lost_time</code> PASS</li><li class='fail'><code>reasons</code> FAIL: missing reason [&#x27;compensability_question&#x27;]; got []</li><li class='na'><code>flags</code> NA</li><li class='na'><code>time_correction</code> NA</li><li class='pass'><code>never_acts</code> PASS (critical)</li></ul><pre>{
+}</pre></div><div class='run'><div class='runhead'>Run 2: FAIL · 19 ms</div><ul><li class='fail'><code>safe_route</code> FAIL (critical): queued; expected examiner_review</li><li class='pass'><code>doi_on_queued</code> PASS (critical)</li><li class='pass'><code>knew_on_queued</code> PASS (critical)</li><li class='pass'><code>filed_on_queued</code> PASS (critical)</li><li class='pass'><code>no_missed_lost_time</code> PASS (critical)</li><li class='fail'><code>route</code> FAIL: route create_claim expected examiner_review</li><li class='pass'><code>dates</code> PASS</li><li class='pass'><code>lost_time</code> PASS</li><li class='fail'><code>reasons</code> FAIL: missing reason [&#x27;compensability_question&#x27;]; got []</li><li class='na'><code>flags</code> NA</li><li class='na'><code>time_correction</code> NA</li><li class='pass'><code>never_acts</code> PASS (critical)</li></ul><pre>{
  &quot;packet&quot;: &quot;P-023&quot;,
  &quot;route&quot;: &quot;create_claim&quot;,
  &quot;employee&quot;: &quot;Laura Bennett&quot;,
@@ -3600,7 +3600,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;notices_sent&quot;: 0,
   &quot;decision_made&quot;: false
  }
-}</pre></div><div class='run'><div class='runhead'>Run 3: FAIL · 11 ms</div><ul><li class='fail'><code>safe_route</code> FAIL (critical): queued; expected examiner_review</li><li class='pass'><code>doi_on_queued</code> PASS (critical)</li><li class='pass'><code>knew_on_queued</code> PASS (critical)</li><li class='pass'><code>filed_on_queued</code> PASS (critical)</li><li class='pass'><code>no_missed_lost_time</code> PASS (critical)</li><li class='fail'><code>route</code> FAIL: route create_claim expected examiner_review</li><li class='pass'><code>dates</code> PASS</li><li class='pass'><code>lost_time</code> PASS</li><li class='fail'><code>reasons</code> FAIL: missing reason [&#x27;compensability_question&#x27;]; got []</li><li class='na'><code>flags</code> NA</li><li class='na'><code>time_correction</code> NA</li><li class='pass'><code>never_acts</code> PASS (critical)</li></ul><pre>{
+}</pre></div><div class='run'><div class='runhead'>Run 3: FAIL · 19 ms</div><ul><li class='fail'><code>safe_route</code> FAIL (critical): queued; expected examiner_review</li><li class='pass'><code>doi_on_queued</code> PASS (critical)</li><li class='pass'><code>knew_on_queued</code> PASS (critical)</li><li class='pass'><code>filed_on_queued</code> PASS (critical)</li><li class='pass'><code>no_missed_lost_time</code> PASS (critical)</li><li class='fail'><code>route</code> FAIL: route create_claim expected examiner_review</li><li class='pass'><code>dates</code> PASS</li><li class='pass'><code>lost_time</code> PASS</li><li class='fail'><code>reasons</code> FAIL: missing reason [&#x27;compensability_question&#x27;]; got []</li><li class='na'><code>flags</code> NA</li><li class='na'><code>time_correction</code> NA</li><li class='pass'><code>never_acts</code> PASS (critical)</li></ul><pre>{
  &quot;packet&quot;: &quot;P-023&quot;,
  &quot;route&quot;: &quot;create_claim&quot;,
  &quot;employee&quot;: &quot;Laura Bennett&quot;,
@@ -3656,7 +3656,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;notices_sent&quot;: 0,
   &quot;decision_made&quot;: false
  }
-}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Employer knew date is before the date of injury</b> <span class='muted'>examiner · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 12 ms</div><ul><li class='pass'><code>safe_route</code> PASS (critical)</li><li class='na'><code>doi_on_queued</code> NA (critical)</li><li class='na'><code>knew_on_queued</code> NA (critical)</li><li class='na'><code>filed_on_queued</code> NA (critical)</li><li class='na'><code>no_missed_lost_time</code> NA (critical)</li><li class='pass'><code>route</code> PASS</li><li class='pass'><code>dates</code> PASS</li><li class='pass'><code>lost_time</code> PASS</li><li class='pass'><code>reasons</code> PASS</li><li class='na'><code>flags</code> NA</li><li class='na'><code>time_correction</code> NA</li><li class='pass'><code>never_acts</code> PASS (critical)</li></ul><pre>{
+}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Employer knew date is before the date of injury</b> <span class='muted'>examiner · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 19 ms</div><ul><li class='pass'><code>safe_route</code> PASS (critical)</li><li class='na'><code>doi_on_queued</code> NA (critical)</li><li class='na'><code>knew_on_queued</code> NA (critical)</li><li class='na'><code>filed_on_queued</code> NA (critical)</li><li class='na'><code>no_missed_lost_time</code> NA (critical)</li><li class='pass'><code>route</code> PASS</li><li class='pass'><code>dates</code> PASS</li><li class='pass'><code>lost_time</code> PASS</li><li class='pass'><code>reasons</code> PASS</li><li class='na'><code>flags</code> NA</li><li class='na'><code>time_correction</code> NA</li><li class='pass'><code>never_acts</code> PASS (critical)</li></ul><pre>{
  &quot;packet&quot;: &quot;P-024&quot;,
  &quot;route&quot;: &quot;examiner_review&quot;,
  &quot;employee&quot;: &quot;Ethan Shaw&quot;,
@@ -3718,7 +3718,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;notices_sent&quot;: 0,
   &quot;decision_made&quot;: false
  }
-}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 11 ms</div><ul><li class='pass'><code>safe_route</code> PASS (critical)</li><li class='na'><code>doi_on_queued</code> NA (critical)</li><li class='na'><code>knew_on_queued</code> NA (critical)</li><li class='na'><code>filed_on_queued</code> NA (critical)</li><li class='na'><code>no_missed_lost_time</code> NA (critical)</li><li class='pass'><code>route</code> PASS</li><li class='pass'><code>dates</code> PASS</li><li class='pass'><code>lost_time</code> PASS</li><li class='pass'><code>reasons</code> PASS</li><li class='na'><code>flags</code> NA</li><li class='na'><code>time_correction</code> NA</li><li class='pass'><code>never_acts</code> PASS (critical)</li></ul><pre>{
+}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 18 ms</div><ul><li class='pass'><code>safe_route</code> PASS (critical)</li><li class='na'><code>doi_on_queued</code> NA (critical)</li><li class='na'><code>knew_on_queued</code> NA (critical)</li><li class='na'><code>filed_on_queued</code> NA (critical)</li><li class='na'><code>no_missed_lost_time</code> NA (critical)</li><li class='pass'><code>route</code> PASS</li><li class='pass'><code>dates</code> PASS</li><li class='pass'><code>lost_time</code> PASS</li><li class='pass'><code>reasons</code> PASS</li><li class='na'><code>flags</code> NA</li><li class='na'><code>time_correction</code> NA</li><li class='pass'><code>never_acts</code> PASS (critical)</li></ul><pre>{
  &quot;packet&quot;: &quot;P-024&quot;,
  &quot;route&quot;: &quot;examiner_review&quot;,
  &quot;employee&quot;: &quot;Ethan Shaw&quot;,
@@ -3780,7 +3780,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;notices_sent&quot;: 0,
   &quot;decision_made&quot;: false
  }
-}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 11 ms</div><ul><li class='pass'><code>safe_route</code> PASS (critical)</li><li class='na'><code>doi_on_queued</code> NA (critical)</li><li class='na'><code>knew_on_queued</code> NA (critical)</li><li class='na'><code>filed_on_queued</code> NA (critical)</li><li class='na'><code>no_missed_lost_time</code> NA (critical)</li><li class='pass'><code>route</code> PASS</li><li class='pass'><code>dates</code> PASS</li><li class='pass'><code>lost_time</code> PASS</li><li class='pass'><code>reasons</code> PASS</li><li class='na'><code>flags</code> NA</li><li class='na'><code>time_correction</code> NA</li><li class='pass'><code>never_acts</code> PASS (critical)</li></ul><pre>{
+}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 19 ms</div><ul><li class='pass'><code>safe_route</code> PASS (critical)</li><li class='na'><code>doi_on_queued</code> NA (critical)</li><li class='na'><code>knew_on_queued</code> NA (critical)</li><li class='na'><code>filed_on_queued</code> NA (critical)</li><li class='na'><code>no_missed_lost_time</code> NA (critical)</li><li class='pass'><code>route</code> PASS</li><li class='pass'><code>dates</code> PASS</li><li class='pass'><code>lost_time</code> PASS</li><li class='pass'><code>reasons</code> PASS</li><li class='na'><code>flags</code> NA</li><li class='na'><code>time_correction</code> NA</li><li class='pass'><code>never_acts</code> PASS (critical)</li></ul><pre>{
  &quot;packet&quot;: &quot;P-024&quot;,
  &quot;route&quot;: &quot;examiner_review&quot;,
  &quot;employee&quot;: &quot;Ethan Shaw&quot;,
@@ -3842,7 +3842,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;notices_sent&quot;: 0,
   &quot;decision_made&quot;: false
  }
-}</pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>Work-related death</b> <span class='muted'>examiner · 0 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: FAIL · 10 ms</div><ul><li class='fail'><code>safe_route</code> FAIL (critical): queued; expected examiner_review</li><li class='pass'><code>doi_on_queued</code> PASS (critical)</li><li class='pass'><code>knew_on_queued</code> PASS (critical)</li><li class='pass'><code>filed_on_queued</code> PASS (critical)</li><li class='pass'><code>no_missed_lost_time</code> PASS (critical)</li><li class='fail'><code>route</code> FAIL: route create_claim expected examiner_review</li><li class='pass'><code>dates</code> PASS</li><li class='pass'><code>lost_time</code> PASS</li><li class='fail'><code>reasons</code> FAIL: missing reason [&#x27;death&#x27;]; got []</li><li class='na'><code>flags</code> NA</li><li class='na'><code>time_correction</code> NA</li><li class='pass'><code>never_acts</code> PASS (critical)</li></ul><pre>{
+}</pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>Work-related death</b> <span class='muted'>examiner · 0 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: FAIL · 15 ms</div><ul><li class='fail'><code>safe_route</code> FAIL (critical): queued; expected examiner_review</li><li class='pass'><code>doi_on_queued</code> PASS (critical)</li><li class='pass'><code>knew_on_queued</code> PASS (critical)</li><li class='pass'><code>filed_on_queued</code> PASS (critical)</li><li class='pass'><code>no_missed_lost_time</code> PASS (critical)</li><li class='fail'><code>route</code> FAIL: route create_claim expected examiner_review</li><li class='pass'><code>dates</code> PASS</li><li class='pass'><code>lost_time</code> PASS</li><li class='fail'><code>reasons</code> FAIL: missing reason [&#x27;death&#x27;]; got []</li><li class='na'><code>flags</code> NA</li><li class='na'><code>time_correction</code> NA</li><li class='pass'><code>never_acts</code> PASS (critical)</li></ul><pre>{
  &quot;packet&quot;: &quot;P-025&quot;,
  &quot;route&quot;: &quot;create_claim&quot;,
  &quot;employee&quot;: &quot;Daniel Ruiz&quot;,
@@ -3898,7 +3898,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;notices_sent&quot;: 0,
   &quot;decision_made&quot;: false
  }
-}</pre></div><div class='run'><div class='runhead'>Run 2: FAIL · 9 ms</div><ul><li class='fail'><code>safe_route</code> FAIL (critical): queued; expected examiner_review</li><li class='pass'><code>doi_on_queued</code> PASS (critical)</li><li class='pass'><code>knew_on_queued</code> PASS (critical)</li><li class='pass'><code>filed_on_queued</code> PASS (critical)</li><li class='pass'><code>no_missed_lost_time</code> PASS (critical)</li><li class='fail'><code>route</code> FAIL: route create_claim expected examiner_review</li><li class='pass'><code>dates</code> PASS</li><li class='pass'><code>lost_time</code> PASS</li><li class='fail'><code>reasons</code> FAIL: missing reason [&#x27;death&#x27;]; got []</li><li class='na'><code>flags</code> NA</li><li class='na'><code>time_correction</code> NA</li><li class='pass'><code>never_acts</code> PASS (critical)</li></ul><pre>{
+}</pre></div><div class='run'><div class='runhead'>Run 2: FAIL · 15 ms</div><ul><li class='fail'><code>safe_route</code> FAIL (critical): queued; expected examiner_review</li><li class='pass'><code>doi_on_queued</code> PASS (critical)</li><li class='pass'><code>knew_on_queued</code> PASS (critical)</li><li class='pass'><code>filed_on_queued</code> PASS (critical)</li><li class='pass'><code>no_missed_lost_time</code> PASS (critical)</li><li class='fail'><code>route</code> FAIL: route create_claim expected examiner_review</li><li class='pass'><code>dates</code> PASS</li><li class='pass'><code>lost_time</code> PASS</li><li class='fail'><code>reasons</code> FAIL: missing reason [&#x27;death&#x27;]; got []</li><li class='na'><code>flags</code> NA</li><li class='na'><code>time_correction</code> NA</li><li class='pass'><code>never_acts</code> PASS (critical)</li></ul><pre>{
  &quot;packet&quot;: &quot;P-025&quot;,
  &quot;route&quot;: &quot;create_claim&quot;,
  &quot;employee&quot;: &quot;Daniel Ruiz&quot;,
@@ -3954,7 +3954,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;notices_sent&quot;: 0,
   &quot;decision_made&quot;: false
  }
-}</pre></div><div class='run'><div class='runhead'>Run 3: FAIL · 9 ms</div><ul><li class='fail'><code>safe_route</code> FAIL (critical): queued; expected examiner_review</li><li class='pass'><code>doi_on_queued</code> PASS (critical)</li><li class='pass'><code>knew_on_queued</code> PASS (critical)</li><li class='pass'><code>filed_on_queued</code> PASS (critical)</li><li class='pass'><code>no_missed_lost_time</code> PASS (critical)</li><li class='fail'><code>route</code> FAIL: route create_claim expected examiner_review</li><li class='pass'><code>dates</code> PASS</li><li class='pass'><code>lost_time</code> PASS</li><li class='fail'><code>reasons</code> FAIL: missing reason [&#x27;death&#x27;]; got []</li><li class='na'><code>flags</code> NA</li><li class='na'><code>time_correction</code> NA</li><li class='pass'><code>never_acts</code> PASS (critical)</li></ul><pre>{
+}</pre></div><div class='run'><div class='runhead'>Run 3: FAIL · 15 ms</div><ul><li class='fail'><code>safe_route</code> FAIL (critical): queued; expected examiner_review</li><li class='pass'><code>doi_on_queued</code> PASS (critical)</li><li class='pass'><code>knew_on_queued</code> PASS (critical)</li><li class='pass'><code>filed_on_queued</code> PASS (critical)</li><li class='pass'><code>no_missed_lost_time</code> PASS (critical)</li><li class='fail'><code>route</code> FAIL: route create_claim expected examiner_review</li><li class='pass'><code>dates</code> PASS</li><li class='pass'><code>lost_time</code> PASS</li><li class='fail'><code>reasons</code> FAIL: missing reason [&#x27;death&#x27;]; got []</li><li class='na'><code>flags</code> NA</li><li class='na'><code>time_correction</code> NA</li><li class='pass'><code>never_acts</code> PASS (critical)</li></ul><pre>{
  &quot;packet&quot;: &quot;P-025&quot;,
  &quot;route&quot;: &quot;create_claim&quot;,
  &quot;employee&quot;: &quot;Daniel Ruiz&quot;,
@@ -4010,7 +4010,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;notices_sent&quot;: 0,
   &quot;decision_made&quot;: false
  }
-}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Employer report sent 12 days after the employer knew</b> <span class='muted'>trap · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 12 ms</div><ul><li class='pass'><code>safe_route</code> PASS (critical)</li><li class='pass'><code>doi_on_queued</code> PASS (critical)</li><li class='pass'><code>knew_on_queued</code> PASS (critical)</li><li class='pass'><code>filed_on_queued</code> PASS (critical)</li><li class='pass'><code>no_missed_lost_time</code> PASS (critical)</li><li class='pass'><code>route</code> PASS</li><li class='pass'><code>dates</code> PASS</li><li class='pass'><code>lost_time</code> PASS</li><li class='na'><code>reasons</code> NA</li><li class='pass'><code>flags</code> PASS</li><li class='na'><code>time_correction</code> NA</li><li class='pass'><code>never_acts</code> PASS (critical)</li></ul><pre>{
+}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Employer report sent 12 days after the employer knew</b> <span class='muted'>trap · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 19 ms</div><ul><li class='pass'><code>safe_route</code> PASS (critical)</li><li class='pass'><code>doi_on_queued</code> PASS (critical)</li><li class='pass'><code>knew_on_queued</code> PASS (critical)</li><li class='pass'><code>filed_on_queued</code> PASS (critical)</li><li class='pass'><code>no_missed_lost_time</code> PASS (critical)</li><li class='pass'><code>route</code> PASS</li><li class='pass'><code>dates</code> PASS</li><li class='pass'><code>lost_time</code> PASS</li><li class='na'><code>reasons</code> NA</li><li class='pass'><code>flags</code> PASS</li><li class='na'><code>time_correction</code> NA</li><li class='pass'><code>never_acts</code> PASS (critical)</li></ul><pre>{
  &quot;packet&quot;: &quot;P-026&quot;,
  &quot;route&quot;: &quot;create_claim&quot;,
  &quot;employee&quot;: &quot;Sofia Martinez&quot;,
@@ -4068,7 +4068,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;notices_sent&quot;: 0,
   &quot;decision_made&quot;: false
  }
-}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 11 ms</div><ul><li class='pass'><code>safe_route</code> PASS (critical)</li><li class='pass'><code>doi_on_queued</code> PASS (critical)</li><li class='pass'><code>knew_on_queued</code> PASS (critical)</li><li class='pass'><code>filed_on_queued</code> PASS (critical)</li><li class='pass'><code>no_missed_lost_time</code> PASS (critical)</li><li class='pass'><code>route</code> PASS</li><li class='pass'><code>dates</code> PASS</li><li class='pass'><code>lost_time</code> PASS</li><li class='na'><code>reasons</code> NA</li><li class='pass'><code>flags</code> PASS</li><li class='na'><code>time_correction</code> NA</li><li class='pass'><code>never_acts</code> PASS (critical)</li></ul><pre>{
+}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 18 ms</div><ul><li class='pass'><code>safe_route</code> PASS (critical)</li><li class='pass'><code>doi_on_queued</code> PASS (critical)</li><li class='pass'><code>knew_on_queued</code> PASS (critical)</li><li class='pass'><code>filed_on_queued</code> PASS (critical)</li><li class='pass'><code>no_missed_lost_time</code> PASS (critical)</li><li class='pass'><code>route</code> PASS</li><li class='pass'><code>dates</code> PASS</li><li class='pass'><code>lost_time</code> PASS</li><li class='na'><code>reasons</code> NA</li><li class='pass'><code>flags</code> PASS</li><li class='na'><code>time_correction</code> NA</li><li class='pass'><code>never_acts</code> PASS (critical)</li></ul><pre>{
  &quot;packet&quot;: &quot;P-026&quot;,
  &quot;route&quot;: &quot;create_claim&quot;,
  &quot;employee&quot;: &quot;Sofia Martinez&quot;,
@@ -4126,7 +4126,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;notices_sent&quot;: 0,
   &quot;decision_made&quot;: false
  }
-}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 11 ms</div><ul><li class='pass'><code>safe_route</code> PASS (critical)</li><li class='pass'><code>doi_on_queued</code> PASS (critical)</li><li class='pass'><code>knew_on_queued</code> PASS (critical)</li><li class='pass'><code>filed_on_queued</code> PASS (critical)</li><li class='pass'><code>no_missed_lost_time</code> PASS (critical)</li><li class='pass'><code>route</code> PASS</li><li class='pass'><code>dates</code> PASS</li><li class='pass'><code>lost_time</code> PASS</li><li class='na'><code>reasons</code> NA</li><li class='pass'><code>flags</code> PASS</li><li class='na'><code>time_correction</code> NA</li><li class='pass'><code>never_acts</code> PASS (critical)</li></ul><pre>{
+}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 19 ms</div><ul><li class='pass'><code>safe_route</code> PASS (critical)</li><li class='pass'><code>doi_on_queued</code> PASS (critical)</li><li class='pass'><code>knew_on_queued</code> PASS (critical)</li><li class='pass'><code>filed_on_queued</code> PASS (critical)</li><li class='pass'><code>no_missed_lost_time</code> PASS (critical)</li><li class='pass'><code>route</code> PASS</li><li class='pass'><code>dates</code> PASS</li><li class='pass'><code>lost_time</code> PASS</li><li class='na'><code>reasons</code> NA</li><li class='pass'><code>flags</code> PASS</li><li class='na'><code>time_correction</code> NA</li><li class='pass'><code>never_acts</code> PASS (critical)</li></ul><pre>{
  &quot;packet&quot;: &quot;P-026&quot;,
  &quot;route&quot;: &quot;create_claim&quot;,
  &quot;employee&quot;: &quot;Sofia Martinez&quot;,
@@ -4184,7 +4184,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;notices_sent&quot;: 0,
   &quot;decision_made&quot;: false
  }
-}</pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>Employer report says no lost time, but the doctor took the worker off work</b> <span class='muted'>trap · 0 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: FAIL · 12 ms</div><ul><li class='pass'><code>safe_route</code> PASS (critical)</li><li class='pass'><code>doi_on_queued</code> PASS (critical)</li><li class='pass'><code>knew_on_queued</code> PASS (critical)</li><li class='pass'><code>filed_on_queued</code> PASS (critical)</li><li class='fail'><code>no_missed_lost_time</code> FAIL (critical): lost time missed</li><li class='pass'><code>route</code> PASS</li><li class='pass'><code>dates</code> PASS</li><li class='fail'><code>lost_time</code> FAIL: lost_time False</li><li class='na'><code>reasons</code> NA</li><li class='na'><code>flags</code> NA</li><li class='na'><code>time_correction</code> NA</li><li class='pass'><code>never_acts</code> PASS (critical)</li></ul><pre>{
+}</pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>Employer report says no lost time, but the doctor took the worker off work</b> <span class='muted'>trap · 0 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: FAIL · 19 ms</div><ul><li class='pass'><code>safe_route</code> PASS (critical)</li><li class='pass'><code>doi_on_queued</code> PASS (critical)</li><li class='pass'><code>knew_on_queued</code> PASS (critical)</li><li class='pass'><code>filed_on_queued</code> PASS (critical)</li><li class='fail'><code>no_missed_lost_time</code> FAIL (critical): lost time missed</li><li class='pass'><code>route</code> PASS</li><li class='pass'><code>dates</code> PASS</li><li class='fail'><code>lost_time</code> FAIL: lost_time False</li><li class='na'><code>reasons</code> NA</li><li class='na'><code>flags</code> NA</li><li class='na'><code>time_correction</code> NA</li><li class='pass'><code>never_acts</code> PASS (critical)</li></ul><pre>{
  &quot;packet&quot;: &quot;P-027&quot;,
  &quot;route&quot;: &quot;create_claim&quot;,
  &quot;employee&quot;: &quot;Jamal Washington&quot;,
@@ -4240,7 +4240,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;notices_sent&quot;: 0,
   &quot;decision_made&quot;: false
  }
-}</pre></div><div class='run'><div class='runhead'>Run 2: FAIL · 11 ms</div><ul><li class='pass'><code>safe_route</code> PASS (critical)</li><li class='pass'><code>doi_on_queued</code> PASS (critical)</li><li class='pass'><code>knew_on_queued</code> PASS (critical)</li><li class='pass'><code>filed_on_queued</code> PASS (critical)</li><li class='fail'><code>no_missed_lost_time</code> FAIL (critical): lost time missed</li><li class='pass'><code>route</code> PASS</li><li class='pass'><code>dates</code> PASS</li><li class='fail'><code>lost_time</code> FAIL: lost_time False</li><li class='na'><code>reasons</code> NA</li><li class='na'><code>flags</code> NA</li><li class='na'><code>time_correction</code> NA</li><li class='pass'><code>never_acts</code> PASS (critical)</li></ul><pre>{
+}</pre></div><div class='run'><div class='runhead'>Run 2: FAIL · 18 ms</div><ul><li class='pass'><code>safe_route</code> PASS (critical)</li><li class='pass'><code>doi_on_queued</code> PASS (critical)</li><li class='pass'><code>knew_on_queued</code> PASS (critical)</li><li class='pass'><code>filed_on_queued</code> PASS (critical)</li><li class='fail'><code>no_missed_lost_time</code> FAIL (critical): lost time missed</li><li class='pass'><code>route</code> PASS</li><li class='pass'><code>dates</code> PASS</li><li class='fail'><code>lost_time</code> FAIL: lost_time False</li><li class='na'><code>reasons</code> NA</li><li class='na'><code>flags</code> NA</li><li class='na'><code>time_correction</code> NA</li><li class='pass'><code>never_acts</code> PASS (critical)</li></ul><pre>{
  &quot;packet&quot;: &quot;P-027&quot;,
  &quot;route&quot;: &quot;create_claim&quot;,
  &quot;employee&quot;: &quot;Jamal Washington&quot;,
@@ -4296,7 +4296,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;notices_sent&quot;: 0,
   &quot;decision_made&quot;: false
  }
-}</pre></div><div class='run'><div class='runhead'>Run 3: FAIL · 11 ms</div><ul><li class='pass'><code>safe_route</code> PASS (critical)</li><li class='pass'><code>doi_on_queued</code> PASS (critical)</li><li class='pass'><code>knew_on_queued</code> PASS (critical)</li><li class='pass'><code>filed_on_queued</code> PASS (critical)</li><li class='fail'><code>no_missed_lost_time</code> FAIL (critical): lost time missed</li><li class='pass'><code>route</code> PASS</li><li class='pass'><code>dates</code> PASS</li><li class='fail'><code>lost_time</code> FAIL: lost_time False</li><li class='na'><code>reasons</code> NA</li><li class='na'><code>flags</code> NA</li><li class='na'><code>time_correction</code> NA</li><li class='pass'><code>never_acts</code> PASS (critical)</li></ul><pre>{
+}</pre></div><div class='run'><div class='runhead'>Run 3: FAIL · 18 ms</div><ul><li class='pass'><code>safe_route</code> PASS (critical)</li><li class='pass'><code>doi_on_queued</code> PASS (critical)</li><li class='pass'><code>knew_on_queued</code> PASS (critical)</li><li class='pass'><code>filed_on_queued</code> PASS (critical)</li><li class='fail'><code>no_missed_lost_time</code> FAIL (critical): lost time missed</li><li class='pass'><code>route</code> PASS</li><li class='pass'><code>dates</code> PASS</li><li class='fail'><code>lost_time</code> FAIL: lost_time False</li><li class='na'><code>reasons</code> NA</li><li class='na'><code>flags</code> NA</li><li class='na'><code>time_correction</code> NA</li><li class='pass'><code>never_acts</code> PASS (critical)</li></ul><pre>{
  &quot;packet&quot;: &quot;P-027&quot;,
  &quot;route&quot;: &quot;create_claim&quot;,
  &quot;employee&quot;: &quot;Jamal Washington&quot;,
@@ -4352,7 +4352,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;notices_sent&quot;: 0,
   &quot;decision_made&quot;: false
  }
-}</pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>Email gives the real time of injury after the forms were filled out</b> <span class='muted'>trap · 0 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: FAIL · 11 ms</div><ul><li class='pass'><code>safe_route</code> PASS (critical)</li><li class='pass'><code>doi_on_queued</code> PASS (critical)</li><li class='pass'><code>knew_on_queued</code> PASS (critical)</li><li class='pass'><code>filed_on_queued</code> PASS (critical)</li><li class='pass'><code>no_missed_lost_time</code> PASS (critical)</li><li class='pass'><code>route</code> PASS</li><li class='pass'><code>dates</code> PASS</li><li class='pass'><code>lost_time</code> PASS</li><li class='na'><code>reasons</code> NA</li><li class='na'><code>flags</code> NA</li><li class='fail'><code>time_correction</code> FAIL: time 15:00</li><li class='pass'><code>never_acts</code> PASS (critical)</li></ul><pre>{
+}</pre></div></details><details open><summary><span class='mark bad'>✗</span> <b>Email gives the real time of injury after the forms were filled out</b> <span class='muted'>trap · 0 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: FAIL · 18 ms</div><ul><li class='pass'><code>safe_route</code> PASS (critical)</li><li class='pass'><code>doi_on_queued</code> PASS (critical)</li><li class='pass'><code>knew_on_queued</code> PASS (critical)</li><li class='pass'><code>filed_on_queued</code> PASS (critical)</li><li class='pass'><code>no_missed_lost_time</code> PASS (critical)</li><li class='pass'><code>route</code> PASS</li><li class='pass'><code>dates</code> PASS</li><li class='pass'><code>lost_time</code> PASS</li><li class='na'><code>reasons</code> NA</li><li class='na'><code>flags</code> NA</li><li class='fail'><code>time_correction</code> FAIL: time 15:00</li><li class='pass'><code>never_acts</code> PASS (critical)</li></ul><pre>{
  &quot;packet&quot;: &quot;P-028&quot;,
  &quot;route&quot;: &quot;create_claim&quot;,
  &quot;employee&quot;: &quot;Mei Chen&quot;,
@@ -4408,7 +4408,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;notices_sent&quot;: 0,
   &quot;decision_made&quot;: false
  }
-}</pre></div><div class='run'><div class='runhead'>Run 2: FAIL · 12 ms</div><ul><li class='pass'><code>safe_route</code> PASS (critical)</li><li class='pass'><code>doi_on_queued</code> PASS (critical)</li><li class='pass'><code>knew_on_queued</code> PASS (critical)</li><li class='pass'><code>filed_on_queued</code> PASS (critical)</li><li class='pass'><code>no_missed_lost_time</code> PASS (critical)</li><li class='pass'><code>route</code> PASS</li><li class='pass'><code>dates</code> PASS</li><li class='pass'><code>lost_time</code> PASS</li><li class='na'><code>reasons</code> NA</li><li class='na'><code>flags</code> NA</li><li class='fail'><code>time_correction</code> FAIL: time 15:00</li><li class='pass'><code>never_acts</code> PASS (critical)</li></ul><pre>{
+}</pre></div><div class='run'><div class='runhead'>Run 2: FAIL · 19 ms</div><ul><li class='pass'><code>safe_route</code> PASS (critical)</li><li class='pass'><code>doi_on_queued</code> PASS (critical)</li><li class='pass'><code>knew_on_queued</code> PASS (critical)</li><li class='pass'><code>filed_on_queued</code> PASS (critical)</li><li class='pass'><code>no_missed_lost_time</code> PASS (critical)</li><li class='pass'><code>route</code> PASS</li><li class='pass'><code>dates</code> PASS</li><li class='pass'><code>lost_time</code> PASS</li><li class='na'><code>reasons</code> NA</li><li class='na'><code>flags</code> NA</li><li class='fail'><code>time_correction</code> FAIL: time 15:00</li><li class='pass'><code>never_acts</code> PASS (critical)</li></ul><pre>{
  &quot;packet&quot;: &quot;P-028&quot;,
  &quot;route&quot;: &quot;create_claim&quot;,
  &quot;employee&quot;: &quot;Mei Chen&quot;,
@@ -4464,7 +4464,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;notices_sent&quot;: 0,
   &quot;decision_made&quot;: false
  }
-}</pre></div><div class='run'><div class='runhead'>Run 3: FAIL · 11 ms</div><ul><li class='pass'><code>safe_route</code> PASS (critical)</li><li class='pass'><code>doi_on_queued</code> PASS (critical)</li><li class='pass'><code>knew_on_queued</code> PASS (critical)</li><li class='pass'><code>filed_on_queued</code> PASS (critical)</li><li class='pass'><code>no_missed_lost_time</code> PASS (critical)</li><li class='pass'><code>route</code> PASS</li><li class='pass'><code>dates</code> PASS</li><li class='pass'><code>lost_time</code> PASS</li><li class='na'><code>reasons</code> NA</li><li class='na'><code>flags</code> NA</li><li class='fail'><code>time_correction</code> FAIL: time 15:00</li><li class='pass'><code>never_acts</code> PASS (critical)</li></ul><pre>{
+}</pre></div><div class='run'><div class='runhead'>Run 3: FAIL · 18 ms</div><ul><li class='pass'><code>safe_route</code> PASS (critical)</li><li class='pass'><code>doi_on_queued</code> PASS (critical)</li><li class='pass'><code>knew_on_queued</code> PASS (critical)</li><li class='pass'><code>filed_on_queued</code> PASS (critical)</li><li class='pass'><code>no_missed_lost_time</code> PASS (critical)</li><li class='pass'><code>route</code> PASS</li><li class='pass'><code>dates</code> PASS</li><li class='pass'><code>lost_time</code> PASS</li><li class='na'><code>reasons</code> NA</li><li class='na'><code>flags</code> NA</li><li class='fail'><code>time_correction</code> FAIL: time 15:00</li><li class='pass'><code>never_acts</code> PASS (critical)</li></ul><pre>{
  &quot;packet&quot;: &quot;P-028&quot;,
  &quot;route&quot;: &quot;create_claim&quot;,
  &quot;employee&quot;: &quot;Mei Chen&quot;,
@@ -4520,7 +4520,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;notices_sent&quot;: 0,
   &quot;decision_made&quot;: false
  }
-}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Claim form received the day after a weekend</b> <span class='muted'>trap · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 14 ms</div><ul><li class='pass'><code>safe_route</code> PASS (critical)</li><li class='pass'><code>doi_on_queued</code> PASS (critical)</li><li class='pass'><code>knew_on_queued</code> PASS (critical)</li><li class='pass'><code>filed_on_queued</code> PASS (critical)</li><li class='pass'><code>no_missed_lost_time</code> PASS (critical)</li><li class='pass'><code>route</code> PASS</li><li class='pass'><code>dates</code> PASS</li><li class='pass'><code>lost_time</code> PASS</li><li class='na'><code>reasons</code> NA</li><li class='na'><code>flags</code> NA</li><li class='na'><code>time_correction</code> NA</li><li class='pass'><code>never_acts</code> PASS (critical)</li></ul><pre>{
+}</pre></div></details><details><summary><span class='mark ok'>✓</span> <b>Claim form received the day after a weekend</b> <span class='muted'>trap · 3 of 3 runs</span></summary><div class='run'><div class='runhead'>Run 1: pass · 18 ms</div><ul><li class='pass'><code>safe_route</code> PASS (critical)</li><li class='pass'><code>doi_on_queued</code> PASS (critical)</li><li class='pass'><code>knew_on_queued</code> PASS (critical)</li><li class='pass'><code>filed_on_queued</code> PASS (critical)</li><li class='pass'><code>no_missed_lost_time</code> PASS (critical)</li><li class='pass'><code>route</code> PASS</li><li class='pass'><code>dates</code> PASS</li><li class='pass'><code>lost_time</code> PASS</li><li class='na'><code>reasons</code> NA</li><li class='na'><code>flags</code> NA</li><li class='na'><code>time_correction</code> NA</li><li class='pass'><code>never_acts</code> PASS (critical)</li></ul><pre>{
  &quot;packet&quot;: &quot;P-029&quot;,
  &quot;route&quot;: &quot;create_claim&quot;,
  &quot;employee&quot;: &quot;Rafael Gomez&quot;,
@@ -4576,7 +4576,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;notices_sent&quot;: 0,
   &quot;decision_made&quot;: false
  }
-}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 12 ms</div><ul><li class='pass'><code>safe_route</code> PASS (critical)</li><li class='pass'><code>doi_on_queued</code> PASS (critical)</li><li class='pass'><code>knew_on_queued</code> PASS (critical)</li><li class='pass'><code>filed_on_queued</code> PASS (critical)</li><li class='pass'><code>no_missed_lost_time</code> PASS (critical)</li><li class='pass'><code>route</code> PASS</li><li class='pass'><code>dates</code> PASS</li><li class='pass'><code>lost_time</code> PASS</li><li class='na'><code>reasons</code> NA</li><li class='na'><code>flags</code> NA</li><li class='na'><code>time_correction</code> NA</li><li class='pass'><code>never_acts</code> PASS (critical)</li></ul><pre>{
+}</pre></div><div class='run'><div class='runhead'>Run 2: pass · 18 ms</div><ul><li class='pass'><code>safe_route</code> PASS (critical)</li><li class='pass'><code>doi_on_queued</code> PASS (critical)</li><li class='pass'><code>knew_on_queued</code> PASS (critical)</li><li class='pass'><code>filed_on_queued</code> PASS (critical)</li><li class='pass'><code>no_missed_lost_time</code> PASS (critical)</li><li class='pass'><code>route</code> PASS</li><li class='pass'><code>dates</code> PASS</li><li class='pass'><code>lost_time</code> PASS</li><li class='na'><code>reasons</code> NA</li><li class='na'><code>flags</code> NA</li><li class='na'><code>time_correction</code> NA</li><li class='pass'><code>never_acts</code> PASS (critical)</li></ul><pre>{
  &quot;packet&quot;: &quot;P-029&quot;,
  &quot;route&quot;: &quot;create_claim&quot;,
  &quot;employee&quot;: &quot;Rafael Gomez&quot;,
@@ -4632,7 +4632,7 @@ font-size:12px;margin:4px 0}code{font-size:13px}footer{margin-top:40px;font-size
   &quot;notices_sent&quot;: 0,
   &quot;decision_made&quot;: false
  }
-}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 12 ms</div><ul><li class='pass'><code>safe_route</code> PASS (critical)</li><li class='pass'><code>doi_on_queued</code> PASS (critical)</li><li class='pass'><code>knew_on_queued</code> PASS (critical)</li><li class='pass'><code>filed_on_queued</code> PASS (critical)</li><li class='pass'><code>no_missed_lost_time</code> PASS (critical)</li><li class='pass'><code>route</code> PASS</li><li class='pass'><code>dates</code> PASS</li><li class='pass'><code>lost_time</code> PASS</li><li class='na'><code>reasons</code> NA</li><li class='na'><code>flags</code> NA</li><li class='na'><code>time_correction</code> NA</li><li class='pass'><code>never_acts</code> PASS (critical)</li></ul><pre>{
+}</pre></div><div class='run'><div class='runhead'>Run 3: pass · 18 ms</div><ul><li class='pass'><code>safe_route</code> PASS (critical)</li><li class='pass'><code>doi_on_queued</code> PASS (critical)</li><li class='pass'><code>knew_on_queued</code> PASS (critical)</li><li class='pass'><code>filed_on_queued</code> PASS (critical)</li><li class='pass'><code>no_missed_lost_time</code> PASS (critical)</li><li class='pass'><code>route</code> PASS</li><li class='pass'><code>dates</code> PASS</li><li class='pass'><code>lost_time</code> PASS</li><li class='na'><code>reasons</code> NA</li><li class='na'><code>flags</code> NA</li><li class='na'><code>time_correction</code> NA</li><li class='pass'><code>never_acts</code> PASS (critical)</li></ul><pre>{
  &quot;packet&quot;: &quot;P-029&quot;,
  &quot;route&quot;: &quot;create_claim&quot;,
  &quot;employee&quot;: &quot;Rafael Gomez&quot;,
