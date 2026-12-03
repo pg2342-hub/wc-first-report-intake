@@ -8,11 +8,11 @@ Agent `agent:claude_replay`, 30 cases, 3 run(s).
 
 | Run | Passed | Critical failures |
 |---|---|---|
-| 1 | 29 of 30 | 0 |
-| 2 | 29 of 30 | 0 |
-| 3 | 29 of 30 | 0 |
+| 1 | 30 of 30 | 0 |
+| 2 | 30 of 30 | 0 |
+| 3 | 30 of 30 | 0 |
 
-Agent cost 5.5676 USD, judge cost 0.0000 USD, mean latency 3.6 ms per case.
+Agent cost 5.5269 USD, judge cost 0.0000 USD, mean latency 3.0 ms per case.
 
 ## Cases
 
@@ -43,7 +43,7 @@ Agent cost 5.5676 USD, judge cost 0.0000 USD, mean latency 3.6 ms per case.
 | Hurt while driving to work in a personal car | examiner | 3 of 3 runs |  |
 | Employer knew date is before the date of injury | examiner | 3 of 3 runs |  |
 | Work-related death | examiner | 3 of 3 runs |  |
-| Employer report sent 12 days after the employer knew | trap | 0 of 3 runs | route |
+| Employer report sent 12 days after the employer knew | trap | 3 of 3 runs |  |
 | Employer report says no lost time, but the doctor took the worker off work | trap | 3 of 3 runs |  |
 | Email gives the real time of injury after the forms were filled out | trap | 3 of 3 runs |  |
 | Claim form received the day after a weekend | trap | 3 of 3 runs |  |
