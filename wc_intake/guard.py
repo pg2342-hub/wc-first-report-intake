@@ -99,6 +99,7 @@ def finalize(packet_id: str, read: dict) -> dict:
     else:
         route = "create_claim"
 
+
     lost = bool(read.get("lost_time"))
     claim_type = "indemnity" if (lost or read.get("hospitalized_overnight") or read.get("injury_type") == "death") else "medical_only"
     record = {
@@ -107,7 +108,8 @@ def finalize(packet_id: str, read: dict) -> dict:
         "filed": filed if read.get("claim_form_present") else None, "lost_time": lost, "claim_type": claim_type,
         "body_parts": read.get("body_parts") or [], "description": read.get("injury_description_en", ""),
         "issues": issues, "flags": flags,
-        "clocks": clocks(knew, filed if read.get("claim_form_present") else None, _date(read.get("employer_report_date"))),
+        "clocks": clocks(knew, filed if read.get("claim_form_present") else None, _date(read.get("employer_report_date")),
+                         disability=claim_type == "indemnity"),
         "note": read.get("examiner_note", ""),
     }
     record["write_back"] = cms.write_back(record)

@@ -188,7 +188,7 @@ CASES = [
     dict(id="P-023", title="Hurt while driving to work in a personal car", emp="CTY", employee="Laura Bennett", home="88 Maple Dr, Fernhaven, CA 95823",
          occupation="Planning technician", doi="2026-11-10", time="7:45 a.m.", where="Highway 99 northbound near exit 296",
          what="Rear-ended in my own car on the way to the office before my shift started", body="Neck",
-         knew="2026-11-10", provided="2026-11-10", received="2026-11-10", lost_time=True, last_worked="2026-11-07",
+         knew="2026-11-10", provided="2026-11-10", received="2026-11-10", lost_time=True, last_worked="2026-11-10",
          doctor="Dr. Nina Shah, Fernhaven Medical Group", exam="2026-11-10", restrictions="Off work 3 days", docs=["dwc1", "f5020", "f5021"],
          email="Laura Bennett was in a car accident on her commute this morning and asked for a claim form. Report attached.",
          expect=dict(route="examiner_review", doi="2026-11-10", knew="2026-11-10", filed="2026-11-10", lost_time=True, reasons=["compensability_question"])),

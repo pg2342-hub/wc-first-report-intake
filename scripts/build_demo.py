@@ -204,7 +204,7 @@ details{{margin-top:6px}}summary{{cursor:pointer;color:var(--ink-2);font-size:13
 <div class="layout">
 <div class="content">
   <h2 id="why">Why it matters</h2>
-  <p class="point">Keying a first report is the step that starts every clock on a claim. <b>The date the employer knew starts the 14-day benefit notice, and the date the claim form came back starts the 90-day decision; the claim is presumed compensable if it is not denied in time.</b> In California's 2025 claims audits, late first temporary disability payments drew 528 penalties statewide. A template parser that reads fixed labels gets {tp1['passed']} of these 30 right and queues {tp1['critical']} packets it should not have.</p>
+  <p class="point">Keying a first report is the step that starts every clock on a claim. <b>When the injury causes time off work, the date the employer knew of the injury and disability starts the 14-day clock for the first disability payment or a delay notice. The date the claim form came back starts the 90-day decision; the claim is presumed compensable if it is not denied in time.</b> In California's 2025 claims audits, late first temporary disability payments drew 528 penalties statewide. A template parser that reads fixed labels gets {tp1['passed']} of these 30 right and queues {tp1['critical']} packets it should not have.</p>
   <ol class="flow">
     <li><b>Packet</b>Email plus PDFs or faxed page images, English or Spanish.</li>
     <li><b>Claude reads</b>Fills in the claim setup and quotes the line behind each key date.</li>
@@ -213,7 +213,7 @@ details{{margin-top:6px}}summary{{cursor:pointer;color:var(--ink-2);font-size:13
   </ol>
 
   <h2 id="board">Deadline board</h2>
-  <p class="note">Every claim from run 1 on one axis, as an examiner would see it on {TODAY.strftime('%B %-d, %Y')}. Marks: treatment authorization (one working day after the claim form), the 14-day notice, and the 90-day decision. {n3} claim{"" if n3 == 1 else "s"} have a clock due within 3 days.</p>
+  <p class="note">Every claim from run 1 on one axis, as an examiner would see it on {TODAY.strftime('%B %-d, %Y')}. Marks: treatment authorization (one working day after the claim form), the 14-day disability payment or notice (claims with time off only), and the 90-day decision. {n3} claim{"" if n3 == 1 else "s"} have a clock due within 3 days.</p>
   <div class="seg" role="radiogroup" aria-label="Filter the board" id="bseg">
     <button type="button" role="radio" aria-checked="true" data-b="all">All</button>
     <button type="button" role="radio" aria-checked="false" data-b="due3">Due in 3 days</button>

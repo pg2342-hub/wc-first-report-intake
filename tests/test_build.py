@@ -83,8 +83,9 @@ def test_quote_that_is_not_in_the_pdf_holds_the_claim():
 def test_working_days_skip_weekends_and_holidays():
     assert working_days_after(d("2026-11-20"), 1).isoformat() == "2026-11-23"  # Friday -> Monday
     assert working_days_after(d("2026-11-25"), 1).isoformat() == "2026-11-30"  # Thanksgiving and the day after
-    ids = {c["id"]: c for c in clocks("2026-11-02", "2026-11-03")}
+    ids = {c["id"]: c for c in clocks("2026-11-02", "2026-11-03", disability=True)}
     assert ids["notice_14"]["due"] == "2026-11-16" and ids["decision_90"]["due"] == "2027-02-01"
+    assert "notice_14" not in {c["id"] for c in clocks("2026-11-02", "2026-11-03")}  # medical only: no 14-day clock
 
 
 def test_write_back_never_sends_or_decides():

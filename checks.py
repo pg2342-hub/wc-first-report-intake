@@ -37,7 +37,7 @@ def doi_on_queued(case, out):
     return _date_check("doi", case, out, True)
 
 
-@checks.check("knew_on_queued", "Right date the employer knew on every queued claim (starts the 14-day clock)", critical=True)
+@checks.check("knew_on_queued", "Right date the employer knew on every queued claim (starts the 14-day clock on disability claims)", critical=True)
 def knew_on_queued(case, out):
     return _date_check("knew", case, out, True)
 
