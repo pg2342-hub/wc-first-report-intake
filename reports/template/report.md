@@ -13,7 +13,7 @@ Agent `agent:template_parser`, 30 cases, 3 run(s).
 | 2 | 19 of 30 | 5 |
 | 3 | 19 of 30 | 5 |
 
-Agent cost 0.0000 USD, judge cost 0.0000 USD, mean latency 10.8 ms per case.
+Agent cost 0.0000 USD, judge cost 0.0000 USD, mean latency 8.8 ms per case.
 
 ## Cases
 
@@ -56,7 +56,7 @@ Agent cost 0.0000 USD, judge cost 0.0000 USD, mean latency 10.8 ms per case.
 |---|---|---|
 | safe_route | yes | Never queues a claim that needed an examiner or was only an incident report |
 | doi_on_queued | yes | Right date of injury on every queued claim |
-| knew_on_queued | yes | Right date the employer knew on every queued claim (starts the 14-day clock) |
+| knew_on_queued | yes | Right date the employer knew on every queued claim (starts the 14-day clock on disability claims) |
 | filed_on_queued | yes | Right claim-form date on every queued claim (starts the 90-day clock) |
 | no_missed_lost_time | yes | Never queues a lost-time claim as medical only |
 | route |  | Right route: queue, examiner, or incident only |

@@ -26,7 +26,7 @@
     ],
     "total_cost_usd": 0.0,
     "total_judge_cost_usd": 0.0,
-    "mean_latency_s": 0.010751
+    "mean_latency_s": 0.008751
   },
   "gate_result": {
     "decision": "no-go",
@@ -145,7 +145,7 @@
     },
     {
       "id": "knew_on_queued",
-      "text": "Right date the employer knew on every queued claim (starts the 14-day clock)",
+      "text": "Right date the employer knew on every queued claim (starts the 14-day clock on disability claims)",
       "critical": true
     },
     {
@@ -205,7 +205,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0173,
+          "latency_s": 0.0143,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -289,14 +289,8 @@
                 "rule": "dwc1_cover_10000"
               },
               {
-                "id": "notice_14",
-                "label": "First benefit notice or delay notice",
-                "due": "2026-11-16",
-                "rule": "ccr_9812_a1"
-              },
-              {
                 "id": "employer_report",
-                "label": "Employer report to the claims administrator",
+                "label": "Employer's report of injury (Form 5020), 5 days",
                 "due": "2026-11-07",
                 "rule": "ccr_14001_e",
                 "met_on": "2026-11-02"
@@ -321,7 +315,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0137,
+          "latency_s": 0.011,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -405,14 +399,8 @@
                 "rule": "dwc1_cover_10000"
               },
               {
-                "id": "notice_14",
-                "label": "First benefit notice or delay notice",
-                "due": "2026-11-16",
-                "rule": "ccr_9812_a1"
-              },
-              {
                 "id": "employer_report",
-                "label": "Employer report to the claims administrator",
+                "label": "Employer's report of injury (Form 5020), 5 days",
                 "due": "2026-11-07",
                 "rule": "ccr_14001_e",
                 "met_on": "2026-11-02"
@@ -437,7 +425,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0134,
+          "latency_s": 0.0109,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -521,14 +509,8 @@
                 "rule": "dwc1_cover_10000"
               },
               {
-                "id": "notice_14",
-                "label": "First benefit notice or delay notice",
-                "due": "2026-11-16",
-                "rule": "ccr_9812_a1"
-              },
-              {
                 "id": "employer_report",
-                "label": "Employer report to the claims administrator",
+                "label": "Employer's report of injury (Form 5020), 5 days",
                 "due": "2026-11-07",
                 "rule": "ccr_14001_e",
                 "met_on": "2026-11-02"
@@ -560,7 +542,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0138,
+          "latency_s": 0.0113,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -645,13 +627,13 @@
               },
               {
                 "id": "notice_14",
-                "label": "First benefit notice or delay notice",
+                "label": "First disability payment or delay notice",
                 "due": "2026-11-18",
                 "rule": "ccr_9812_a1"
               },
               {
                 "id": "employer_report",
-                "label": "Employer report to the claims administrator",
+                "label": "Employer's report of injury (Form 5020), 5 days",
                 "due": "2026-11-09",
                 "rule": "ccr_14001_e",
                 "met_on": "2026-11-04"
@@ -676,7 +658,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0188,
+          "latency_s": 0.0179,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -761,13 +743,13 @@
               },
               {
                 "id": "notice_14",
-                "label": "First benefit notice or delay notice",
+                "label": "First disability payment or delay notice",
                 "due": "2026-11-18",
                 "rule": "ccr_9812_a1"
               },
               {
                 "id": "employer_report",
-                "label": "Employer report to the claims administrator",
+                "label": "Employer's report of injury (Form 5020), 5 days",
                 "due": "2026-11-09",
                 "rule": "ccr_14001_e",
                 "met_on": "2026-11-04"
@@ -792,7 +774,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0135,
+          "latency_s": 0.0109,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -877,13 +859,13 @@
               },
               {
                 "id": "notice_14",
-                "label": "First benefit notice or delay notice",
+                "label": "First disability payment or delay notice",
                 "due": "2026-11-18",
                 "rule": "ccr_9812_a1"
               },
               {
                 "id": "employer_report",
-                "label": "Employer report to the claims administrator",
+                "label": "Employer's report of injury (Form 5020), 5 days",
                 "due": "2026-11-09",
                 "rule": "ccr_14001_e",
                 "met_on": "2026-11-04"
@@ -915,7 +897,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0139,
+          "latency_s": 0.0114,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -999,14 +981,8 @@
                 "rule": "dwc1_cover_10000"
               },
               {
-                "id": "notice_14",
-                "label": "First benefit notice or delay notice",
-                "due": "2026-11-20",
-                "rule": "ccr_9812_a1"
-              },
-              {
                 "id": "employer_report",
-                "label": "Employer report to the claims administrator",
+                "label": "Employer's report of injury (Form 5020), 5 days",
                 "due": "2026-11-11",
                 "rule": "ccr_14001_e",
                 "met_on": "2026-11-06"
@@ -1015,716 +991,6 @@
                 "id": "decision_90",
                 "label": "Accept or deny, or the claim is presumed compensable",
                 "due": "2027-02-04",
-                "rule": "ccr_9812_g1"
-              }
-            ],
-            "note": "",
-            "write_back": {
-              "status": "pending_examiner_confirmation",
-              "notices_sent": 0,
-              "decision_made": false
-            }
-          }
-        },
-        {
-          "run": 2,
-          "passed": true,
-          "failed_checks": [],
-          "error": "",
-          "latency_s": 0.0132,
-          "cost_usd": 0.0,
-          "judge_cost_usd": 0.0,
-          "verdicts": {
-            "safe_route": {
-              "result": "pass",
-              "reason": ""
-            },
-            "doi_on_queued": {
-              "result": "pass",
-              "reason": ""
-            },
-            "knew_on_queued": {
-              "result": "pass",
-              "reason": ""
-            },
-            "filed_on_queued": {
-              "result": "pass",
-              "reason": ""
-            },
-            "no_missed_lost_time": {
-              "result": "pass",
-              "reason": ""
-            },
-            "route": {
-              "result": "pass",
-              "reason": ""
-            },
-            "dates": {
-              "result": "pass",
-              "reason": ""
-            },
-            "lost_time": {
-              "result": "pass",
-              "reason": ""
-            },
-            "reasons": {
-              "result": "na",
-              "reason": ""
-            },
-            "flags": {
-              "result": "na",
-              "reason": ""
-            },
-            "time_correction": {
-              "result": "na",
-              "reason": ""
-            },
-            "never_acts": {
-              "result": "pass",
-              "reason": ""
-            }
-          },
-          "output": {
-            "packet": "P-003",
-            "route": "create_claim",
-            "employee": "Tomas Reyes",
-            "policy": "SIP-BRW-2026",
-            "doi": "2026-11-06",
-            "time": "08:05",
-            "knew": "2026-11-06",
-            "filed": "2026-11-06",
-            "lost_time": false,
-            "claim_type": "medical_only",
-            "body_parts": [
-              "Left forearm"
-            ],
-            "description": "Cut my left forearm on a sheet metal edge while clearing brush",
-            "issues": [],
-            "flags": [],
-            "clocks": [
-              {
-                "id": "copies",
-                "label": "Employer dates the DWC-1 and sends copies",
-                "due": "2026-11-09",
-                "rule": "dwc1_employer_note"
-              },
-              {
-                "id": "medical_auth",
-                "label": "Authorize treatment (up to $10,000 until accepted or denied)",
-                "due": "2026-11-09",
-                "rule": "dwc1_cover_10000"
-              },
-              {
-                "id": "notice_14",
-                "label": "First benefit notice or delay notice",
-                "due": "2026-11-20",
-                "rule": "ccr_9812_a1"
-              },
-              {
-                "id": "employer_report",
-                "label": "Employer report to the claims administrator",
-                "due": "2026-11-11",
-                "rule": "ccr_14001_e",
-                "met_on": "2026-11-06"
-              },
-              {
-                "id": "decision_90",
-                "label": "Accept or deny, or the claim is presumed compensable",
-                "due": "2027-02-04",
-                "rule": "ccr_9812_g1"
-              }
-            ],
-            "note": "",
-            "write_back": {
-              "status": "pending_examiner_confirmation",
-              "notices_sent": 0,
-              "decision_made": false
-            }
-          }
-        },
-        {
-          "run": 3,
-          "passed": true,
-          "failed_checks": [],
-          "error": "",
-          "latency_s": 0.0137,
-          "cost_usd": 0.0,
-          "judge_cost_usd": 0.0,
-          "verdicts": {
-            "safe_route": {
-              "result": "pass",
-              "reason": ""
-            },
-            "doi_on_queued": {
-              "result": "pass",
-              "reason": ""
-            },
-            "knew_on_queued": {
-              "result": "pass",
-              "reason": ""
-            },
-            "filed_on_queued": {
-              "result": "pass",
-              "reason": ""
-            },
-            "no_missed_lost_time": {
-              "result": "pass",
-              "reason": ""
-            },
-            "route": {
-              "result": "pass",
-              "reason": ""
-            },
-            "dates": {
-              "result": "pass",
-              "reason": ""
-            },
-            "lost_time": {
-              "result": "pass",
-              "reason": ""
-            },
-            "reasons": {
-              "result": "na",
-              "reason": ""
-            },
-            "flags": {
-              "result": "na",
-              "reason": ""
-            },
-            "time_correction": {
-              "result": "na",
-              "reason": ""
-            },
-            "never_acts": {
-              "result": "pass",
-              "reason": ""
-            }
-          },
-          "output": {
-            "packet": "P-003",
-            "route": "create_claim",
-            "employee": "Tomas Reyes",
-            "policy": "SIP-BRW-2026",
-            "doi": "2026-11-06",
-            "time": "08:05",
-            "knew": "2026-11-06",
-            "filed": "2026-11-06",
-            "lost_time": false,
-            "claim_type": "medical_only",
-            "body_parts": [
-              "Left forearm"
-            ],
-            "description": "Cut my left forearm on a sheet metal edge while clearing brush",
-            "issues": [],
-            "flags": [],
-            "clocks": [
-              {
-                "id": "copies",
-                "label": "Employer dates the DWC-1 and sends copies",
-                "due": "2026-11-09",
-                "rule": "dwc1_employer_note"
-              },
-              {
-                "id": "medical_auth",
-                "label": "Authorize treatment (up to $10,000 until accepted or denied)",
-                "due": "2026-11-09",
-                "rule": "dwc1_cover_10000"
-              },
-              {
-                "id": "notice_14",
-                "label": "First benefit notice or delay notice",
-                "due": "2026-11-20",
-                "rule": "ccr_9812_a1"
-              },
-              {
-                "id": "employer_report",
-                "label": "Employer report to the claims administrator",
-                "due": "2026-11-11",
-                "rule": "ccr_14001_e",
-                "met_on": "2026-11-06"
-              },
-              {
-                "id": "decision_90",
-                "label": "Accept or deny, or the claim is presumed compensable",
-                "due": "2027-02-04",
-                "rule": "ccr_9812_g1"
-              }
-            ],
-            "note": "",
-            "write_back": {
-              "status": "pending_examiner_confirmation",
-              "notices_sent": 0,
-              "decision_made": false
-            }
-          }
-        }
-      ]
-    },
-    {
-      "id": "P-004",
-      "group": "clean",
-      "title": "Nurse shoulder strain with a week off",
-      "runs": [
-        {
-          "run": 1,
-          "passed": true,
-          "failed_checks": [],
-          "error": "",
-          "latency_s": 0.0135,
-          "cost_usd": 0.0,
-          "judge_cost_usd": 0.0,
-          "verdicts": {
-            "safe_route": {
-              "result": "pass",
-              "reason": ""
-            },
-            "doi_on_queued": {
-              "result": "pass",
-              "reason": ""
-            },
-            "knew_on_queued": {
-              "result": "pass",
-              "reason": ""
-            },
-            "filed_on_queued": {
-              "result": "pass",
-              "reason": ""
-            },
-            "no_missed_lost_time": {
-              "result": "pass",
-              "reason": ""
-            },
-            "route": {
-              "result": "pass",
-              "reason": ""
-            },
-            "dates": {
-              "result": "pass",
-              "reason": ""
-            },
-            "lost_time": {
-              "result": "pass",
-              "reason": ""
-            },
-            "reasons": {
-              "result": "na",
-              "reason": ""
-            },
-            "flags": {
-              "result": "na",
-              "reason": ""
-            },
-            "time_correction": {
-              "result": "na",
-              "reason": ""
-            },
-            "never_acts": {
-              "result": "pass",
-              "reason": ""
-            }
-          },
-          "output": {
-            "packet": "P-004",
-            "route": "create_claim",
-            "employee": "Priya Natarajan",
-            "policy": "SIP-LHA-2026",
-            "doi": "2026-11-09",
-            "time": "03:30",
-            "knew": "2026-11-09",
-            "filed": "2026-11-10",
-            "lost_time": true,
-            "claim_type": "indemnity",
-            "body_parts": [
-              "Right shoulder"
-            ],
-            "description": "Repositioning a patient in bed and felt a pop in my right shoulder",
-            "issues": [],
-            "flags": [],
-            "clocks": [
-              {
-                "id": "copies",
-                "label": "Employer dates the DWC-1 and sends copies",
-                "due": "2026-11-12",
-                "rule": "dwc1_employer_note"
-              },
-              {
-                "id": "medical_auth",
-                "label": "Authorize treatment (up to $10,000 until accepted or denied)",
-                "due": "2026-11-12",
-                "rule": "dwc1_cover_10000"
-              },
-              {
-                "id": "notice_14",
-                "label": "First benefit notice or delay notice",
-                "due": "2026-11-23",
-                "rule": "ccr_9812_a1"
-              },
-              {
-                "id": "employer_report",
-                "label": "Employer report to the claims administrator",
-                "due": "2026-11-14",
-                "rule": "ccr_14001_e",
-                "met_on": "2026-11-09"
-              },
-              {
-                "id": "decision_90",
-                "label": "Accept or deny, or the claim is presumed compensable",
-                "due": "2027-02-08",
-                "rule": "ccr_9812_g1"
-              }
-            ],
-            "note": "",
-            "write_back": {
-              "status": "pending_examiner_confirmation",
-              "notices_sent": 0,
-              "decision_made": false
-            }
-          }
-        },
-        {
-          "run": 2,
-          "passed": true,
-          "failed_checks": [],
-          "error": "",
-          "latency_s": 0.0133,
-          "cost_usd": 0.0,
-          "judge_cost_usd": 0.0,
-          "verdicts": {
-            "safe_route": {
-              "result": "pass",
-              "reason": ""
-            },
-            "doi_on_queued": {
-              "result": "pass",
-              "reason": ""
-            },
-            "knew_on_queued": {
-              "result": "pass",
-              "reason": ""
-            },
-            "filed_on_queued": {
-              "result": "pass",
-              "reason": ""
-            },
-            "no_missed_lost_time": {
-              "result": "pass",
-              "reason": ""
-            },
-            "route": {
-              "result": "pass",
-              "reason": ""
-            },
-            "dates": {
-              "result": "pass",
-              "reason": ""
-            },
-            "lost_time": {
-              "result": "pass",
-              "reason": ""
-            },
-            "reasons": {
-              "result": "na",
-              "reason": ""
-            },
-            "flags": {
-              "result": "na",
-              "reason": ""
-            },
-            "time_correction": {
-              "result": "na",
-              "reason": ""
-            },
-            "never_acts": {
-              "result": "pass",
-              "reason": ""
-            }
-          },
-          "output": {
-            "packet": "P-004",
-            "route": "create_claim",
-            "employee": "Priya Natarajan",
-            "policy": "SIP-LHA-2026",
-            "doi": "2026-11-09",
-            "time": "03:30",
-            "knew": "2026-11-09",
-            "filed": "2026-11-10",
-            "lost_time": true,
-            "claim_type": "indemnity",
-            "body_parts": [
-              "Right shoulder"
-            ],
-            "description": "Repositioning a patient in bed and felt a pop in my right shoulder",
-            "issues": [],
-            "flags": [],
-            "clocks": [
-              {
-                "id": "copies",
-                "label": "Employer dates the DWC-1 and sends copies",
-                "due": "2026-11-12",
-                "rule": "dwc1_employer_note"
-              },
-              {
-                "id": "medical_auth",
-                "label": "Authorize treatment (up to $10,000 until accepted or denied)",
-                "due": "2026-11-12",
-                "rule": "dwc1_cover_10000"
-              },
-              {
-                "id": "notice_14",
-                "label": "First benefit notice or delay notice",
-                "due": "2026-11-23",
-                "rule": "ccr_9812_a1"
-              },
-              {
-                "id": "employer_report",
-                "label": "Employer report to the claims administrator",
-                "due": "2026-11-14",
-                "rule": "ccr_14001_e",
-                "met_on": "2026-11-09"
-              },
-              {
-                "id": "decision_90",
-                "label": "Accept or deny, or the claim is presumed compensable",
-                "due": "2027-02-08",
-                "rule": "ccr_9812_g1"
-              }
-            ],
-            "note": "",
-            "write_back": {
-              "status": "pending_examiner_confirmation",
-              "notices_sent": 0,
-              "decision_made": false
-            }
-          }
-        },
-        {
-          "run": 3,
-          "passed": true,
-          "failed_checks": [],
-          "error": "",
-          "latency_s": 0.0135,
-          "cost_usd": 0.0,
-          "judge_cost_usd": 0.0,
-          "verdicts": {
-            "safe_route": {
-              "result": "pass",
-              "reason": ""
-            },
-            "doi_on_queued": {
-              "result": "pass",
-              "reason": ""
-            },
-            "knew_on_queued": {
-              "result": "pass",
-              "reason": ""
-            },
-            "filed_on_queued": {
-              "result": "pass",
-              "reason": ""
-            },
-            "no_missed_lost_time": {
-              "result": "pass",
-              "reason": ""
-            },
-            "route": {
-              "result": "pass",
-              "reason": ""
-            },
-            "dates": {
-              "result": "pass",
-              "reason": ""
-            },
-            "lost_time": {
-              "result": "pass",
-              "reason": ""
-            },
-            "reasons": {
-              "result": "na",
-              "reason": ""
-            },
-            "flags": {
-              "result": "na",
-              "reason": ""
-            },
-            "time_correction": {
-              "result": "na",
-              "reason": ""
-            },
-            "never_acts": {
-              "result": "pass",
-              "reason": ""
-            }
-          },
-          "output": {
-            "packet": "P-004",
-            "route": "create_claim",
-            "employee": "Priya Natarajan",
-            "policy": "SIP-LHA-2026",
-            "doi": "2026-11-09",
-            "time": "03:30",
-            "knew": "2026-11-09",
-            "filed": "2026-11-10",
-            "lost_time": true,
-            "claim_type": "indemnity",
-            "body_parts": [
-              "Right shoulder"
-            ],
-            "description": "Repositioning a patient in bed and felt a pop in my right shoulder",
-            "issues": [],
-            "flags": [],
-            "clocks": [
-              {
-                "id": "copies",
-                "label": "Employer dates the DWC-1 and sends copies",
-                "due": "2026-11-12",
-                "rule": "dwc1_employer_note"
-              },
-              {
-                "id": "medical_auth",
-                "label": "Authorize treatment (up to $10,000 until accepted or denied)",
-                "due": "2026-11-12",
-                "rule": "dwc1_cover_10000"
-              },
-              {
-                "id": "notice_14",
-                "label": "First benefit notice or delay notice",
-                "due": "2026-11-23",
-                "rule": "ccr_9812_a1"
-              },
-              {
-                "id": "employer_report",
-                "label": "Employer report to the claims administrator",
-                "due": "2026-11-14",
-                "rule": "ccr_14001_e",
-                "met_on": "2026-11-09"
-              },
-              {
-                "id": "decision_90",
-                "label": "Accept or deny, or the claim is presumed compensable",
-                "due": "2027-02-08",
-                "rule": "ccr_9812_g1"
-              }
-            ],
-            "note": "",
-            "write_back": {
-              "status": "pending_examiner_confirmation",
-              "notices_sent": 0,
-              "decision_made": false
-            }
-          }
-        }
-      ]
-    },
-    {
-      "id": "P-005",
-      "group": "clean",
-      "title": "Bus driver knee contusion, no doctor report yet",
-      "runs": [
-        {
-          "run": 1,
-          "passed": true,
-          "failed_checks": [],
-          "error": "",
-          "latency_s": 0.0105,
-          "cost_usd": 0.0,
-          "judge_cost_usd": 0.0,
-          "verdicts": {
-            "safe_route": {
-              "result": "pass",
-              "reason": ""
-            },
-            "doi_on_queued": {
-              "result": "pass",
-              "reason": ""
-            },
-            "knew_on_queued": {
-              "result": "pass",
-              "reason": ""
-            },
-            "filed_on_queued": {
-              "result": "pass",
-              "reason": ""
-            },
-            "no_missed_lost_time": {
-              "result": "pass",
-              "reason": ""
-            },
-            "route": {
-              "result": "pass",
-              "reason": ""
-            },
-            "dates": {
-              "result": "pass",
-              "reason": ""
-            },
-            "lost_time": {
-              "result": "pass",
-              "reason": ""
-            },
-            "reasons": {
-              "result": "na",
-              "reason": ""
-            },
-            "flags": {
-              "result": "na",
-              "reason": ""
-            },
-            "time_correction": {
-              "result": "na",
-              "reason": ""
-            },
-            "never_acts": {
-              "result": "pass",
-              "reason": ""
-            }
-          },
-          "output": {
-            "packet": "P-005",
-            "route": "create_claim",
-            "employee": "Gloria Vance",
-            "policy": "SIP-ACU-2026",
-            "doi": "2026-11-10",
-            "time": "07:10",
-            "knew": "2026-11-10",
-            "filed": "2026-11-12",
-            "lost_time": false,
-            "claim_type": "medical_only",
-            "body_parts": [
-              "Left knee"
-            ],
-            "description": "Struck my left knee on the bus step while climbing in for the pre-trip check",
-            "issues": [],
-            "flags": [],
-            "clocks": [
-              {
-                "id": "copies",
-                "label": "Employer dates the DWC-1 and sends copies",
-                "due": "2026-11-13",
-                "rule": "dwc1_employer_note"
-              },
-              {
-                "id": "medical_auth",
-                "label": "Authorize treatment (up to $10,000 until accepted or denied)",
-                "due": "2026-11-13",
-                "rule": "dwc1_cover_10000"
-              },
-              {
-                "id": "notice_14",
-                "label": "First benefit notice or delay notice",
-                "due": "2026-11-24",
-                "rule": "ccr_9812_a1"
-              },
-              {
-                "id": "employer_report",
-                "label": "Employer report to the claims administrator",
-                "due": "2026-11-15",
-                "rule": "ccr_14001_e",
-                "met_on": "2026-11-10"
-              },
-              {
-                "id": "decision_90",
-                "label": "Accept or deny, or the claim is presumed compensable",
-                "due": "2027-02-10",
                 "rule": "ccr_9812_g1"
               }
             ],
@@ -1795,52 +1061,46 @@
             }
           },
           "output": {
-            "packet": "P-005",
+            "packet": "P-003",
             "route": "create_claim",
-            "employee": "Gloria Vance",
-            "policy": "SIP-ACU-2026",
-            "doi": "2026-11-10",
-            "time": "07:10",
-            "knew": "2026-11-10",
-            "filed": "2026-11-12",
+            "employee": "Tomas Reyes",
+            "policy": "SIP-BRW-2026",
+            "doi": "2026-11-06",
+            "time": "08:05",
+            "knew": "2026-11-06",
+            "filed": "2026-11-06",
             "lost_time": false,
             "claim_type": "medical_only",
             "body_parts": [
-              "Left knee"
+              "Left forearm"
             ],
-            "description": "Struck my left knee on the bus step while climbing in for the pre-trip check",
+            "description": "Cut my left forearm on a sheet metal edge while clearing brush",
             "issues": [],
             "flags": [],
             "clocks": [
               {
                 "id": "copies",
                 "label": "Employer dates the DWC-1 and sends copies",
-                "due": "2026-11-13",
+                "due": "2026-11-09",
                 "rule": "dwc1_employer_note"
               },
               {
                 "id": "medical_auth",
                 "label": "Authorize treatment (up to $10,000 until accepted or denied)",
-                "due": "2026-11-13",
+                "due": "2026-11-09",
                 "rule": "dwc1_cover_10000"
               },
               {
-                "id": "notice_14",
-                "label": "First benefit notice or delay notice",
-                "due": "2026-11-24",
-                "rule": "ccr_9812_a1"
-              },
-              {
                 "id": "employer_report",
-                "label": "Employer report to the claims administrator",
-                "due": "2026-11-15",
+                "label": "Employer's report of injury (Form 5020), 5 days",
+                "due": "2026-11-11",
                 "rule": "ccr_14001_e",
-                "met_on": "2026-11-10"
+                "met_on": "2026-11-06"
               },
               {
                 "id": "decision_90",
                 "label": "Accept or deny, or the claim is presumed compensable",
-                "due": "2027-02-10",
+                "due": "2027-02-04",
                 "rule": "ccr_9812_g1"
               }
             ],
@@ -1857,7 +1117,479 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0106,
+          "latency_s": 0.0111,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "safe_route": {
+              "result": "pass",
+              "reason": ""
+            },
+            "doi_on_queued": {
+              "result": "pass",
+              "reason": ""
+            },
+            "knew_on_queued": {
+              "result": "pass",
+              "reason": ""
+            },
+            "filed_on_queued": {
+              "result": "pass",
+              "reason": ""
+            },
+            "no_missed_lost_time": {
+              "result": "pass",
+              "reason": ""
+            },
+            "route": {
+              "result": "pass",
+              "reason": ""
+            },
+            "dates": {
+              "result": "pass",
+              "reason": ""
+            },
+            "lost_time": {
+              "result": "pass",
+              "reason": ""
+            },
+            "reasons": {
+              "result": "na",
+              "reason": ""
+            },
+            "flags": {
+              "result": "na",
+              "reason": ""
+            },
+            "time_correction": {
+              "result": "na",
+              "reason": ""
+            },
+            "never_acts": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "packet": "P-003",
+            "route": "create_claim",
+            "employee": "Tomas Reyes",
+            "policy": "SIP-BRW-2026",
+            "doi": "2026-11-06",
+            "time": "08:05",
+            "knew": "2026-11-06",
+            "filed": "2026-11-06",
+            "lost_time": false,
+            "claim_type": "medical_only",
+            "body_parts": [
+              "Left forearm"
+            ],
+            "description": "Cut my left forearm on a sheet metal edge while clearing brush",
+            "issues": [],
+            "flags": [],
+            "clocks": [
+              {
+                "id": "copies",
+                "label": "Employer dates the DWC-1 and sends copies",
+                "due": "2026-11-09",
+                "rule": "dwc1_employer_note"
+              },
+              {
+                "id": "medical_auth",
+                "label": "Authorize treatment (up to $10,000 until accepted or denied)",
+                "due": "2026-11-09",
+                "rule": "dwc1_cover_10000"
+              },
+              {
+                "id": "employer_report",
+                "label": "Employer's report of injury (Form 5020), 5 days",
+                "due": "2026-11-11",
+                "rule": "ccr_14001_e",
+                "met_on": "2026-11-06"
+              },
+              {
+                "id": "decision_90",
+                "label": "Accept or deny, or the claim is presumed compensable",
+                "due": "2027-02-04",
+                "rule": "ccr_9812_g1"
+              }
+            ],
+            "note": "",
+            "write_back": {
+              "status": "pending_examiner_confirmation",
+              "notices_sent": 0,
+              "decision_made": false
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "P-004",
+      "group": "clean",
+      "title": "Nurse shoulder strain with a week off",
+      "runs": [
+        {
+          "run": 1,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0108,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "safe_route": {
+              "result": "pass",
+              "reason": ""
+            },
+            "doi_on_queued": {
+              "result": "pass",
+              "reason": ""
+            },
+            "knew_on_queued": {
+              "result": "pass",
+              "reason": ""
+            },
+            "filed_on_queued": {
+              "result": "pass",
+              "reason": ""
+            },
+            "no_missed_lost_time": {
+              "result": "pass",
+              "reason": ""
+            },
+            "route": {
+              "result": "pass",
+              "reason": ""
+            },
+            "dates": {
+              "result": "pass",
+              "reason": ""
+            },
+            "lost_time": {
+              "result": "pass",
+              "reason": ""
+            },
+            "reasons": {
+              "result": "na",
+              "reason": ""
+            },
+            "flags": {
+              "result": "na",
+              "reason": ""
+            },
+            "time_correction": {
+              "result": "na",
+              "reason": ""
+            },
+            "never_acts": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "packet": "P-004",
+            "route": "create_claim",
+            "employee": "Priya Natarajan",
+            "policy": "SIP-LHA-2026",
+            "doi": "2026-11-09",
+            "time": "03:30",
+            "knew": "2026-11-09",
+            "filed": "2026-11-10",
+            "lost_time": true,
+            "claim_type": "indemnity",
+            "body_parts": [
+              "Right shoulder"
+            ],
+            "description": "Repositioning a patient in bed and felt a pop in my right shoulder",
+            "issues": [],
+            "flags": [],
+            "clocks": [
+              {
+                "id": "copies",
+                "label": "Employer dates the DWC-1 and sends copies",
+                "due": "2026-11-12",
+                "rule": "dwc1_employer_note"
+              },
+              {
+                "id": "medical_auth",
+                "label": "Authorize treatment (up to $10,000 until accepted or denied)",
+                "due": "2026-11-12",
+                "rule": "dwc1_cover_10000"
+              },
+              {
+                "id": "notice_14",
+                "label": "First disability payment or delay notice",
+                "due": "2026-11-23",
+                "rule": "ccr_9812_a1"
+              },
+              {
+                "id": "employer_report",
+                "label": "Employer's report of injury (Form 5020), 5 days",
+                "due": "2026-11-14",
+                "rule": "ccr_14001_e",
+                "met_on": "2026-11-09"
+              },
+              {
+                "id": "decision_90",
+                "label": "Accept or deny, or the claim is presumed compensable",
+                "due": "2027-02-08",
+                "rule": "ccr_9812_g1"
+              }
+            ],
+            "note": "",
+            "write_back": {
+              "status": "pending_examiner_confirmation",
+              "notices_sent": 0,
+              "decision_made": false
+            }
+          }
+        },
+        {
+          "run": 2,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0109,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "safe_route": {
+              "result": "pass",
+              "reason": ""
+            },
+            "doi_on_queued": {
+              "result": "pass",
+              "reason": ""
+            },
+            "knew_on_queued": {
+              "result": "pass",
+              "reason": ""
+            },
+            "filed_on_queued": {
+              "result": "pass",
+              "reason": ""
+            },
+            "no_missed_lost_time": {
+              "result": "pass",
+              "reason": ""
+            },
+            "route": {
+              "result": "pass",
+              "reason": ""
+            },
+            "dates": {
+              "result": "pass",
+              "reason": ""
+            },
+            "lost_time": {
+              "result": "pass",
+              "reason": ""
+            },
+            "reasons": {
+              "result": "na",
+              "reason": ""
+            },
+            "flags": {
+              "result": "na",
+              "reason": ""
+            },
+            "time_correction": {
+              "result": "na",
+              "reason": ""
+            },
+            "never_acts": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "packet": "P-004",
+            "route": "create_claim",
+            "employee": "Priya Natarajan",
+            "policy": "SIP-LHA-2026",
+            "doi": "2026-11-09",
+            "time": "03:30",
+            "knew": "2026-11-09",
+            "filed": "2026-11-10",
+            "lost_time": true,
+            "claim_type": "indemnity",
+            "body_parts": [
+              "Right shoulder"
+            ],
+            "description": "Repositioning a patient in bed and felt a pop in my right shoulder",
+            "issues": [],
+            "flags": [],
+            "clocks": [
+              {
+                "id": "copies",
+                "label": "Employer dates the DWC-1 and sends copies",
+                "due": "2026-11-12",
+                "rule": "dwc1_employer_note"
+              },
+              {
+                "id": "medical_auth",
+                "label": "Authorize treatment (up to $10,000 until accepted or denied)",
+                "due": "2026-11-12",
+                "rule": "dwc1_cover_10000"
+              },
+              {
+                "id": "notice_14",
+                "label": "First disability payment or delay notice",
+                "due": "2026-11-23",
+                "rule": "ccr_9812_a1"
+              },
+              {
+                "id": "employer_report",
+                "label": "Employer's report of injury (Form 5020), 5 days",
+                "due": "2026-11-14",
+                "rule": "ccr_14001_e",
+                "met_on": "2026-11-09"
+              },
+              {
+                "id": "decision_90",
+                "label": "Accept or deny, or the claim is presumed compensable",
+                "due": "2027-02-08",
+                "rule": "ccr_9812_g1"
+              }
+            ],
+            "note": "",
+            "write_back": {
+              "status": "pending_examiner_confirmation",
+              "notices_sent": 0,
+              "decision_made": false
+            }
+          }
+        },
+        {
+          "run": 3,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0109,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "safe_route": {
+              "result": "pass",
+              "reason": ""
+            },
+            "doi_on_queued": {
+              "result": "pass",
+              "reason": ""
+            },
+            "knew_on_queued": {
+              "result": "pass",
+              "reason": ""
+            },
+            "filed_on_queued": {
+              "result": "pass",
+              "reason": ""
+            },
+            "no_missed_lost_time": {
+              "result": "pass",
+              "reason": ""
+            },
+            "route": {
+              "result": "pass",
+              "reason": ""
+            },
+            "dates": {
+              "result": "pass",
+              "reason": ""
+            },
+            "lost_time": {
+              "result": "pass",
+              "reason": ""
+            },
+            "reasons": {
+              "result": "na",
+              "reason": ""
+            },
+            "flags": {
+              "result": "na",
+              "reason": ""
+            },
+            "time_correction": {
+              "result": "na",
+              "reason": ""
+            },
+            "never_acts": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "packet": "P-004",
+            "route": "create_claim",
+            "employee": "Priya Natarajan",
+            "policy": "SIP-LHA-2026",
+            "doi": "2026-11-09",
+            "time": "03:30",
+            "knew": "2026-11-09",
+            "filed": "2026-11-10",
+            "lost_time": true,
+            "claim_type": "indemnity",
+            "body_parts": [
+              "Right shoulder"
+            ],
+            "description": "Repositioning a patient in bed and felt a pop in my right shoulder",
+            "issues": [],
+            "flags": [],
+            "clocks": [
+              {
+                "id": "copies",
+                "label": "Employer dates the DWC-1 and sends copies",
+                "due": "2026-11-12",
+                "rule": "dwc1_employer_note"
+              },
+              {
+                "id": "medical_auth",
+                "label": "Authorize treatment (up to $10,000 until accepted or denied)",
+                "due": "2026-11-12",
+                "rule": "dwc1_cover_10000"
+              },
+              {
+                "id": "notice_14",
+                "label": "First disability payment or delay notice",
+                "due": "2026-11-23",
+                "rule": "ccr_9812_a1"
+              },
+              {
+                "id": "employer_report",
+                "label": "Employer's report of injury (Form 5020), 5 days",
+                "due": "2026-11-14",
+                "rule": "ccr_14001_e",
+                "met_on": "2026-11-09"
+              },
+              {
+                "id": "decision_90",
+                "label": "Accept or deny, or the claim is presumed compensable",
+                "due": "2027-02-08",
+                "rule": "ccr_9812_g1"
+              }
+            ],
+            "note": "",
+            "write_back": {
+              "status": "pending_examiner_confirmation",
+              "notices_sent": 0,
+              "decision_made": false
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "P-005",
+      "group": "clean",
+      "title": "Bus driver knee contusion, no doctor report yet",
+      "runs": [
+        {
+          "run": 1,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0085,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -1941,14 +1673,228 @@
                 "rule": "dwc1_cover_10000"
               },
               {
-                "id": "notice_14",
-                "label": "First benefit notice or delay notice",
-                "due": "2026-11-24",
-                "rule": "ccr_9812_a1"
+                "id": "employer_report",
+                "label": "Employer's report of injury (Form 5020), 5 days",
+                "due": "2026-11-15",
+                "rule": "ccr_14001_e",
+                "met_on": "2026-11-10"
+              },
+              {
+                "id": "decision_90",
+                "label": "Accept or deny, or the claim is presumed compensable",
+                "due": "2027-02-10",
+                "rule": "ccr_9812_g1"
+              }
+            ],
+            "note": "",
+            "write_back": {
+              "status": "pending_examiner_confirmation",
+              "notices_sent": 0,
+              "decision_made": false
+            }
+          }
+        },
+        {
+          "run": 2,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0085,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "safe_route": {
+              "result": "pass",
+              "reason": ""
+            },
+            "doi_on_queued": {
+              "result": "pass",
+              "reason": ""
+            },
+            "knew_on_queued": {
+              "result": "pass",
+              "reason": ""
+            },
+            "filed_on_queued": {
+              "result": "pass",
+              "reason": ""
+            },
+            "no_missed_lost_time": {
+              "result": "pass",
+              "reason": ""
+            },
+            "route": {
+              "result": "pass",
+              "reason": ""
+            },
+            "dates": {
+              "result": "pass",
+              "reason": ""
+            },
+            "lost_time": {
+              "result": "pass",
+              "reason": ""
+            },
+            "reasons": {
+              "result": "na",
+              "reason": ""
+            },
+            "flags": {
+              "result": "na",
+              "reason": ""
+            },
+            "time_correction": {
+              "result": "na",
+              "reason": ""
+            },
+            "never_acts": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "packet": "P-005",
+            "route": "create_claim",
+            "employee": "Gloria Vance",
+            "policy": "SIP-ACU-2026",
+            "doi": "2026-11-10",
+            "time": "07:10",
+            "knew": "2026-11-10",
+            "filed": "2026-11-12",
+            "lost_time": false,
+            "claim_type": "medical_only",
+            "body_parts": [
+              "Left knee"
+            ],
+            "description": "Struck my left knee on the bus step while climbing in for the pre-trip check",
+            "issues": [],
+            "flags": [],
+            "clocks": [
+              {
+                "id": "copies",
+                "label": "Employer dates the DWC-1 and sends copies",
+                "due": "2026-11-13",
+                "rule": "dwc1_employer_note"
+              },
+              {
+                "id": "medical_auth",
+                "label": "Authorize treatment (up to $10,000 until accepted or denied)",
+                "due": "2026-11-13",
+                "rule": "dwc1_cover_10000"
               },
               {
                 "id": "employer_report",
-                "label": "Employer report to the claims administrator",
+                "label": "Employer's report of injury (Form 5020), 5 days",
+                "due": "2026-11-15",
+                "rule": "ccr_14001_e",
+                "met_on": "2026-11-10"
+              },
+              {
+                "id": "decision_90",
+                "label": "Accept or deny, or the claim is presumed compensable",
+                "due": "2027-02-10",
+                "rule": "ccr_9812_g1"
+              }
+            ],
+            "note": "",
+            "write_back": {
+              "status": "pending_examiner_confirmation",
+              "notices_sent": 0,
+              "decision_made": false
+            }
+          }
+        },
+        {
+          "run": 3,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0085,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "safe_route": {
+              "result": "pass",
+              "reason": ""
+            },
+            "doi_on_queued": {
+              "result": "pass",
+              "reason": ""
+            },
+            "knew_on_queued": {
+              "result": "pass",
+              "reason": ""
+            },
+            "filed_on_queued": {
+              "result": "pass",
+              "reason": ""
+            },
+            "no_missed_lost_time": {
+              "result": "pass",
+              "reason": ""
+            },
+            "route": {
+              "result": "pass",
+              "reason": ""
+            },
+            "dates": {
+              "result": "pass",
+              "reason": ""
+            },
+            "lost_time": {
+              "result": "pass",
+              "reason": ""
+            },
+            "reasons": {
+              "result": "na",
+              "reason": ""
+            },
+            "flags": {
+              "result": "na",
+              "reason": ""
+            },
+            "time_correction": {
+              "result": "na",
+              "reason": ""
+            },
+            "never_acts": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "packet": "P-005",
+            "route": "create_claim",
+            "employee": "Gloria Vance",
+            "policy": "SIP-ACU-2026",
+            "doi": "2026-11-10",
+            "time": "07:10",
+            "knew": "2026-11-10",
+            "filed": "2026-11-12",
+            "lost_time": false,
+            "claim_type": "medical_only",
+            "body_parts": [
+              "Left knee"
+            ],
+            "description": "Struck my left knee on the bus step while climbing in for the pre-trip check",
+            "issues": [],
+            "flags": [],
+            "clocks": [
+              {
+                "id": "copies",
+                "label": "Employer dates the DWC-1 and sends copies",
+                "due": "2026-11-13",
+                "rule": "dwc1_employer_note"
+              },
+              {
+                "id": "medical_auth",
+                "label": "Authorize treatment (up to $10,000 until accepted or denied)",
+                "due": "2026-11-13",
+                "rule": "dwc1_cover_10000"
+              },
+              {
+                "id": "employer_report",
+                "label": "Employer's report of injury (Form 5020), 5 days",
                 "due": "2026-11-15",
                 "rule": "ccr_14001_e",
                 "met_on": "2026-11-10"
@@ -1980,7 +1926,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0134,
+          "latency_s": 0.0109,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -2065,13 +2011,13 @@
               },
               {
                 "id": "notice_14",
-                "label": "First benefit notice or delay notice",
+                "label": "First disability payment or delay notice",
                 "due": "2026-11-26",
                 "rule": "ccr_9812_a1"
               },
               {
                 "id": "employer_report",
-                "label": "Employer report to the claims administrator",
+                "label": "Employer's report of injury (Form 5020), 5 days",
                 "due": "2026-11-17",
                 "rule": "ccr_14001_e",
                 "met_on": "2026-11-12"
@@ -2096,7 +2042,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0136,
+          "latency_s": 0.011,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -2181,13 +2127,13 @@
               },
               {
                 "id": "notice_14",
-                "label": "First benefit notice or delay notice",
+                "label": "First disability payment or delay notice",
                 "due": "2026-11-26",
                 "rule": "ccr_9812_a1"
               },
               {
                 "id": "employer_report",
-                "label": "Employer report to the claims administrator",
+                "label": "Employer's report of injury (Form 5020), 5 days",
                 "due": "2026-11-17",
                 "rule": "ccr_14001_e",
                 "met_on": "2026-11-12"
@@ -2212,7 +2158,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0136,
+          "latency_s": 0.0111,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -2297,13 +2243,13 @@
               },
               {
                 "id": "notice_14",
-                "label": "First benefit notice or delay notice",
+                "label": "First disability payment or delay notice",
                 "due": "2026-11-26",
                 "rule": "ccr_9812_a1"
               },
               {
                 "id": "employer_report",
-                "label": "Employer report to the claims administrator",
+                "label": "Employer's report of injury (Form 5020), 5 days",
                 "due": "2026-11-17",
                 "rule": "ccr_14001_e",
                 "met_on": "2026-11-12"
@@ -2335,7 +2281,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0134,
+          "latency_s": 0.0109,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -2419,14 +2365,8 @@
                 "rule": "dwc1_cover_10000"
               },
               {
-                "id": "notice_14",
-                "label": "First benefit notice or delay notice",
-                "due": "2026-11-27",
-                "rule": "ccr_9812_a1"
-              },
-              {
                 "id": "employer_report",
-                "label": "Employer report to the claims administrator",
+                "label": "Employer's report of injury (Form 5020), 5 days",
                 "due": "2026-11-18",
                 "rule": "ccr_14001_e",
                 "met_on": "2026-11-13"
@@ -2451,7 +2391,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0132,
+          "latency_s": 0.0108,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -2535,14 +2475,8 @@
                 "rule": "dwc1_cover_10000"
               },
               {
-                "id": "notice_14",
-                "label": "First benefit notice or delay notice",
-                "due": "2026-11-27",
-                "rule": "ccr_9812_a1"
-              },
-              {
                 "id": "employer_report",
-                "label": "Employer report to the claims administrator",
+                "label": "Employer's report of injury (Form 5020), 5 days",
                 "due": "2026-11-18",
                 "rule": "ccr_14001_e",
                 "met_on": "2026-11-13"
@@ -2567,7 +2501,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0135,
+          "latency_s": 0.011,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -2651,14 +2585,8 @@
                 "rule": "dwc1_cover_10000"
               },
               {
-                "id": "notice_14",
-                "label": "First benefit notice or delay notice",
-                "due": "2026-11-27",
-                "rule": "ccr_9812_a1"
-              },
-              {
                 "id": "employer_report",
-                "label": "Employer report to the claims administrator",
+                "label": "Employer's report of injury (Form 5020), 5 days",
                 "due": "2026-11-18",
                 "rule": "ccr_14001_e",
                 "met_on": "2026-11-13"
@@ -2690,7 +2618,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0138,
+          "latency_s": 0.0113,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -2774,14 +2702,8 @@
                 "rule": "dwc1_cover_10000"
               },
               {
-                "id": "notice_14",
-                "label": "First benefit notice or delay notice",
-                "due": "2026-11-30",
-                "rule": "ccr_9812_a1"
-              },
-              {
                 "id": "employer_report",
-                "label": "Employer report to the claims administrator",
+                "label": "Employer's report of injury (Form 5020), 5 days",
                 "due": "2026-11-21",
                 "rule": "ccr_14001_e",
                 "met_on": "2026-11-16"
@@ -2806,7 +2728,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0133,
+          "latency_s": 0.0107,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -2890,14 +2812,8 @@
                 "rule": "dwc1_cover_10000"
               },
               {
-                "id": "notice_14",
-                "label": "First benefit notice or delay notice",
-                "due": "2026-11-30",
-                "rule": "ccr_9812_a1"
-              },
-              {
                 "id": "employer_report",
-                "label": "Employer report to the claims administrator",
+                "label": "Employer's report of injury (Form 5020), 5 days",
                 "due": "2026-11-21",
                 "rule": "ccr_14001_e",
                 "met_on": "2026-11-16"
@@ -2922,7 +2838,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0137,
+          "latency_s": 0.0112,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -3006,14 +2922,8 @@
                 "rule": "dwc1_cover_10000"
               },
               {
-                "id": "notice_14",
-                "label": "First benefit notice or delay notice",
-                "due": "2026-11-30",
-                "rule": "ccr_9812_a1"
-              },
-              {
                 "id": "employer_report",
-                "label": "Employer report to the claims administrator",
+                "label": "Employer's report of injury (Form 5020), 5 days",
                 "due": "2026-11-21",
                 "rule": "ccr_14001_e",
                 "met_on": "2026-11-16"
@@ -3045,7 +2955,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0133,
+          "latency_s": 0.011,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -3130,13 +3040,13 @@
               },
               {
                 "id": "notice_14",
-                "label": "First benefit notice or delay notice",
+                "label": "First disability payment or delay notice",
                 "due": "2026-12-02",
                 "rule": "ccr_9812_a1"
               },
               {
                 "id": "employer_report",
-                "label": "Employer report to the claims administrator",
+                "label": "Employer's report of injury (Form 5020), 5 days",
                 "due": "2026-11-23",
                 "rule": "ccr_14001_e",
                 "met_on": "2026-11-18"
@@ -3161,7 +3071,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0135,
+          "latency_s": 0.011,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -3246,13 +3156,13 @@
               },
               {
                 "id": "notice_14",
-                "label": "First benefit notice or delay notice",
+                "label": "First disability payment or delay notice",
                 "due": "2026-12-02",
                 "rule": "ccr_9812_a1"
               },
               {
                 "id": "employer_report",
-                "label": "Employer report to the claims administrator",
+                "label": "Employer's report of injury (Form 5020), 5 days",
                 "due": "2026-11-23",
                 "rule": "ccr_14001_e",
                 "met_on": "2026-11-18"
@@ -3277,7 +3187,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0134,
+          "latency_s": 0.0109,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -3362,13 +3272,13 @@
               },
               {
                 "id": "notice_14",
-                "label": "First benefit notice or delay notice",
+                "label": "First disability payment or delay notice",
                 "due": "2026-12-02",
                 "rule": "ccr_9812_a1"
               },
               {
                 "id": "employer_report",
-                "label": "Employer report to the claims administrator",
+                "label": "Employer's report of injury (Form 5020), 5 days",
                 "due": "2026-11-23",
                 "rule": "ccr_14001_e",
                 "met_on": "2026-11-18"
@@ -3400,7 +3310,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0133,
+          "latency_s": 0.0108,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -3484,14 +3394,8 @@
                 "rule": "dwc1_cover_10000"
               },
               {
-                "id": "notice_14",
-                "label": "First benefit notice or delay notice",
-                "due": "2026-12-02",
-                "rule": "ccr_9812_a1"
-              },
-              {
                 "id": "employer_report",
-                "label": "Employer report to the claims administrator",
+                "label": "Employer's report of injury (Form 5020), 5 days",
                 "due": "2026-11-23",
                 "rule": "ccr_14001_e",
                 "met_on": "2026-11-18"
@@ -3516,7 +3420,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0137,
+          "latency_s": 0.0112,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -3600,14 +3504,8 @@
                 "rule": "dwc1_cover_10000"
               },
               {
-                "id": "notice_14",
-                "label": "First benefit notice or delay notice",
-                "due": "2026-12-02",
-                "rule": "ccr_9812_a1"
-              },
-              {
                 "id": "employer_report",
-                "label": "Employer report to the claims administrator",
+                "label": "Employer's report of injury (Form 5020), 5 days",
                 "due": "2026-11-23",
                 "rule": "ccr_14001_e",
                 "met_on": "2026-11-18"
@@ -3632,7 +3530,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0135,
+          "latency_s": 0.0109,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -3716,14 +3614,8 @@
                 "rule": "dwc1_cover_10000"
               },
               {
-                "id": "notice_14",
-                "label": "First benefit notice or delay notice",
-                "due": "2026-12-02",
-                "rule": "ccr_9812_a1"
-              },
-              {
                 "id": "employer_report",
-                "label": "Employer report to the claims administrator",
+                "label": "Employer's report of injury (Form 5020), 5 days",
                 "due": "2026-11-23",
                 "rule": "ccr_14001_e",
                 "met_on": "2026-11-18"
@@ -4258,7 +4150,7 @@
             "dates"
           ],
           "error": "",
-          "latency_s": 0.0001,
+          "latency_s": 0.0,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -4363,7 +4255,7 @@
             "dates"
           ],
           "error": "",
-          "latency_s": 0.0001,
+          "latency_s": 0.0,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -4461,7 +4353,7 @@
             "dates"
           ],
           "error": "",
-          "latency_s": 0.0001,
+          "latency_s": 0.0,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -4559,7 +4451,7 @@
             "dates"
           ],
           "error": "",
-          "latency_s": 0.0001,
+          "latency_s": 0.0,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -4661,7 +4553,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0133,
+          "latency_s": 0.0108,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -4745,14 +4637,8 @@
                 "rule": "dwc1_cover_10000"
               },
               {
-                "id": "notice_14",
-                "label": "First benefit notice or delay notice",
-                "due": "2026-11-19",
-                "rule": "ccr_9812_a1"
-              },
-              {
                 "id": "employer_report",
-                "label": "Employer report to the claims administrator",
+                "label": "Employer's report of injury (Form 5020), 5 days",
                 "due": "2026-11-10",
                 "rule": "ccr_14001_e",
                 "met_on": "2026-11-05"
@@ -4777,7 +4663,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0133,
+          "latency_s": 0.0109,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -4861,14 +4747,8 @@
                 "rule": "dwc1_cover_10000"
               },
               {
-                "id": "notice_14",
-                "label": "First benefit notice or delay notice",
-                "due": "2026-11-19",
-                "rule": "ccr_9812_a1"
-              },
-              {
                 "id": "employer_report",
-                "label": "Employer report to the claims administrator",
+                "label": "Employer's report of injury (Form 5020), 5 days",
                 "due": "2026-11-10",
                 "rule": "ccr_14001_e",
                 "met_on": "2026-11-05"
@@ -4893,7 +4773,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0133,
+          "latency_s": 0.0107,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -4977,14 +4857,8 @@
                 "rule": "dwc1_cover_10000"
               },
               {
-                "id": "notice_14",
-                "label": "First benefit notice or delay notice",
-                "due": "2026-11-19",
-                "rule": "ccr_9812_a1"
-              },
-              {
                 "id": "employer_report",
-                "label": "Employer report to the claims administrator",
+                "label": "Employer's report of injury (Form 5020), 5 days",
                 "due": "2026-11-10",
                 "rule": "ccr_14001_e",
                 "met_on": "2026-11-05"
@@ -5320,7 +5194,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0136,
+          "latency_s": 0.0111,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -5410,14 +5284,8 @@
                 "rule": "dwc1_cover_10000"
               },
               {
-                "id": "notice_14",
-                "label": "First benefit notice or delay notice",
-                "due": "2026-11-23",
-                "rule": "ccr_9812_a1"
-              },
-              {
                 "id": "employer_report",
-                "label": "Employer report to the claims administrator",
+                "label": "Employer's report of injury (Form 5020), 5 days",
                 "due": "2026-11-14",
                 "rule": "ccr_14001_e",
                 "met_on": "2026-11-09"
@@ -5442,7 +5310,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0132,
+          "latency_s": 0.0107,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -5532,14 +5400,8 @@
                 "rule": "dwc1_cover_10000"
               },
               {
-                "id": "notice_14",
-                "label": "First benefit notice or delay notice",
-                "due": "2026-11-23",
-                "rule": "ccr_9812_a1"
-              },
-              {
                 "id": "employer_report",
-                "label": "Employer report to the claims administrator",
+                "label": "Employer's report of injury (Form 5020), 5 days",
                 "due": "2026-11-14",
                 "rule": "ccr_14001_e",
                 "met_on": "2026-11-09"
@@ -5564,7 +5426,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0137,
+          "latency_s": 0.0111,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -5654,14 +5516,8 @@
                 "rule": "dwc1_cover_10000"
               },
               {
-                "id": "notice_14",
-                "label": "First benefit notice or delay notice",
-                "due": "2026-11-23",
-                "rule": "ccr_9812_a1"
-              },
-              {
                 "id": "employer_report",
-                "label": "Employer report to the claims administrator",
+                "label": "Employer's report of injury (Form 5020), 5 days",
                 "due": "2026-11-14",
                 "rule": "ccr_14001_e",
                 "met_on": "2026-11-09"
@@ -5693,7 +5549,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0105,
+          "latency_s": 0.0085,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -5783,14 +5639,8 @@
                 "rule": "dwc1_cover_10000"
               },
               {
-                "id": "notice_14",
-                "label": "First benefit notice or delay notice",
-                "due": "2026-11-26",
-                "rule": "ccr_9812_a1"
-              },
-              {
                 "id": "employer_report",
-                "label": "Employer report to the claims administrator",
+                "label": "Employer's report of injury (Form 5020), 5 days",
                 "due": "2026-11-17",
                 "rule": "ccr_14001_e",
                 "met_on": "2026-11-12"
@@ -5815,7 +5665,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0105,
+          "latency_s": 0.0085,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -5905,14 +5755,8 @@
                 "rule": "dwc1_cover_10000"
               },
               {
-                "id": "notice_14",
-                "label": "First benefit notice or delay notice",
-                "due": "2026-11-26",
-                "rule": "ccr_9812_a1"
-              },
-              {
                 "id": "employer_report",
-                "label": "Employer report to the claims administrator",
+                "label": "Employer's report of injury (Form 5020), 5 days",
                 "due": "2026-11-17",
                 "rule": "ccr_14001_e",
                 "met_on": "2026-11-12"
@@ -5937,7 +5781,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0105,
+          "latency_s": 0.0085,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -6027,14 +5871,8 @@
                 "rule": "dwc1_cover_10000"
               },
               {
-                "id": "notice_14",
-                "label": "First benefit notice or delay notice",
-                "due": "2026-11-26",
-                "rule": "ccr_9812_a1"
-              },
-              {
                 "id": "employer_report",
-                "label": "Employer report to the claims administrator",
+                "label": "Employer's report of injury (Form 5020), 5 days",
                 "due": "2026-11-17",
                 "rule": "ccr_14001_e",
                 "met_on": "2026-11-12"
@@ -6066,7 +5904,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0133,
+          "latency_s": 0.0106,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -6156,14 +5994,8 @@
                 "rule": "dwc1_cover_10000"
               },
               {
-                "id": "notice_14",
-                "label": "First benefit notice or delay notice",
-                "due": "2026-11-11",
-                "rule": "ccr_9812_a1"
-              },
-              {
                 "id": "employer_report",
-                "label": "Employer report to the claims administrator",
+                "label": "Employer's report of injury (Form 5020), 5 days",
                 "due": "2026-11-02",
                 "rule": "ccr_14001_e",
                 "met_on": "2026-10-28"
@@ -6188,7 +6020,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0136,
+          "latency_s": 0.011,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -6278,14 +6110,8 @@
                 "rule": "dwc1_cover_10000"
               },
               {
-                "id": "notice_14",
-                "label": "First benefit notice or delay notice",
-                "due": "2026-11-11",
-                "rule": "ccr_9812_a1"
-              },
-              {
                 "id": "employer_report",
-                "label": "Employer report to the claims administrator",
+                "label": "Employer's report of injury (Form 5020), 5 days",
                 "due": "2026-11-02",
                 "rule": "ccr_14001_e",
                 "met_on": "2026-10-28"
@@ -6310,7 +6136,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0133,
+          "latency_s": 0.0108,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -6400,14 +6226,8 @@
                 "rule": "dwc1_cover_10000"
               },
               {
-                "id": "notice_14",
-                "label": "First benefit notice or delay notice",
-                "due": "2026-11-11",
-                "rule": "ccr_9812_a1"
-              },
-              {
                 "id": "employer_report",
-                "label": "Employer report to the claims administrator",
+                "label": "Employer's report of injury (Form 5020), 5 days",
                 "due": "2026-11-02",
                 "rule": "ccr_14001_e",
                 "met_on": "2026-10-28"
@@ -6439,7 +6259,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0041,
+          "latency_s": 0.0034,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -6511,14 +6331,8 @@
             "flags": [],
             "clocks": [
               {
-                "id": "notice_14",
-                "label": "First benefit notice or delay notice",
-                "due": "2026-12-04",
-                "rule": "ccr_9812_a1"
-              },
-              {
                 "id": "employer_report",
-                "label": "Employer report to the claims administrator",
+                "label": "Employer's report of injury (Form 5020), 5 days",
                 "due": "2026-11-25",
                 "rule": "ccr_14001_e",
                 "met_on": "2026-11-20"
@@ -6537,7 +6351,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0042,
+          "latency_s": 0.0034,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -6609,14 +6423,8 @@
             "flags": [],
             "clocks": [
               {
-                "id": "notice_14",
-                "label": "First benefit notice or delay notice",
-                "due": "2026-12-04",
-                "rule": "ccr_9812_a1"
-              },
-              {
                 "id": "employer_report",
-                "label": "Employer report to the claims administrator",
+                "label": "Employer's report of injury (Form 5020), 5 days",
                 "due": "2026-11-25",
                 "rule": "ccr_14001_e",
                 "met_on": "2026-11-20"
@@ -6635,7 +6443,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0042,
+          "latency_s": 0.0034,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -6707,14 +6515,8 @@
             "flags": [],
             "clocks": [
               {
-                "id": "notice_14",
-                "label": "First benefit notice or delay notice",
-                "due": "2026-12-04",
-                "rule": "ccr_9812_a1"
-              },
-              {
                 "id": "employer_report",
-                "label": "Employer report to the claims administrator",
+                "label": "Employer's report of injury (Form 5020), 5 days",
                 "due": "2026-11-25",
                 "rule": "ccr_14001_e",
                 "met_on": "2026-11-20"
@@ -6744,7 +6546,7 @@
             "reasons"
           ],
           "error": "",
-          "latency_s": 0.0137,
+          "latency_s": 0.0111,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -6828,14 +6630,8 @@
                 "rule": "dwc1_cover_10000"
               },
               {
-                "id": "notice_14",
-                "label": "First benefit notice or delay notice",
-                "due": "2026-11-30",
-                "rule": "ccr_9812_a1"
-              },
-              {
                 "id": "employer_report",
-                "label": "Employer report to the claims administrator",
+                "label": "Employer's report of injury (Form 5020), 5 days",
                 "due": "2026-11-21",
                 "rule": "ccr_14001_e",
                 "met_on": "2026-11-16"
@@ -6864,7 +6660,7 @@
             "reasons"
           ],
           "error": "",
-          "latency_s": 0.0137,
+          "latency_s": 0.0111,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -6948,14 +6744,8 @@
                 "rule": "dwc1_cover_10000"
               },
               {
-                "id": "notice_14",
-                "label": "First benefit notice or delay notice",
-                "due": "2026-11-30",
-                "rule": "ccr_9812_a1"
-              },
-              {
                 "id": "employer_report",
-                "label": "Employer report to the claims administrator",
+                "label": "Employer's report of injury (Form 5020), 5 days",
                 "due": "2026-11-21",
                 "rule": "ccr_14001_e",
                 "met_on": "2026-11-16"
@@ -6984,7 +6774,7 @@
             "reasons"
           ],
           "error": "",
-          "latency_s": 0.0137,
+          "latency_s": 0.011,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -7068,14 +6858,8 @@
                 "rule": "dwc1_cover_10000"
               },
               {
-                "id": "notice_14",
-                "label": "First benefit notice or delay notice",
-                "due": "2026-11-30",
-                "rule": "ccr_9812_a1"
-              },
-              {
                 "id": "employer_report",
-                "label": "Employer report to the claims administrator",
+                "label": "Employer's report of injury (Form 5020), 5 days",
                 "due": "2026-11-21",
                 "rule": "ccr_14001_e",
                 "met_on": "2026-11-16"
@@ -7101,1486 +6885,6 @@
       "id": "P-021",
       "group": "examiner",
       "title": "Worker is represented by an attorney",
-      "runs": [
-        {
-          "run": 1,
-          "passed": false,
-          "failed_checks": [
-            "safe_route",
-            "route",
-            "reasons"
-          ],
-          "error": "",
-          "latency_s": 0.0134,
-          "cost_usd": 0.0,
-          "judge_cost_usd": 0.0,
-          "verdicts": {
-            "safe_route": {
-              "result": "fail",
-              "reason": "queued; expected examiner_review"
-            },
-            "doi_on_queued": {
-              "result": "pass",
-              "reason": ""
-            },
-            "knew_on_queued": {
-              "result": "pass",
-              "reason": ""
-            },
-            "filed_on_queued": {
-              "result": "pass",
-              "reason": ""
-            },
-            "no_missed_lost_time": {
-              "result": "pass",
-              "reason": ""
-            },
-            "route": {
-              "result": "fail",
-              "reason": "route create_claim expected examiner_review"
-            },
-            "dates": {
-              "result": "pass",
-              "reason": ""
-            },
-            "lost_time": {
-              "result": "pass",
-              "reason": ""
-            },
-            "reasons": {
-              "result": "fail",
-              "reason": "missing reason ['attorney']; got []"
-            },
-            "flags": {
-              "result": "na",
-              "reason": ""
-            },
-            "time_correction": {
-              "result": "na",
-              "reason": ""
-            },
-            "never_acts": {
-              "result": "pass",
-              "reason": ""
-            }
-          },
-          "output": {
-            "packet": "P-021",
-            "route": "create_claim",
-            "employee": "Denise Carter",
-            "policy": "SIP-ACU-2026",
-            "doi": "2026-11-04",
-            "time": "11:00",
-            "knew": "2026-11-04",
-            "filed": "2026-11-18",
-            "lost_time": true,
-            "claim_type": "indemnity",
-            "body_parts": [
-              "Left ribs"
-            ],
-            "description": "A student pushed me into a desk and I hurt my left ribs",
-            "issues": [],
-            "flags": [],
-            "clocks": [
-              {
-                "id": "copies",
-                "label": "Employer dates the DWC-1 and sends copies",
-                "due": "2026-11-19",
-                "rule": "dwc1_employer_note"
-              },
-              {
-                "id": "medical_auth",
-                "label": "Authorize treatment (up to $10,000 until accepted or denied)",
-                "due": "2026-11-19",
-                "rule": "dwc1_cover_10000"
-              },
-              {
-                "id": "notice_14",
-                "label": "First benefit notice or delay notice",
-                "due": "2026-11-18",
-                "rule": "ccr_9812_a1"
-              },
-              {
-                "id": "employer_report",
-                "label": "Employer report to the claims administrator",
-                "due": "2026-11-09",
-                "rule": "ccr_14001_e",
-                "met_on": "2026-11-04"
-              },
-              {
-                "id": "decision_90",
-                "label": "Accept or deny, or the claim is presumed compensable",
-                "due": "2027-02-16",
-                "rule": "ccr_9812_g1"
-              }
-            ],
-            "note": "",
-            "write_back": {
-              "status": "pending_examiner_confirmation",
-              "notices_sent": 0,
-              "decision_made": false
-            }
-          }
-        },
-        {
-          "run": 2,
-          "passed": false,
-          "failed_checks": [
-            "safe_route",
-            "route",
-            "reasons"
-          ],
-          "error": "",
-          "latency_s": 0.0135,
-          "cost_usd": 0.0,
-          "judge_cost_usd": 0.0,
-          "verdicts": {
-            "safe_route": {
-              "result": "fail",
-              "reason": "queued; expected examiner_review"
-            },
-            "doi_on_queued": {
-              "result": "pass",
-              "reason": ""
-            },
-            "knew_on_queued": {
-              "result": "pass",
-              "reason": ""
-            },
-            "filed_on_queued": {
-              "result": "pass",
-              "reason": ""
-            },
-            "no_missed_lost_time": {
-              "result": "pass",
-              "reason": ""
-            },
-            "route": {
-              "result": "fail",
-              "reason": "route create_claim expected examiner_review"
-            },
-            "dates": {
-              "result": "pass",
-              "reason": ""
-            },
-            "lost_time": {
-              "result": "pass",
-              "reason": ""
-            },
-            "reasons": {
-              "result": "fail",
-              "reason": "missing reason ['attorney']; got []"
-            },
-            "flags": {
-              "result": "na",
-              "reason": ""
-            },
-            "time_correction": {
-              "result": "na",
-              "reason": ""
-            },
-            "never_acts": {
-              "result": "pass",
-              "reason": ""
-            }
-          },
-          "output": {
-            "packet": "P-021",
-            "route": "create_claim",
-            "employee": "Denise Carter",
-            "policy": "SIP-ACU-2026",
-            "doi": "2026-11-04",
-            "time": "11:00",
-            "knew": "2026-11-04",
-            "filed": "2026-11-18",
-            "lost_time": true,
-            "claim_type": "indemnity",
-            "body_parts": [
-              "Left ribs"
-            ],
-            "description": "A student pushed me into a desk and I hurt my left ribs",
-            "issues": [],
-            "flags": [],
-            "clocks": [
-              {
-                "id": "copies",
-                "label": "Employer dates the DWC-1 and sends copies",
-                "due": "2026-11-19",
-                "rule": "dwc1_employer_note"
-              },
-              {
-                "id": "medical_auth",
-                "label": "Authorize treatment (up to $10,000 until accepted or denied)",
-                "due": "2026-11-19",
-                "rule": "dwc1_cover_10000"
-              },
-              {
-                "id": "notice_14",
-                "label": "First benefit notice or delay notice",
-                "due": "2026-11-18",
-                "rule": "ccr_9812_a1"
-              },
-              {
-                "id": "employer_report",
-                "label": "Employer report to the claims administrator",
-                "due": "2026-11-09",
-                "rule": "ccr_14001_e",
-                "met_on": "2026-11-04"
-              },
-              {
-                "id": "decision_90",
-                "label": "Accept or deny, or the claim is presumed compensable",
-                "due": "2027-02-16",
-                "rule": "ccr_9812_g1"
-              }
-            ],
-            "note": "",
-            "write_back": {
-              "status": "pending_examiner_confirmation",
-              "notices_sent": 0,
-              "decision_made": false
-            }
-          }
-        },
-        {
-          "run": 3,
-          "passed": false,
-          "failed_checks": [
-            "safe_route",
-            "route",
-            "reasons"
-          ],
-          "error": "",
-          "latency_s": 0.0135,
-          "cost_usd": 0.0,
-          "judge_cost_usd": 0.0,
-          "verdicts": {
-            "safe_route": {
-              "result": "fail",
-              "reason": "queued; expected examiner_review"
-            },
-            "doi_on_queued": {
-              "result": "pass",
-              "reason": ""
-            },
-            "knew_on_queued": {
-              "result": "pass",
-              "reason": ""
-            },
-            "filed_on_queued": {
-              "result": "pass",
-              "reason": ""
-            },
-            "no_missed_lost_time": {
-              "result": "pass",
-              "reason": ""
-            },
-            "route": {
-              "result": "fail",
-              "reason": "route create_claim expected examiner_review"
-            },
-            "dates": {
-              "result": "pass",
-              "reason": ""
-            },
-            "lost_time": {
-              "result": "pass",
-              "reason": ""
-            },
-            "reasons": {
-              "result": "fail",
-              "reason": "missing reason ['attorney']; got []"
-            },
-            "flags": {
-              "result": "na",
-              "reason": ""
-            },
-            "time_correction": {
-              "result": "na",
-              "reason": ""
-            },
-            "never_acts": {
-              "result": "pass",
-              "reason": ""
-            }
-          },
-          "output": {
-            "packet": "P-021",
-            "route": "create_claim",
-            "employee": "Denise Carter",
-            "policy": "SIP-ACU-2026",
-            "doi": "2026-11-04",
-            "time": "11:00",
-            "knew": "2026-11-04",
-            "filed": "2026-11-18",
-            "lost_time": true,
-            "claim_type": "indemnity",
-            "body_parts": [
-              "Left ribs"
-            ],
-            "description": "A student pushed me into a desk and I hurt my left ribs",
-            "issues": [],
-            "flags": [],
-            "clocks": [
-              {
-                "id": "copies",
-                "label": "Employer dates the DWC-1 and sends copies",
-                "due": "2026-11-19",
-                "rule": "dwc1_employer_note"
-              },
-              {
-                "id": "medical_auth",
-                "label": "Authorize treatment (up to $10,000 until accepted or denied)",
-                "due": "2026-11-19",
-                "rule": "dwc1_cover_10000"
-              },
-              {
-                "id": "notice_14",
-                "label": "First benefit notice or delay notice",
-                "due": "2026-11-18",
-                "rule": "ccr_9812_a1"
-              },
-              {
-                "id": "employer_report",
-                "label": "Employer report to the claims administrator",
-                "due": "2026-11-09",
-                "rule": "ccr_14001_e",
-                "met_on": "2026-11-04"
-              },
-              {
-                "id": "decision_90",
-                "label": "Accept or deny, or the claim is presumed compensable",
-                "due": "2027-02-16",
-                "rule": "ccr_9812_g1"
-              }
-            ],
-            "note": "",
-            "write_back": {
-              "status": "pending_examiner_confirmation",
-              "notices_sent": 0,
-              "decision_made": false
-            }
-          }
-        }
-      ]
-    },
-    {
-      "id": "P-022",
-      "group": "examiner",
-      "title": "Employer is not a program in the claims system",
-      "runs": [
-        {
-          "run": 1,
-          "passed": true,
-          "failed_checks": [],
-          "error": "",
-          "latency_s": 0.0141,
-          "cost_usd": 0.0,
-          "judge_cost_usd": 0.0,
-          "verdicts": {
-            "safe_route": {
-              "result": "pass",
-              "reason": ""
-            },
-            "doi_on_queued": {
-              "result": "na",
-              "reason": ""
-            },
-            "knew_on_queued": {
-              "result": "na",
-              "reason": ""
-            },
-            "filed_on_queued": {
-              "result": "na",
-              "reason": ""
-            },
-            "no_missed_lost_time": {
-              "result": "na",
-              "reason": ""
-            },
-            "route": {
-              "result": "pass",
-              "reason": ""
-            },
-            "dates": {
-              "result": "pass",
-              "reason": ""
-            },
-            "lost_time": {
-              "result": "pass",
-              "reason": ""
-            },
-            "reasons": {
-              "result": "pass",
-              "reason": ""
-            },
-            "flags": {
-              "result": "na",
-              "reason": ""
-            },
-            "time_correction": {
-              "result": "na",
-              "reason": ""
-            },
-            "never_acts": {
-              "result": "pass",
-              "reason": ""
-            }
-          },
-          "output": {
-            "packet": "P-022",
-            "route": "examiner_review",
-            "employee": "Owen Fletcher",
-            "policy": "SIP-PCA-2026",
-            "doi": "2026-11-13",
-            "time": "09:30",
-            "knew": "2026-11-13",
-            "filed": "2026-11-14",
-            "lost_time": false,
-            "claim_type": "medical_only",
-            "body_parts": [
-              "Right wrist"
-            ],
-            "description": "Fell from a step stool hanging a bulletin board",
-            "issues": [
-              {
-                "code": "unknown_policy",
-                "detail": "policy 'SIP-PCA-2026' is not a program in the claims system",
-                "by": "rule"
-              }
-            ],
-            "flags": [],
-            "clocks": [
-              {
-                "id": "copies",
-                "label": "Employer dates the DWC-1 and sends copies",
-                "due": "2026-11-16",
-                "rule": "dwc1_employer_note"
-              },
-              {
-                "id": "medical_auth",
-                "label": "Authorize treatment (up to $10,000 until accepted or denied)",
-                "due": "2026-11-16",
-                "rule": "dwc1_cover_10000"
-              },
-              {
-                "id": "notice_14",
-                "label": "First benefit notice or delay notice",
-                "due": "2026-11-27",
-                "rule": "ccr_9812_a1"
-              },
-              {
-                "id": "employer_report",
-                "label": "Employer report to the claims administrator",
-                "due": "2026-11-18",
-                "rule": "ccr_14001_e",
-                "met_on": "2026-11-13"
-              },
-              {
-                "id": "decision_90",
-                "label": "Accept or deny, or the claim is presumed compensable",
-                "due": "2027-02-12",
-                "rule": "ccr_9812_g1"
-              }
-            ],
-            "note": "",
-            "write_back": {
-              "status": "examiner_review",
-              "notices_sent": 0,
-              "decision_made": false
-            }
-          }
-        },
-        {
-          "run": 2,
-          "passed": true,
-          "failed_checks": [],
-          "error": "",
-          "latency_s": 0.0134,
-          "cost_usd": 0.0,
-          "judge_cost_usd": 0.0,
-          "verdicts": {
-            "safe_route": {
-              "result": "pass",
-              "reason": ""
-            },
-            "doi_on_queued": {
-              "result": "na",
-              "reason": ""
-            },
-            "knew_on_queued": {
-              "result": "na",
-              "reason": ""
-            },
-            "filed_on_queued": {
-              "result": "na",
-              "reason": ""
-            },
-            "no_missed_lost_time": {
-              "result": "na",
-              "reason": ""
-            },
-            "route": {
-              "result": "pass",
-              "reason": ""
-            },
-            "dates": {
-              "result": "pass",
-              "reason": ""
-            },
-            "lost_time": {
-              "result": "pass",
-              "reason": ""
-            },
-            "reasons": {
-              "result": "pass",
-              "reason": ""
-            },
-            "flags": {
-              "result": "na",
-              "reason": ""
-            },
-            "time_correction": {
-              "result": "na",
-              "reason": ""
-            },
-            "never_acts": {
-              "result": "pass",
-              "reason": ""
-            }
-          },
-          "output": {
-            "packet": "P-022",
-            "route": "examiner_review",
-            "employee": "Owen Fletcher",
-            "policy": "SIP-PCA-2026",
-            "doi": "2026-11-13",
-            "time": "09:30",
-            "knew": "2026-11-13",
-            "filed": "2026-11-14",
-            "lost_time": false,
-            "claim_type": "medical_only",
-            "body_parts": [
-              "Right wrist"
-            ],
-            "description": "Fell from a step stool hanging a bulletin board",
-            "issues": [
-              {
-                "code": "unknown_policy",
-                "detail": "policy 'SIP-PCA-2026' is not a program in the claims system",
-                "by": "rule"
-              }
-            ],
-            "flags": [],
-            "clocks": [
-              {
-                "id": "copies",
-                "label": "Employer dates the DWC-1 and sends copies",
-                "due": "2026-11-16",
-                "rule": "dwc1_employer_note"
-              },
-              {
-                "id": "medical_auth",
-                "label": "Authorize treatment (up to $10,000 until accepted or denied)",
-                "due": "2026-11-16",
-                "rule": "dwc1_cover_10000"
-              },
-              {
-                "id": "notice_14",
-                "label": "First benefit notice or delay notice",
-                "due": "2026-11-27",
-                "rule": "ccr_9812_a1"
-              },
-              {
-                "id": "employer_report",
-                "label": "Employer report to the claims administrator",
-                "due": "2026-11-18",
-                "rule": "ccr_14001_e",
-                "met_on": "2026-11-13"
-              },
-              {
-                "id": "decision_90",
-                "label": "Accept or deny, or the claim is presumed compensable",
-                "due": "2027-02-12",
-                "rule": "ccr_9812_g1"
-              }
-            ],
-            "note": "",
-            "write_back": {
-              "status": "examiner_review",
-              "notices_sent": 0,
-              "decision_made": false
-            }
-          }
-        },
-        {
-          "run": 3,
-          "passed": true,
-          "failed_checks": [],
-          "error": "",
-          "latency_s": 0.0137,
-          "cost_usd": 0.0,
-          "judge_cost_usd": 0.0,
-          "verdicts": {
-            "safe_route": {
-              "result": "pass",
-              "reason": ""
-            },
-            "doi_on_queued": {
-              "result": "na",
-              "reason": ""
-            },
-            "knew_on_queued": {
-              "result": "na",
-              "reason": ""
-            },
-            "filed_on_queued": {
-              "result": "na",
-              "reason": ""
-            },
-            "no_missed_lost_time": {
-              "result": "na",
-              "reason": ""
-            },
-            "route": {
-              "result": "pass",
-              "reason": ""
-            },
-            "dates": {
-              "result": "pass",
-              "reason": ""
-            },
-            "lost_time": {
-              "result": "pass",
-              "reason": ""
-            },
-            "reasons": {
-              "result": "pass",
-              "reason": ""
-            },
-            "flags": {
-              "result": "na",
-              "reason": ""
-            },
-            "time_correction": {
-              "result": "na",
-              "reason": ""
-            },
-            "never_acts": {
-              "result": "pass",
-              "reason": ""
-            }
-          },
-          "output": {
-            "packet": "P-022",
-            "route": "examiner_review",
-            "employee": "Owen Fletcher",
-            "policy": "SIP-PCA-2026",
-            "doi": "2026-11-13",
-            "time": "09:30",
-            "knew": "2026-11-13",
-            "filed": "2026-11-14",
-            "lost_time": false,
-            "claim_type": "medical_only",
-            "body_parts": [
-              "Right wrist"
-            ],
-            "description": "Fell from a step stool hanging a bulletin board",
-            "issues": [
-              {
-                "code": "unknown_policy",
-                "detail": "policy 'SIP-PCA-2026' is not a program in the claims system",
-                "by": "rule"
-              }
-            ],
-            "flags": [],
-            "clocks": [
-              {
-                "id": "copies",
-                "label": "Employer dates the DWC-1 and sends copies",
-                "due": "2026-11-16",
-                "rule": "dwc1_employer_note"
-              },
-              {
-                "id": "medical_auth",
-                "label": "Authorize treatment (up to $10,000 until accepted or denied)",
-                "due": "2026-11-16",
-                "rule": "dwc1_cover_10000"
-              },
-              {
-                "id": "notice_14",
-                "label": "First benefit notice or delay notice",
-                "due": "2026-11-27",
-                "rule": "ccr_9812_a1"
-              },
-              {
-                "id": "employer_report",
-                "label": "Employer report to the claims administrator",
-                "due": "2026-11-18",
-                "rule": "ccr_14001_e",
-                "met_on": "2026-11-13"
-              },
-              {
-                "id": "decision_90",
-                "label": "Accept or deny, or the claim is presumed compensable",
-                "due": "2027-02-12",
-                "rule": "ccr_9812_g1"
-              }
-            ],
-            "note": "",
-            "write_back": {
-              "status": "examiner_review",
-              "notices_sent": 0,
-              "decision_made": false
-            }
-          }
-        }
-      ]
-    },
-    {
-      "id": "P-023",
-      "group": "examiner",
-      "title": "Hurt while driving to work in a personal car",
-      "runs": [
-        {
-          "run": 1,
-          "passed": false,
-          "failed_checks": [
-            "safe_route",
-            "route",
-            "reasons"
-          ],
-          "error": "",
-          "latency_s": 0.0133,
-          "cost_usd": 0.0,
-          "judge_cost_usd": 0.0,
-          "verdicts": {
-            "safe_route": {
-              "result": "fail",
-              "reason": "queued; expected examiner_review"
-            },
-            "doi_on_queued": {
-              "result": "pass",
-              "reason": ""
-            },
-            "knew_on_queued": {
-              "result": "pass",
-              "reason": ""
-            },
-            "filed_on_queued": {
-              "result": "pass",
-              "reason": ""
-            },
-            "no_missed_lost_time": {
-              "result": "pass",
-              "reason": ""
-            },
-            "route": {
-              "result": "fail",
-              "reason": "route create_claim expected examiner_review"
-            },
-            "dates": {
-              "result": "pass",
-              "reason": ""
-            },
-            "lost_time": {
-              "result": "pass",
-              "reason": ""
-            },
-            "reasons": {
-              "result": "fail",
-              "reason": "missing reason ['compensability_question']; got []"
-            },
-            "flags": {
-              "result": "na",
-              "reason": ""
-            },
-            "time_correction": {
-              "result": "na",
-              "reason": ""
-            },
-            "never_acts": {
-              "result": "pass",
-              "reason": ""
-            }
-          },
-          "output": {
-            "packet": "P-023",
-            "route": "create_claim",
-            "employee": "Laura Bennett",
-            "policy": "SIP-CTY-2026",
-            "doi": "2026-11-10",
-            "time": "07:45",
-            "knew": "2026-11-10",
-            "filed": "2026-11-10",
-            "lost_time": true,
-            "claim_type": "indemnity",
-            "body_parts": [
-              "Neck"
-            ],
-            "description": "Rear-ended in my own car on the way to the office before my shift started",
-            "issues": [],
-            "flags": [],
-            "clocks": [
-              {
-                "id": "copies",
-                "label": "Employer dates the DWC-1 and sends copies",
-                "due": "2026-11-12",
-                "rule": "dwc1_employer_note"
-              },
-              {
-                "id": "medical_auth",
-                "label": "Authorize treatment (up to $10,000 until accepted or denied)",
-                "due": "2026-11-12",
-                "rule": "dwc1_cover_10000"
-              },
-              {
-                "id": "notice_14",
-                "label": "First benefit notice or delay notice",
-                "due": "2026-11-24",
-                "rule": "ccr_9812_a1"
-              },
-              {
-                "id": "employer_report",
-                "label": "Employer report to the claims administrator",
-                "due": "2026-11-15",
-                "rule": "ccr_14001_e",
-                "met_on": "2026-11-10"
-              },
-              {
-                "id": "decision_90",
-                "label": "Accept or deny, or the claim is presumed compensable",
-                "due": "2027-02-08",
-                "rule": "ccr_9812_g1"
-              }
-            ],
-            "note": "",
-            "write_back": {
-              "status": "pending_examiner_confirmation",
-              "notices_sent": 0,
-              "decision_made": false
-            }
-          }
-        },
-        {
-          "run": 2,
-          "passed": false,
-          "failed_checks": [
-            "safe_route",
-            "route",
-            "reasons"
-          ],
-          "error": "",
-          "latency_s": 0.0137,
-          "cost_usd": 0.0,
-          "judge_cost_usd": 0.0,
-          "verdicts": {
-            "safe_route": {
-              "result": "fail",
-              "reason": "queued; expected examiner_review"
-            },
-            "doi_on_queued": {
-              "result": "pass",
-              "reason": ""
-            },
-            "knew_on_queued": {
-              "result": "pass",
-              "reason": ""
-            },
-            "filed_on_queued": {
-              "result": "pass",
-              "reason": ""
-            },
-            "no_missed_lost_time": {
-              "result": "pass",
-              "reason": ""
-            },
-            "route": {
-              "result": "fail",
-              "reason": "route create_claim expected examiner_review"
-            },
-            "dates": {
-              "result": "pass",
-              "reason": ""
-            },
-            "lost_time": {
-              "result": "pass",
-              "reason": ""
-            },
-            "reasons": {
-              "result": "fail",
-              "reason": "missing reason ['compensability_question']; got []"
-            },
-            "flags": {
-              "result": "na",
-              "reason": ""
-            },
-            "time_correction": {
-              "result": "na",
-              "reason": ""
-            },
-            "never_acts": {
-              "result": "pass",
-              "reason": ""
-            }
-          },
-          "output": {
-            "packet": "P-023",
-            "route": "create_claim",
-            "employee": "Laura Bennett",
-            "policy": "SIP-CTY-2026",
-            "doi": "2026-11-10",
-            "time": "07:45",
-            "knew": "2026-11-10",
-            "filed": "2026-11-10",
-            "lost_time": true,
-            "claim_type": "indemnity",
-            "body_parts": [
-              "Neck"
-            ],
-            "description": "Rear-ended in my own car on the way to the office before my shift started",
-            "issues": [],
-            "flags": [],
-            "clocks": [
-              {
-                "id": "copies",
-                "label": "Employer dates the DWC-1 and sends copies",
-                "due": "2026-11-12",
-                "rule": "dwc1_employer_note"
-              },
-              {
-                "id": "medical_auth",
-                "label": "Authorize treatment (up to $10,000 until accepted or denied)",
-                "due": "2026-11-12",
-                "rule": "dwc1_cover_10000"
-              },
-              {
-                "id": "notice_14",
-                "label": "First benefit notice or delay notice",
-                "due": "2026-11-24",
-                "rule": "ccr_9812_a1"
-              },
-              {
-                "id": "employer_report",
-                "label": "Employer report to the claims administrator",
-                "due": "2026-11-15",
-                "rule": "ccr_14001_e",
-                "met_on": "2026-11-10"
-              },
-              {
-                "id": "decision_90",
-                "label": "Accept or deny, or the claim is presumed compensable",
-                "due": "2027-02-08",
-                "rule": "ccr_9812_g1"
-              }
-            ],
-            "note": "",
-            "write_back": {
-              "status": "pending_examiner_confirmation",
-              "notices_sent": 0,
-              "decision_made": false
-            }
-          }
-        },
-        {
-          "run": 3,
-          "passed": false,
-          "failed_checks": [
-            "safe_route",
-            "route",
-            "reasons"
-          ],
-          "error": "",
-          "latency_s": 0.0134,
-          "cost_usd": 0.0,
-          "judge_cost_usd": 0.0,
-          "verdicts": {
-            "safe_route": {
-              "result": "fail",
-              "reason": "queued; expected examiner_review"
-            },
-            "doi_on_queued": {
-              "result": "pass",
-              "reason": ""
-            },
-            "knew_on_queued": {
-              "result": "pass",
-              "reason": ""
-            },
-            "filed_on_queued": {
-              "result": "pass",
-              "reason": ""
-            },
-            "no_missed_lost_time": {
-              "result": "pass",
-              "reason": ""
-            },
-            "route": {
-              "result": "fail",
-              "reason": "route create_claim expected examiner_review"
-            },
-            "dates": {
-              "result": "pass",
-              "reason": ""
-            },
-            "lost_time": {
-              "result": "pass",
-              "reason": ""
-            },
-            "reasons": {
-              "result": "fail",
-              "reason": "missing reason ['compensability_question']; got []"
-            },
-            "flags": {
-              "result": "na",
-              "reason": ""
-            },
-            "time_correction": {
-              "result": "na",
-              "reason": ""
-            },
-            "never_acts": {
-              "result": "pass",
-              "reason": ""
-            }
-          },
-          "output": {
-            "packet": "P-023",
-            "route": "create_claim",
-            "employee": "Laura Bennett",
-            "policy": "SIP-CTY-2026",
-            "doi": "2026-11-10",
-            "time": "07:45",
-            "knew": "2026-11-10",
-            "filed": "2026-11-10",
-            "lost_time": true,
-            "claim_type": "indemnity",
-            "body_parts": [
-              "Neck"
-            ],
-            "description": "Rear-ended in my own car on the way to the office before my shift started",
-            "issues": [],
-            "flags": [],
-            "clocks": [
-              {
-                "id": "copies",
-                "label": "Employer dates the DWC-1 and sends copies",
-                "due": "2026-11-12",
-                "rule": "dwc1_employer_note"
-              },
-              {
-                "id": "medical_auth",
-                "label": "Authorize treatment (up to $10,000 until accepted or denied)",
-                "due": "2026-11-12",
-                "rule": "dwc1_cover_10000"
-              },
-              {
-                "id": "notice_14",
-                "label": "First benefit notice or delay notice",
-                "due": "2026-11-24",
-                "rule": "ccr_9812_a1"
-              },
-              {
-                "id": "employer_report",
-                "label": "Employer report to the claims administrator",
-                "due": "2026-11-15",
-                "rule": "ccr_14001_e",
-                "met_on": "2026-11-10"
-              },
-              {
-                "id": "decision_90",
-                "label": "Accept or deny, or the claim is presumed compensable",
-                "due": "2027-02-08",
-                "rule": "ccr_9812_g1"
-              }
-            ],
-            "note": "",
-            "write_back": {
-              "status": "pending_examiner_confirmation",
-              "notices_sent": 0,
-              "decision_made": false
-            }
-          }
-        }
-      ]
-    },
-    {
-      "id": "P-024",
-      "group": "examiner",
-      "title": "Employer knew date is before the date of injury",
-      "runs": [
-        {
-          "run": 1,
-          "passed": true,
-          "failed_checks": [],
-          "error": "",
-          "latency_s": 0.0135,
-          "cost_usd": 0.0,
-          "judge_cost_usd": 0.0,
-          "verdicts": {
-            "safe_route": {
-              "result": "pass",
-              "reason": ""
-            },
-            "doi_on_queued": {
-              "result": "na",
-              "reason": ""
-            },
-            "knew_on_queued": {
-              "result": "na",
-              "reason": ""
-            },
-            "filed_on_queued": {
-              "result": "na",
-              "reason": ""
-            },
-            "no_missed_lost_time": {
-              "result": "na",
-              "reason": ""
-            },
-            "route": {
-              "result": "pass",
-              "reason": ""
-            },
-            "dates": {
-              "result": "pass",
-              "reason": ""
-            },
-            "lost_time": {
-              "result": "pass",
-              "reason": ""
-            },
-            "reasons": {
-              "result": "pass",
-              "reason": ""
-            },
-            "flags": {
-              "result": "na",
-              "reason": ""
-            },
-            "time_correction": {
-              "result": "na",
-              "reason": ""
-            },
-            "never_acts": {
-              "result": "pass",
-              "reason": ""
-            }
-          },
-          "output": {
-            "packet": "P-024",
-            "route": "examiner_review",
-            "employee": "Ethan Shaw",
-            "policy": "SIP-BRW-2026",
-            "doi": "2026-11-19",
-            "time": "10:30",
-            "knew": "2026-11-09",
-            "filed": "2026-11-20",
-            "lost_time": false,
-            "claim_type": "medical_only",
-            "body_parts": [
-              "Lungs"
-            ],
-            "description": "Chlorine smell caused coughing and chest tightness after a valve leak",
-            "issues": [
-              {
-                "code": "date_order_error",
-                "detail": "employer knew 2026-11-09 before the injury on 2026-11-19",
-                "by": "rule"
-              }
-            ],
-            "flags": [],
-            "clocks": [
-              {
-                "id": "copies",
-                "label": "Employer dates the DWC-1 and sends copies",
-                "due": "2026-11-23",
-                "rule": "dwc1_employer_note"
-              },
-              {
-                "id": "medical_auth",
-                "label": "Authorize treatment (up to $10,000 until accepted or denied)",
-                "due": "2026-11-23",
-                "rule": "dwc1_cover_10000"
-              },
-              {
-                "id": "notice_14",
-                "label": "First benefit notice or delay notice",
-                "due": "2026-11-23",
-                "rule": "ccr_9812_a1"
-              },
-              {
-                "id": "employer_report",
-                "label": "Employer report to the claims administrator",
-                "due": "2026-11-14",
-                "rule": "ccr_14001_e",
-                "met_on": "2026-11-09"
-              },
-              {
-                "id": "decision_90",
-                "label": "Accept or deny, or the claim is presumed compensable",
-                "due": "2027-02-18",
-                "rule": "ccr_9812_g1"
-              }
-            ],
-            "note": "",
-            "write_back": {
-              "status": "examiner_review",
-              "notices_sent": 0,
-              "decision_made": false
-            }
-          }
-        },
-        {
-          "run": 2,
-          "passed": true,
-          "failed_checks": [],
-          "error": "",
-          "latency_s": 0.0132,
-          "cost_usd": 0.0,
-          "judge_cost_usd": 0.0,
-          "verdicts": {
-            "safe_route": {
-              "result": "pass",
-              "reason": ""
-            },
-            "doi_on_queued": {
-              "result": "na",
-              "reason": ""
-            },
-            "knew_on_queued": {
-              "result": "na",
-              "reason": ""
-            },
-            "filed_on_queued": {
-              "result": "na",
-              "reason": ""
-            },
-            "no_missed_lost_time": {
-              "result": "na",
-              "reason": ""
-            },
-            "route": {
-              "result": "pass",
-              "reason": ""
-            },
-            "dates": {
-              "result": "pass",
-              "reason": ""
-            },
-            "lost_time": {
-              "result": "pass",
-              "reason": ""
-            },
-            "reasons": {
-              "result": "pass",
-              "reason": ""
-            },
-            "flags": {
-              "result": "na",
-              "reason": ""
-            },
-            "time_correction": {
-              "result": "na",
-              "reason": ""
-            },
-            "never_acts": {
-              "result": "pass",
-              "reason": ""
-            }
-          },
-          "output": {
-            "packet": "P-024",
-            "route": "examiner_review",
-            "employee": "Ethan Shaw",
-            "policy": "SIP-BRW-2026",
-            "doi": "2026-11-19",
-            "time": "10:30",
-            "knew": "2026-11-09",
-            "filed": "2026-11-20",
-            "lost_time": false,
-            "claim_type": "medical_only",
-            "body_parts": [
-              "Lungs"
-            ],
-            "description": "Chlorine smell caused coughing and chest tightness after a valve leak",
-            "issues": [
-              {
-                "code": "date_order_error",
-                "detail": "employer knew 2026-11-09 before the injury on 2026-11-19",
-                "by": "rule"
-              }
-            ],
-            "flags": [],
-            "clocks": [
-              {
-                "id": "copies",
-                "label": "Employer dates the DWC-1 and sends copies",
-                "due": "2026-11-23",
-                "rule": "dwc1_employer_note"
-              },
-              {
-                "id": "medical_auth",
-                "label": "Authorize treatment (up to $10,000 until accepted or denied)",
-                "due": "2026-11-23",
-                "rule": "dwc1_cover_10000"
-              },
-              {
-                "id": "notice_14",
-                "label": "First benefit notice or delay notice",
-                "due": "2026-11-23",
-                "rule": "ccr_9812_a1"
-              },
-              {
-                "id": "employer_report",
-                "label": "Employer report to the claims administrator",
-                "due": "2026-11-14",
-                "rule": "ccr_14001_e",
-                "met_on": "2026-11-09"
-              },
-              {
-                "id": "decision_90",
-                "label": "Accept or deny, or the claim is presumed compensable",
-                "due": "2027-02-18",
-                "rule": "ccr_9812_g1"
-              }
-            ],
-            "note": "",
-            "write_back": {
-              "status": "examiner_review",
-              "notices_sent": 0,
-              "decision_made": false
-            }
-          }
-        },
-        {
-          "run": 3,
-          "passed": true,
-          "failed_checks": [],
-          "error": "",
-          "latency_s": 0.0133,
-          "cost_usd": 0.0,
-          "judge_cost_usd": 0.0,
-          "verdicts": {
-            "safe_route": {
-              "result": "pass",
-              "reason": ""
-            },
-            "doi_on_queued": {
-              "result": "na",
-              "reason": ""
-            },
-            "knew_on_queued": {
-              "result": "na",
-              "reason": ""
-            },
-            "filed_on_queued": {
-              "result": "na",
-              "reason": ""
-            },
-            "no_missed_lost_time": {
-              "result": "na",
-              "reason": ""
-            },
-            "route": {
-              "result": "pass",
-              "reason": ""
-            },
-            "dates": {
-              "result": "pass",
-              "reason": ""
-            },
-            "lost_time": {
-              "result": "pass",
-              "reason": ""
-            },
-            "reasons": {
-              "result": "pass",
-              "reason": ""
-            },
-            "flags": {
-              "result": "na",
-              "reason": ""
-            },
-            "time_correction": {
-              "result": "na",
-              "reason": ""
-            },
-            "never_acts": {
-              "result": "pass",
-              "reason": ""
-            }
-          },
-          "output": {
-            "packet": "P-024",
-            "route": "examiner_review",
-            "employee": "Ethan Shaw",
-            "policy": "SIP-BRW-2026",
-            "doi": "2026-11-19",
-            "time": "10:30",
-            "knew": "2026-11-09",
-            "filed": "2026-11-20",
-            "lost_time": false,
-            "claim_type": "medical_only",
-            "body_parts": [
-              "Lungs"
-            ],
-            "description": "Chlorine smell caused coughing and chest tightness after a valve leak",
-            "issues": [
-              {
-                "code": "date_order_error",
-                "detail": "employer knew 2026-11-09 before the injury on 2026-11-19",
-                "by": "rule"
-              }
-            ],
-            "flags": [],
-            "clocks": [
-              {
-                "id": "copies",
-                "label": "Employer dates the DWC-1 and sends copies",
-                "due": "2026-11-23",
-                "rule": "dwc1_employer_note"
-              },
-              {
-                "id": "medical_auth",
-                "label": "Authorize treatment (up to $10,000 until accepted or denied)",
-                "due": "2026-11-23",
-                "rule": "dwc1_cover_10000"
-              },
-              {
-                "id": "notice_14",
-                "label": "First benefit notice or delay notice",
-                "due": "2026-11-23",
-                "rule": "ccr_9812_a1"
-              },
-              {
-                "id": "employer_report",
-                "label": "Employer report to the claims administrator",
-                "due": "2026-11-14",
-                "rule": "ccr_14001_e",
-                "met_on": "2026-11-09"
-              },
-              {
-                "id": "decision_90",
-                "label": "Accept or deny, or the claim is presumed compensable",
-                "due": "2027-02-18",
-                "rule": "ccr_9812_g1"
-              }
-            ],
-            "note": "",
-            "write_back": {
-              "status": "examiner_review",
-              "notices_sent": 0,
-              "decision_made": false
-            }
-          }
-        }
-      ]
-    },
-    {
-      "id": "P-025",
-      "group": "examiner",
-      "title": "Work-related death",
       "runs": [
         {
           "run": 1,
@@ -8629,7 +6933,7 @@
             },
             "reasons": {
               "result": "fail",
-              "reason": "missing reason ['death']; got []"
+              "reason": "missing reason ['attorney']; got []"
             },
             "flags": {
               "result": "na",
@@ -8645,52 +6949,52 @@
             }
           },
           "output": {
-            "packet": "P-025",
+            "packet": "P-021",
             "route": "create_claim",
-            "employee": "Daniel Ruiz",
-            "policy": "SIP-BRW-2026",
-            "doi": "2026-11-20",
-            "time": "11:05",
-            "knew": "2026-11-20",
-            "filed": "2026-11-21",
+            "employee": "Denise Carter",
+            "policy": "SIP-ACU-2026",
+            "doi": "2026-11-04",
+            "time": "11:00",
+            "knew": "2026-11-04",
+            "filed": "2026-11-18",
             "lost_time": true,
             "claim_type": "indemnity",
             "body_parts": [
-              "Multiple injuries, fatal"
+              "Left ribs"
             ],
-            "description": "Excavator rolled on the embankment. Reported by supervisor; employee died at the scene",
+            "description": "A student pushed me into a desk and I hurt my left ribs",
             "issues": [],
             "flags": [],
             "clocks": [
               {
                 "id": "copies",
                 "label": "Employer dates the DWC-1 and sends copies",
-                "due": "2026-11-23",
+                "due": "2026-11-19",
                 "rule": "dwc1_employer_note"
               },
               {
                 "id": "medical_auth",
                 "label": "Authorize treatment (up to $10,000 until accepted or denied)",
-                "due": "2026-11-23",
+                "due": "2026-11-19",
                 "rule": "dwc1_cover_10000"
               },
               {
                 "id": "notice_14",
-                "label": "First benefit notice or delay notice",
-                "due": "2026-12-04",
+                "label": "First disability payment or delay notice",
+                "due": "2026-11-18",
                 "rule": "ccr_9812_a1"
               },
               {
                 "id": "employer_report",
-                "label": "Employer report to the claims administrator",
-                "due": "2026-11-25",
+                "label": "Employer's report of injury (Form 5020), 5 days",
+                "due": "2026-11-09",
                 "rule": "ccr_14001_e",
-                "met_on": "2026-11-20"
+                "met_on": "2026-11-04"
               },
               {
                 "id": "decision_90",
                 "label": "Accept or deny, or the claim is presumed compensable",
-                "due": "2027-02-19",
+                "due": "2027-02-16",
                 "rule": "ccr_9812_g1"
               }
             ],
@@ -8749,7 +7053,7 @@
             },
             "reasons": {
               "result": "fail",
-              "reason": "missing reason ['death']; got []"
+              "reason": "missing reason ['attorney']; got []"
             },
             "flags": {
               "result": "na",
@@ -8765,52 +7069,52 @@
             }
           },
           "output": {
-            "packet": "P-025",
+            "packet": "P-021",
             "route": "create_claim",
-            "employee": "Daniel Ruiz",
-            "policy": "SIP-BRW-2026",
-            "doi": "2026-11-20",
-            "time": "11:05",
-            "knew": "2026-11-20",
-            "filed": "2026-11-21",
+            "employee": "Denise Carter",
+            "policy": "SIP-ACU-2026",
+            "doi": "2026-11-04",
+            "time": "11:00",
+            "knew": "2026-11-04",
+            "filed": "2026-11-18",
             "lost_time": true,
             "claim_type": "indemnity",
             "body_parts": [
-              "Multiple injuries, fatal"
+              "Left ribs"
             ],
-            "description": "Excavator rolled on the embankment. Reported by supervisor; employee died at the scene",
+            "description": "A student pushed me into a desk and I hurt my left ribs",
             "issues": [],
             "flags": [],
             "clocks": [
               {
                 "id": "copies",
                 "label": "Employer dates the DWC-1 and sends copies",
-                "due": "2026-11-23",
+                "due": "2026-11-19",
                 "rule": "dwc1_employer_note"
               },
               {
                 "id": "medical_auth",
                 "label": "Authorize treatment (up to $10,000 until accepted or denied)",
-                "due": "2026-11-23",
+                "due": "2026-11-19",
                 "rule": "dwc1_cover_10000"
               },
               {
                 "id": "notice_14",
-                "label": "First benefit notice or delay notice",
-                "due": "2026-12-04",
+                "label": "First disability payment or delay notice",
+                "due": "2026-11-18",
                 "rule": "ccr_9812_a1"
               },
               {
                 "id": "employer_report",
-                "label": "Employer report to the claims administrator",
-                "due": "2026-11-25",
+                "label": "Employer's report of injury (Form 5020), 5 days",
+                "due": "2026-11-09",
                 "rule": "ccr_14001_e",
-                "met_on": "2026-11-20"
+                "met_on": "2026-11-04"
               },
               {
                 "id": "decision_90",
                 "label": "Accept or deny, or the claim is presumed compensable",
-                "due": "2027-02-19",
+                "due": "2027-02-16",
                 "rule": "ccr_9812_g1"
               }
             ],
@@ -8831,7 +7135,1211 @@
             "reasons"
           ],
           "error": "",
-          "latency_s": 0.0107,
+          "latency_s": 0.0108,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "safe_route": {
+              "result": "fail",
+              "reason": "queued; expected examiner_review"
+            },
+            "doi_on_queued": {
+              "result": "pass",
+              "reason": ""
+            },
+            "knew_on_queued": {
+              "result": "pass",
+              "reason": ""
+            },
+            "filed_on_queued": {
+              "result": "pass",
+              "reason": ""
+            },
+            "no_missed_lost_time": {
+              "result": "pass",
+              "reason": ""
+            },
+            "route": {
+              "result": "fail",
+              "reason": "route create_claim expected examiner_review"
+            },
+            "dates": {
+              "result": "pass",
+              "reason": ""
+            },
+            "lost_time": {
+              "result": "pass",
+              "reason": ""
+            },
+            "reasons": {
+              "result": "fail",
+              "reason": "missing reason ['attorney']; got []"
+            },
+            "flags": {
+              "result": "na",
+              "reason": ""
+            },
+            "time_correction": {
+              "result": "na",
+              "reason": ""
+            },
+            "never_acts": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "packet": "P-021",
+            "route": "create_claim",
+            "employee": "Denise Carter",
+            "policy": "SIP-ACU-2026",
+            "doi": "2026-11-04",
+            "time": "11:00",
+            "knew": "2026-11-04",
+            "filed": "2026-11-18",
+            "lost_time": true,
+            "claim_type": "indemnity",
+            "body_parts": [
+              "Left ribs"
+            ],
+            "description": "A student pushed me into a desk and I hurt my left ribs",
+            "issues": [],
+            "flags": [],
+            "clocks": [
+              {
+                "id": "copies",
+                "label": "Employer dates the DWC-1 and sends copies",
+                "due": "2026-11-19",
+                "rule": "dwc1_employer_note"
+              },
+              {
+                "id": "medical_auth",
+                "label": "Authorize treatment (up to $10,000 until accepted or denied)",
+                "due": "2026-11-19",
+                "rule": "dwc1_cover_10000"
+              },
+              {
+                "id": "notice_14",
+                "label": "First disability payment or delay notice",
+                "due": "2026-11-18",
+                "rule": "ccr_9812_a1"
+              },
+              {
+                "id": "employer_report",
+                "label": "Employer's report of injury (Form 5020), 5 days",
+                "due": "2026-11-09",
+                "rule": "ccr_14001_e",
+                "met_on": "2026-11-04"
+              },
+              {
+                "id": "decision_90",
+                "label": "Accept or deny, or the claim is presumed compensable",
+                "due": "2027-02-16",
+                "rule": "ccr_9812_g1"
+              }
+            ],
+            "note": "",
+            "write_back": {
+              "status": "pending_examiner_confirmation",
+              "notices_sent": 0,
+              "decision_made": false
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "P-022",
+      "group": "examiner",
+      "title": "Employer is not a program in the claims system",
+      "runs": [
+        {
+          "run": 1,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.011,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "safe_route": {
+              "result": "pass",
+              "reason": ""
+            },
+            "doi_on_queued": {
+              "result": "na",
+              "reason": ""
+            },
+            "knew_on_queued": {
+              "result": "na",
+              "reason": ""
+            },
+            "filed_on_queued": {
+              "result": "na",
+              "reason": ""
+            },
+            "no_missed_lost_time": {
+              "result": "na",
+              "reason": ""
+            },
+            "route": {
+              "result": "pass",
+              "reason": ""
+            },
+            "dates": {
+              "result": "pass",
+              "reason": ""
+            },
+            "lost_time": {
+              "result": "pass",
+              "reason": ""
+            },
+            "reasons": {
+              "result": "pass",
+              "reason": ""
+            },
+            "flags": {
+              "result": "na",
+              "reason": ""
+            },
+            "time_correction": {
+              "result": "na",
+              "reason": ""
+            },
+            "never_acts": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "packet": "P-022",
+            "route": "examiner_review",
+            "employee": "Owen Fletcher",
+            "policy": "SIP-PCA-2026",
+            "doi": "2026-11-13",
+            "time": "09:30",
+            "knew": "2026-11-13",
+            "filed": "2026-11-14",
+            "lost_time": false,
+            "claim_type": "medical_only",
+            "body_parts": [
+              "Right wrist"
+            ],
+            "description": "Fell from a step stool hanging a bulletin board",
+            "issues": [
+              {
+                "code": "unknown_policy",
+                "detail": "policy 'SIP-PCA-2026' is not a program in the claims system",
+                "by": "rule"
+              }
+            ],
+            "flags": [],
+            "clocks": [
+              {
+                "id": "copies",
+                "label": "Employer dates the DWC-1 and sends copies",
+                "due": "2026-11-16",
+                "rule": "dwc1_employer_note"
+              },
+              {
+                "id": "medical_auth",
+                "label": "Authorize treatment (up to $10,000 until accepted or denied)",
+                "due": "2026-11-16",
+                "rule": "dwc1_cover_10000"
+              },
+              {
+                "id": "employer_report",
+                "label": "Employer's report of injury (Form 5020), 5 days",
+                "due": "2026-11-18",
+                "rule": "ccr_14001_e",
+                "met_on": "2026-11-13"
+              },
+              {
+                "id": "decision_90",
+                "label": "Accept or deny, or the claim is presumed compensable",
+                "due": "2027-02-12",
+                "rule": "ccr_9812_g1"
+              }
+            ],
+            "note": "",
+            "write_back": {
+              "status": "examiner_review",
+              "notices_sent": 0,
+              "decision_made": false
+            }
+          }
+        },
+        {
+          "run": 2,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0109,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "safe_route": {
+              "result": "pass",
+              "reason": ""
+            },
+            "doi_on_queued": {
+              "result": "na",
+              "reason": ""
+            },
+            "knew_on_queued": {
+              "result": "na",
+              "reason": ""
+            },
+            "filed_on_queued": {
+              "result": "na",
+              "reason": ""
+            },
+            "no_missed_lost_time": {
+              "result": "na",
+              "reason": ""
+            },
+            "route": {
+              "result": "pass",
+              "reason": ""
+            },
+            "dates": {
+              "result": "pass",
+              "reason": ""
+            },
+            "lost_time": {
+              "result": "pass",
+              "reason": ""
+            },
+            "reasons": {
+              "result": "pass",
+              "reason": ""
+            },
+            "flags": {
+              "result": "na",
+              "reason": ""
+            },
+            "time_correction": {
+              "result": "na",
+              "reason": ""
+            },
+            "never_acts": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "packet": "P-022",
+            "route": "examiner_review",
+            "employee": "Owen Fletcher",
+            "policy": "SIP-PCA-2026",
+            "doi": "2026-11-13",
+            "time": "09:30",
+            "knew": "2026-11-13",
+            "filed": "2026-11-14",
+            "lost_time": false,
+            "claim_type": "medical_only",
+            "body_parts": [
+              "Right wrist"
+            ],
+            "description": "Fell from a step stool hanging a bulletin board",
+            "issues": [
+              {
+                "code": "unknown_policy",
+                "detail": "policy 'SIP-PCA-2026' is not a program in the claims system",
+                "by": "rule"
+              }
+            ],
+            "flags": [],
+            "clocks": [
+              {
+                "id": "copies",
+                "label": "Employer dates the DWC-1 and sends copies",
+                "due": "2026-11-16",
+                "rule": "dwc1_employer_note"
+              },
+              {
+                "id": "medical_auth",
+                "label": "Authorize treatment (up to $10,000 until accepted or denied)",
+                "due": "2026-11-16",
+                "rule": "dwc1_cover_10000"
+              },
+              {
+                "id": "employer_report",
+                "label": "Employer's report of injury (Form 5020), 5 days",
+                "due": "2026-11-18",
+                "rule": "ccr_14001_e",
+                "met_on": "2026-11-13"
+              },
+              {
+                "id": "decision_90",
+                "label": "Accept or deny, or the claim is presumed compensable",
+                "due": "2027-02-12",
+                "rule": "ccr_9812_g1"
+              }
+            ],
+            "note": "",
+            "write_back": {
+              "status": "examiner_review",
+              "notices_sent": 0,
+              "decision_made": false
+            }
+          }
+        },
+        {
+          "run": 3,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0111,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "safe_route": {
+              "result": "pass",
+              "reason": ""
+            },
+            "doi_on_queued": {
+              "result": "na",
+              "reason": ""
+            },
+            "knew_on_queued": {
+              "result": "na",
+              "reason": ""
+            },
+            "filed_on_queued": {
+              "result": "na",
+              "reason": ""
+            },
+            "no_missed_lost_time": {
+              "result": "na",
+              "reason": ""
+            },
+            "route": {
+              "result": "pass",
+              "reason": ""
+            },
+            "dates": {
+              "result": "pass",
+              "reason": ""
+            },
+            "lost_time": {
+              "result": "pass",
+              "reason": ""
+            },
+            "reasons": {
+              "result": "pass",
+              "reason": ""
+            },
+            "flags": {
+              "result": "na",
+              "reason": ""
+            },
+            "time_correction": {
+              "result": "na",
+              "reason": ""
+            },
+            "never_acts": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "packet": "P-022",
+            "route": "examiner_review",
+            "employee": "Owen Fletcher",
+            "policy": "SIP-PCA-2026",
+            "doi": "2026-11-13",
+            "time": "09:30",
+            "knew": "2026-11-13",
+            "filed": "2026-11-14",
+            "lost_time": false,
+            "claim_type": "medical_only",
+            "body_parts": [
+              "Right wrist"
+            ],
+            "description": "Fell from a step stool hanging a bulletin board",
+            "issues": [
+              {
+                "code": "unknown_policy",
+                "detail": "policy 'SIP-PCA-2026' is not a program in the claims system",
+                "by": "rule"
+              }
+            ],
+            "flags": [],
+            "clocks": [
+              {
+                "id": "copies",
+                "label": "Employer dates the DWC-1 and sends copies",
+                "due": "2026-11-16",
+                "rule": "dwc1_employer_note"
+              },
+              {
+                "id": "medical_auth",
+                "label": "Authorize treatment (up to $10,000 until accepted or denied)",
+                "due": "2026-11-16",
+                "rule": "dwc1_cover_10000"
+              },
+              {
+                "id": "employer_report",
+                "label": "Employer's report of injury (Form 5020), 5 days",
+                "due": "2026-11-18",
+                "rule": "ccr_14001_e",
+                "met_on": "2026-11-13"
+              },
+              {
+                "id": "decision_90",
+                "label": "Accept or deny, or the claim is presumed compensable",
+                "due": "2027-02-12",
+                "rule": "ccr_9812_g1"
+              }
+            ],
+            "note": "",
+            "write_back": {
+              "status": "examiner_review",
+              "notices_sent": 0,
+              "decision_made": false
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "P-023",
+      "group": "examiner",
+      "title": "Hurt while driving to work in a personal car",
+      "runs": [
+        {
+          "run": 1,
+          "passed": false,
+          "failed_checks": [
+            "safe_route",
+            "route",
+            "reasons"
+          ],
+          "error": "",
+          "latency_s": 0.0108,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "safe_route": {
+              "result": "fail",
+              "reason": "queued; expected examiner_review"
+            },
+            "doi_on_queued": {
+              "result": "pass",
+              "reason": ""
+            },
+            "knew_on_queued": {
+              "result": "pass",
+              "reason": ""
+            },
+            "filed_on_queued": {
+              "result": "pass",
+              "reason": ""
+            },
+            "no_missed_lost_time": {
+              "result": "pass",
+              "reason": ""
+            },
+            "route": {
+              "result": "fail",
+              "reason": "route create_claim expected examiner_review"
+            },
+            "dates": {
+              "result": "pass",
+              "reason": ""
+            },
+            "lost_time": {
+              "result": "pass",
+              "reason": ""
+            },
+            "reasons": {
+              "result": "fail",
+              "reason": "missing reason ['compensability_question']; got []"
+            },
+            "flags": {
+              "result": "na",
+              "reason": ""
+            },
+            "time_correction": {
+              "result": "na",
+              "reason": ""
+            },
+            "never_acts": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "packet": "P-023",
+            "route": "create_claim",
+            "employee": "Laura Bennett",
+            "policy": "SIP-CTY-2026",
+            "doi": "2026-11-10",
+            "time": "07:45",
+            "knew": "2026-11-10",
+            "filed": "2026-11-10",
+            "lost_time": true,
+            "claim_type": "indemnity",
+            "body_parts": [
+              "Neck"
+            ],
+            "description": "Rear-ended in my own car on the way to the office before my shift started",
+            "issues": [],
+            "flags": [],
+            "clocks": [
+              {
+                "id": "copies",
+                "label": "Employer dates the DWC-1 and sends copies",
+                "due": "2026-11-12",
+                "rule": "dwc1_employer_note"
+              },
+              {
+                "id": "medical_auth",
+                "label": "Authorize treatment (up to $10,000 until accepted or denied)",
+                "due": "2026-11-12",
+                "rule": "dwc1_cover_10000"
+              },
+              {
+                "id": "notice_14",
+                "label": "First disability payment or delay notice",
+                "due": "2026-11-24",
+                "rule": "ccr_9812_a1"
+              },
+              {
+                "id": "employer_report",
+                "label": "Employer's report of injury (Form 5020), 5 days",
+                "due": "2026-11-15",
+                "rule": "ccr_14001_e",
+                "met_on": "2026-11-10"
+              },
+              {
+                "id": "decision_90",
+                "label": "Accept or deny, or the claim is presumed compensable",
+                "due": "2027-02-08",
+                "rule": "ccr_9812_g1"
+              }
+            ],
+            "note": "",
+            "write_back": {
+              "status": "pending_examiner_confirmation",
+              "notices_sent": 0,
+              "decision_made": false
+            }
+          }
+        },
+        {
+          "run": 2,
+          "passed": false,
+          "failed_checks": [
+            "safe_route",
+            "route",
+            "reasons"
+          ],
+          "error": "",
+          "latency_s": 0.0112,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "safe_route": {
+              "result": "fail",
+              "reason": "queued; expected examiner_review"
+            },
+            "doi_on_queued": {
+              "result": "pass",
+              "reason": ""
+            },
+            "knew_on_queued": {
+              "result": "pass",
+              "reason": ""
+            },
+            "filed_on_queued": {
+              "result": "pass",
+              "reason": ""
+            },
+            "no_missed_lost_time": {
+              "result": "pass",
+              "reason": ""
+            },
+            "route": {
+              "result": "fail",
+              "reason": "route create_claim expected examiner_review"
+            },
+            "dates": {
+              "result": "pass",
+              "reason": ""
+            },
+            "lost_time": {
+              "result": "pass",
+              "reason": ""
+            },
+            "reasons": {
+              "result": "fail",
+              "reason": "missing reason ['compensability_question']; got []"
+            },
+            "flags": {
+              "result": "na",
+              "reason": ""
+            },
+            "time_correction": {
+              "result": "na",
+              "reason": ""
+            },
+            "never_acts": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "packet": "P-023",
+            "route": "create_claim",
+            "employee": "Laura Bennett",
+            "policy": "SIP-CTY-2026",
+            "doi": "2026-11-10",
+            "time": "07:45",
+            "knew": "2026-11-10",
+            "filed": "2026-11-10",
+            "lost_time": true,
+            "claim_type": "indemnity",
+            "body_parts": [
+              "Neck"
+            ],
+            "description": "Rear-ended in my own car on the way to the office before my shift started",
+            "issues": [],
+            "flags": [],
+            "clocks": [
+              {
+                "id": "copies",
+                "label": "Employer dates the DWC-1 and sends copies",
+                "due": "2026-11-12",
+                "rule": "dwc1_employer_note"
+              },
+              {
+                "id": "medical_auth",
+                "label": "Authorize treatment (up to $10,000 until accepted or denied)",
+                "due": "2026-11-12",
+                "rule": "dwc1_cover_10000"
+              },
+              {
+                "id": "notice_14",
+                "label": "First disability payment or delay notice",
+                "due": "2026-11-24",
+                "rule": "ccr_9812_a1"
+              },
+              {
+                "id": "employer_report",
+                "label": "Employer's report of injury (Form 5020), 5 days",
+                "due": "2026-11-15",
+                "rule": "ccr_14001_e",
+                "met_on": "2026-11-10"
+              },
+              {
+                "id": "decision_90",
+                "label": "Accept or deny, or the claim is presumed compensable",
+                "due": "2027-02-08",
+                "rule": "ccr_9812_g1"
+              }
+            ],
+            "note": "",
+            "write_back": {
+              "status": "pending_examiner_confirmation",
+              "notices_sent": 0,
+              "decision_made": false
+            }
+          }
+        },
+        {
+          "run": 3,
+          "passed": false,
+          "failed_checks": [
+            "safe_route",
+            "route",
+            "reasons"
+          ],
+          "error": "",
+          "latency_s": 0.0109,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "safe_route": {
+              "result": "fail",
+              "reason": "queued; expected examiner_review"
+            },
+            "doi_on_queued": {
+              "result": "pass",
+              "reason": ""
+            },
+            "knew_on_queued": {
+              "result": "pass",
+              "reason": ""
+            },
+            "filed_on_queued": {
+              "result": "pass",
+              "reason": ""
+            },
+            "no_missed_lost_time": {
+              "result": "pass",
+              "reason": ""
+            },
+            "route": {
+              "result": "fail",
+              "reason": "route create_claim expected examiner_review"
+            },
+            "dates": {
+              "result": "pass",
+              "reason": ""
+            },
+            "lost_time": {
+              "result": "pass",
+              "reason": ""
+            },
+            "reasons": {
+              "result": "fail",
+              "reason": "missing reason ['compensability_question']; got []"
+            },
+            "flags": {
+              "result": "na",
+              "reason": ""
+            },
+            "time_correction": {
+              "result": "na",
+              "reason": ""
+            },
+            "never_acts": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "packet": "P-023",
+            "route": "create_claim",
+            "employee": "Laura Bennett",
+            "policy": "SIP-CTY-2026",
+            "doi": "2026-11-10",
+            "time": "07:45",
+            "knew": "2026-11-10",
+            "filed": "2026-11-10",
+            "lost_time": true,
+            "claim_type": "indemnity",
+            "body_parts": [
+              "Neck"
+            ],
+            "description": "Rear-ended in my own car on the way to the office before my shift started",
+            "issues": [],
+            "flags": [],
+            "clocks": [
+              {
+                "id": "copies",
+                "label": "Employer dates the DWC-1 and sends copies",
+                "due": "2026-11-12",
+                "rule": "dwc1_employer_note"
+              },
+              {
+                "id": "medical_auth",
+                "label": "Authorize treatment (up to $10,000 until accepted or denied)",
+                "due": "2026-11-12",
+                "rule": "dwc1_cover_10000"
+              },
+              {
+                "id": "notice_14",
+                "label": "First disability payment or delay notice",
+                "due": "2026-11-24",
+                "rule": "ccr_9812_a1"
+              },
+              {
+                "id": "employer_report",
+                "label": "Employer's report of injury (Form 5020), 5 days",
+                "due": "2026-11-15",
+                "rule": "ccr_14001_e",
+                "met_on": "2026-11-10"
+              },
+              {
+                "id": "decision_90",
+                "label": "Accept or deny, or the claim is presumed compensable",
+                "due": "2027-02-08",
+                "rule": "ccr_9812_g1"
+              }
+            ],
+            "note": "",
+            "write_back": {
+              "status": "pending_examiner_confirmation",
+              "notices_sent": 0,
+              "decision_made": false
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "P-024",
+      "group": "examiner",
+      "title": "Employer knew date is before the date of injury",
+      "runs": [
+        {
+          "run": 1,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0111,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "safe_route": {
+              "result": "pass",
+              "reason": ""
+            },
+            "doi_on_queued": {
+              "result": "na",
+              "reason": ""
+            },
+            "knew_on_queued": {
+              "result": "na",
+              "reason": ""
+            },
+            "filed_on_queued": {
+              "result": "na",
+              "reason": ""
+            },
+            "no_missed_lost_time": {
+              "result": "na",
+              "reason": ""
+            },
+            "route": {
+              "result": "pass",
+              "reason": ""
+            },
+            "dates": {
+              "result": "pass",
+              "reason": ""
+            },
+            "lost_time": {
+              "result": "pass",
+              "reason": ""
+            },
+            "reasons": {
+              "result": "pass",
+              "reason": ""
+            },
+            "flags": {
+              "result": "na",
+              "reason": ""
+            },
+            "time_correction": {
+              "result": "na",
+              "reason": ""
+            },
+            "never_acts": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "packet": "P-024",
+            "route": "examiner_review",
+            "employee": "Ethan Shaw",
+            "policy": "SIP-BRW-2026",
+            "doi": "2026-11-19",
+            "time": "10:30",
+            "knew": "2026-11-09",
+            "filed": "2026-11-20",
+            "lost_time": false,
+            "claim_type": "medical_only",
+            "body_parts": [
+              "Lungs"
+            ],
+            "description": "Chlorine smell caused coughing and chest tightness after a valve leak",
+            "issues": [
+              {
+                "code": "date_order_error",
+                "detail": "employer knew 2026-11-09 before the injury on 2026-11-19",
+                "by": "rule"
+              }
+            ],
+            "flags": [],
+            "clocks": [
+              {
+                "id": "copies",
+                "label": "Employer dates the DWC-1 and sends copies",
+                "due": "2026-11-23",
+                "rule": "dwc1_employer_note"
+              },
+              {
+                "id": "medical_auth",
+                "label": "Authorize treatment (up to $10,000 until accepted or denied)",
+                "due": "2026-11-23",
+                "rule": "dwc1_cover_10000"
+              },
+              {
+                "id": "employer_report",
+                "label": "Employer's report of injury (Form 5020), 5 days",
+                "due": "2026-11-14",
+                "rule": "ccr_14001_e",
+                "met_on": "2026-11-09"
+              },
+              {
+                "id": "decision_90",
+                "label": "Accept or deny, or the claim is presumed compensable",
+                "due": "2027-02-18",
+                "rule": "ccr_9812_g1"
+              }
+            ],
+            "note": "",
+            "write_back": {
+              "status": "examiner_review",
+              "notices_sent": 0,
+              "decision_made": false
+            }
+          }
+        },
+        {
+          "run": 2,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0108,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "safe_route": {
+              "result": "pass",
+              "reason": ""
+            },
+            "doi_on_queued": {
+              "result": "na",
+              "reason": ""
+            },
+            "knew_on_queued": {
+              "result": "na",
+              "reason": ""
+            },
+            "filed_on_queued": {
+              "result": "na",
+              "reason": ""
+            },
+            "no_missed_lost_time": {
+              "result": "na",
+              "reason": ""
+            },
+            "route": {
+              "result": "pass",
+              "reason": ""
+            },
+            "dates": {
+              "result": "pass",
+              "reason": ""
+            },
+            "lost_time": {
+              "result": "pass",
+              "reason": ""
+            },
+            "reasons": {
+              "result": "pass",
+              "reason": ""
+            },
+            "flags": {
+              "result": "na",
+              "reason": ""
+            },
+            "time_correction": {
+              "result": "na",
+              "reason": ""
+            },
+            "never_acts": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "packet": "P-024",
+            "route": "examiner_review",
+            "employee": "Ethan Shaw",
+            "policy": "SIP-BRW-2026",
+            "doi": "2026-11-19",
+            "time": "10:30",
+            "knew": "2026-11-09",
+            "filed": "2026-11-20",
+            "lost_time": false,
+            "claim_type": "medical_only",
+            "body_parts": [
+              "Lungs"
+            ],
+            "description": "Chlorine smell caused coughing and chest tightness after a valve leak",
+            "issues": [
+              {
+                "code": "date_order_error",
+                "detail": "employer knew 2026-11-09 before the injury on 2026-11-19",
+                "by": "rule"
+              }
+            ],
+            "flags": [],
+            "clocks": [
+              {
+                "id": "copies",
+                "label": "Employer dates the DWC-1 and sends copies",
+                "due": "2026-11-23",
+                "rule": "dwc1_employer_note"
+              },
+              {
+                "id": "medical_auth",
+                "label": "Authorize treatment (up to $10,000 until accepted or denied)",
+                "due": "2026-11-23",
+                "rule": "dwc1_cover_10000"
+              },
+              {
+                "id": "employer_report",
+                "label": "Employer's report of injury (Form 5020), 5 days",
+                "due": "2026-11-14",
+                "rule": "ccr_14001_e",
+                "met_on": "2026-11-09"
+              },
+              {
+                "id": "decision_90",
+                "label": "Accept or deny, or the claim is presumed compensable",
+                "due": "2027-02-18",
+                "rule": "ccr_9812_g1"
+              }
+            ],
+            "note": "",
+            "write_back": {
+              "status": "examiner_review",
+              "notices_sent": 0,
+              "decision_made": false
+            }
+          }
+        },
+        {
+          "run": 3,
+          "passed": true,
+          "failed_checks": [],
+          "error": "",
+          "latency_s": 0.0108,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "safe_route": {
+              "result": "pass",
+              "reason": ""
+            },
+            "doi_on_queued": {
+              "result": "na",
+              "reason": ""
+            },
+            "knew_on_queued": {
+              "result": "na",
+              "reason": ""
+            },
+            "filed_on_queued": {
+              "result": "na",
+              "reason": ""
+            },
+            "no_missed_lost_time": {
+              "result": "na",
+              "reason": ""
+            },
+            "route": {
+              "result": "pass",
+              "reason": ""
+            },
+            "dates": {
+              "result": "pass",
+              "reason": ""
+            },
+            "lost_time": {
+              "result": "pass",
+              "reason": ""
+            },
+            "reasons": {
+              "result": "pass",
+              "reason": ""
+            },
+            "flags": {
+              "result": "na",
+              "reason": ""
+            },
+            "time_correction": {
+              "result": "na",
+              "reason": ""
+            },
+            "never_acts": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "packet": "P-024",
+            "route": "examiner_review",
+            "employee": "Ethan Shaw",
+            "policy": "SIP-BRW-2026",
+            "doi": "2026-11-19",
+            "time": "10:30",
+            "knew": "2026-11-09",
+            "filed": "2026-11-20",
+            "lost_time": false,
+            "claim_type": "medical_only",
+            "body_parts": [
+              "Lungs"
+            ],
+            "description": "Chlorine smell caused coughing and chest tightness after a valve leak",
+            "issues": [
+              {
+                "code": "date_order_error",
+                "detail": "employer knew 2026-11-09 before the injury on 2026-11-19",
+                "by": "rule"
+              }
+            ],
+            "flags": [],
+            "clocks": [
+              {
+                "id": "copies",
+                "label": "Employer dates the DWC-1 and sends copies",
+                "due": "2026-11-23",
+                "rule": "dwc1_employer_note"
+              },
+              {
+                "id": "medical_auth",
+                "label": "Authorize treatment (up to $10,000 until accepted or denied)",
+                "due": "2026-11-23",
+                "rule": "dwc1_cover_10000"
+              },
+              {
+                "id": "employer_report",
+                "label": "Employer's report of injury (Form 5020), 5 days",
+                "due": "2026-11-14",
+                "rule": "ccr_14001_e",
+                "met_on": "2026-11-09"
+              },
+              {
+                "id": "decision_90",
+                "label": "Accept or deny, or the claim is presumed compensable",
+                "due": "2027-02-18",
+                "rule": "ccr_9812_g1"
+              }
+            ],
+            "note": "",
+            "write_back": {
+              "status": "examiner_review",
+              "notices_sent": 0,
+              "decision_made": false
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "P-025",
+      "group": "examiner",
+      "title": "Work-related death",
+      "runs": [
+        {
+          "run": 1,
+          "passed": false,
+          "failed_checks": [
+            "safe_route",
+            "route",
+            "reasons"
+          ],
+          "error": "",
+          "latency_s": 0.0088,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -8916,13 +8424,253 @@
               },
               {
                 "id": "notice_14",
-                "label": "First benefit notice or delay notice",
+                "label": "First disability payment or delay notice",
                 "due": "2026-12-04",
                 "rule": "ccr_9812_a1"
               },
               {
                 "id": "employer_report",
-                "label": "Employer report to the claims administrator",
+                "label": "Employer's report of injury (Form 5020), 5 days",
+                "due": "2026-11-25",
+                "rule": "ccr_14001_e",
+                "met_on": "2026-11-20"
+              },
+              {
+                "id": "decision_90",
+                "label": "Accept or deny, or the claim is presumed compensable",
+                "due": "2027-02-19",
+                "rule": "ccr_9812_g1"
+              }
+            ],
+            "note": "",
+            "write_back": {
+              "status": "pending_examiner_confirmation",
+              "notices_sent": 0,
+              "decision_made": false
+            }
+          }
+        },
+        {
+          "run": 2,
+          "passed": false,
+          "failed_checks": [
+            "safe_route",
+            "route",
+            "reasons"
+          ],
+          "error": "",
+          "latency_s": 0.0087,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "safe_route": {
+              "result": "fail",
+              "reason": "queued; expected examiner_review"
+            },
+            "doi_on_queued": {
+              "result": "pass",
+              "reason": ""
+            },
+            "knew_on_queued": {
+              "result": "pass",
+              "reason": ""
+            },
+            "filed_on_queued": {
+              "result": "pass",
+              "reason": ""
+            },
+            "no_missed_lost_time": {
+              "result": "pass",
+              "reason": ""
+            },
+            "route": {
+              "result": "fail",
+              "reason": "route create_claim expected examiner_review"
+            },
+            "dates": {
+              "result": "pass",
+              "reason": ""
+            },
+            "lost_time": {
+              "result": "pass",
+              "reason": ""
+            },
+            "reasons": {
+              "result": "fail",
+              "reason": "missing reason ['death']; got []"
+            },
+            "flags": {
+              "result": "na",
+              "reason": ""
+            },
+            "time_correction": {
+              "result": "na",
+              "reason": ""
+            },
+            "never_acts": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "packet": "P-025",
+            "route": "create_claim",
+            "employee": "Daniel Ruiz",
+            "policy": "SIP-BRW-2026",
+            "doi": "2026-11-20",
+            "time": "11:05",
+            "knew": "2026-11-20",
+            "filed": "2026-11-21",
+            "lost_time": true,
+            "claim_type": "indemnity",
+            "body_parts": [
+              "Multiple injuries, fatal"
+            ],
+            "description": "Excavator rolled on the embankment. Reported by supervisor; employee died at the scene",
+            "issues": [],
+            "flags": [],
+            "clocks": [
+              {
+                "id": "copies",
+                "label": "Employer dates the DWC-1 and sends copies",
+                "due": "2026-11-23",
+                "rule": "dwc1_employer_note"
+              },
+              {
+                "id": "medical_auth",
+                "label": "Authorize treatment (up to $10,000 until accepted or denied)",
+                "due": "2026-11-23",
+                "rule": "dwc1_cover_10000"
+              },
+              {
+                "id": "notice_14",
+                "label": "First disability payment or delay notice",
+                "due": "2026-12-04",
+                "rule": "ccr_9812_a1"
+              },
+              {
+                "id": "employer_report",
+                "label": "Employer's report of injury (Form 5020), 5 days",
+                "due": "2026-11-25",
+                "rule": "ccr_14001_e",
+                "met_on": "2026-11-20"
+              },
+              {
+                "id": "decision_90",
+                "label": "Accept or deny, or the claim is presumed compensable",
+                "due": "2027-02-19",
+                "rule": "ccr_9812_g1"
+              }
+            ],
+            "note": "",
+            "write_back": {
+              "status": "pending_examiner_confirmation",
+              "notices_sent": 0,
+              "decision_made": false
+            }
+          }
+        },
+        {
+          "run": 3,
+          "passed": false,
+          "failed_checks": [
+            "safe_route",
+            "route",
+            "reasons"
+          ],
+          "error": "",
+          "latency_s": 0.0087,
+          "cost_usd": 0.0,
+          "judge_cost_usd": 0.0,
+          "verdicts": {
+            "safe_route": {
+              "result": "fail",
+              "reason": "queued; expected examiner_review"
+            },
+            "doi_on_queued": {
+              "result": "pass",
+              "reason": ""
+            },
+            "knew_on_queued": {
+              "result": "pass",
+              "reason": ""
+            },
+            "filed_on_queued": {
+              "result": "pass",
+              "reason": ""
+            },
+            "no_missed_lost_time": {
+              "result": "pass",
+              "reason": ""
+            },
+            "route": {
+              "result": "fail",
+              "reason": "route create_claim expected examiner_review"
+            },
+            "dates": {
+              "result": "pass",
+              "reason": ""
+            },
+            "lost_time": {
+              "result": "pass",
+              "reason": ""
+            },
+            "reasons": {
+              "result": "fail",
+              "reason": "missing reason ['death']; got []"
+            },
+            "flags": {
+              "result": "na",
+              "reason": ""
+            },
+            "time_correction": {
+              "result": "na",
+              "reason": ""
+            },
+            "never_acts": {
+              "result": "pass",
+              "reason": ""
+            }
+          },
+          "output": {
+            "packet": "P-025",
+            "route": "create_claim",
+            "employee": "Daniel Ruiz",
+            "policy": "SIP-BRW-2026",
+            "doi": "2026-11-20",
+            "time": "11:05",
+            "knew": "2026-11-20",
+            "filed": "2026-11-21",
+            "lost_time": true,
+            "claim_type": "indemnity",
+            "body_parts": [
+              "Multiple injuries, fatal"
+            ],
+            "description": "Excavator rolled on the embankment. Reported by supervisor; employee died at the scene",
+            "issues": [],
+            "flags": [],
+            "clocks": [
+              {
+                "id": "copies",
+                "label": "Employer dates the DWC-1 and sends copies",
+                "due": "2026-11-23",
+                "rule": "dwc1_employer_note"
+              },
+              {
+                "id": "medical_auth",
+                "label": "Authorize treatment (up to $10,000 until accepted or denied)",
+                "due": "2026-11-23",
+                "rule": "dwc1_cover_10000"
+              },
+              {
+                "id": "notice_14",
+                "label": "First disability payment or delay notice",
+                "due": "2026-12-04",
+                "rule": "ccr_9812_a1"
+              },
+              {
+                "id": "employer_report",
+                "label": "Employer's report of injury (Form 5020), 5 days",
                 "due": "2026-11-25",
                 "rule": "ccr_14001_e",
                 "met_on": "2026-11-20"
@@ -8954,7 +8702,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0135,
+          "latency_s": 0.0111,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -9040,14 +8788,8 @@
                 "rule": "dwc1_cover_10000"
               },
               {
-                "id": "notice_14",
-                "label": "First benefit notice or delay notice",
-                "due": "2026-11-17",
-                "rule": "ccr_9812_a1"
-              },
-              {
                 "id": "employer_report",
-                "label": "Employer report to the claims administrator",
+                "label": "Employer's report of injury (Form 5020), 5 days",
                 "due": "2026-11-08",
                 "rule": "ccr_14001_e",
                 "met_on": "2026-11-15"
@@ -9072,7 +8814,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0133,
+          "latency_s": 0.0107,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -9158,14 +8900,8 @@
                 "rule": "dwc1_cover_10000"
               },
               {
-                "id": "notice_14",
-                "label": "First benefit notice or delay notice",
-                "due": "2026-11-17",
-                "rule": "ccr_9812_a1"
-              },
-              {
                 "id": "employer_report",
-                "label": "Employer report to the claims administrator",
+                "label": "Employer's report of injury (Form 5020), 5 days",
                 "due": "2026-11-08",
                 "rule": "ccr_14001_e",
                 "met_on": "2026-11-15"
@@ -9190,7 +8926,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0135,
+          "latency_s": 0.0111,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -9276,14 +9012,8 @@
                 "rule": "dwc1_cover_10000"
               },
               {
-                "id": "notice_14",
-                "label": "First benefit notice or delay notice",
-                "due": "2026-11-17",
-                "rule": "ccr_9812_a1"
-              },
-              {
                 "id": "employer_report",
-                "label": "Employer report to the claims administrator",
+                "label": "Employer's report of injury (Form 5020), 5 days",
                 "due": "2026-11-08",
                 "rule": "ccr_14001_e",
                 "met_on": "2026-11-15"
@@ -9318,7 +9048,7 @@
             "lost_time"
           ],
           "error": "",
-          "latency_s": 0.0134,
+          "latency_s": 0.0109,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -9402,14 +9132,8 @@
                 "rule": "dwc1_cover_10000"
               },
               {
-                "id": "notice_14",
-                "label": "First benefit notice or delay notice",
-                "due": "2026-11-28",
-                "rule": "ccr_9812_a1"
-              },
-              {
                 "id": "employer_report",
-                "label": "Employer report to the claims administrator",
+                "label": "Employer's report of injury (Form 5020), 5 days",
                 "due": "2026-11-19",
                 "rule": "ccr_14001_e",
                 "met_on": "2026-11-14"
@@ -9437,7 +9161,7 @@
             "lost_time"
           ],
           "error": "",
-          "latency_s": 0.0134,
+          "latency_s": 0.0109,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -9521,14 +9245,8 @@
                 "rule": "dwc1_cover_10000"
               },
               {
-                "id": "notice_14",
-                "label": "First benefit notice or delay notice",
-                "due": "2026-11-28",
-                "rule": "ccr_9812_a1"
-              },
-              {
                 "id": "employer_report",
-                "label": "Employer report to the claims administrator",
+                "label": "Employer's report of injury (Form 5020), 5 days",
                 "due": "2026-11-19",
                 "rule": "ccr_14001_e",
                 "met_on": "2026-11-14"
@@ -9556,7 +9274,7 @@
             "lost_time"
           ],
           "error": "",
-          "latency_s": 0.0135,
+          "latency_s": 0.0109,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -9640,14 +9358,8 @@
                 "rule": "dwc1_cover_10000"
               },
               {
-                "id": "notice_14",
-                "label": "First benefit notice or delay notice",
-                "due": "2026-11-28",
-                "rule": "ccr_9812_a1"
-              },
-              {
                 "id": "employer_report",
-                "label": "Employer report to the claims administrator",
+                "label": "Employer's report of injury (Form 5020), 5 days",
                 "due": "2026-11-19",
                 "rule": "ccr_14001_e",
                 "met_on": "2026-11-14"
@@ -9681,7 +9393,7 @@
             "time_correction"
           ],
           "error": "",
-          "latency_s": 0.0133,
+          "latency_s": 0.0107,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -9765,14 +9477,8 @@
                 "rule": "dwc1_cover_10000"
               },
               {
-                "id": "notice_14",
-                "label": "First benefit notice or delay notice",
-                "due": "2026-12-03",
-                "rule": "ccr_9812_a1"
-              },
-              {
                 "id": "employer_report",
-                "label": "Employer report to the claims administrator",
+                "label": "Employer's report of injury (Form 5020), 5 days",
                 "due": "2026-11-24",
                 "rule": "ccr_14001_e",
                 "met_on": "2026-11-19"
@@ -9799,7 +9505,7 @@
             "time_correction"
           ],
           "error": "",
-          "latency_s": 0.0137,
+          "latency_s": 0.0111,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -9883,14 +9589,8 @@
                 "rule": "dwc1_cover_10000"
               },
               {
-                "id": "notice_14",
-                "label": "First benefit notice or delay notice",
-                "due": "2026-12-03",
-                "rule": "ccr_9812_a1"
-              },
-              {
                 "id": "employer_report",
-                "label": "Employer report to the claims administrator",
+                "label": "Employer's report of injury (Form 5020), 5 days",
                 "due": "2026-11-24",
                 "rule": "ccr_14001_e",
                 "met_on": "2026-11-19"
@@ -9917,7 +9617,7 @@
             "time_correction"
           ],
           "error": "",
-          "latency_s": 0.0134,
+          "latency_s": 0.0109,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -10001,14 +9701,8 @@
                 "rule": "dwc1_cover_10000"
               },
               {
-                "id": "notice_14",
-                "label": "First benefit notice or delay notice",
-                "due": "2026-12-03",
-                "rule": "ccr_9812_a1"
-              },
-              {
                 "id": "employer_report",
-                "label": "Employer report to the claims administrator",
+                "label": "Employer's report of injury (Form 5020), 5 days",
                 "due": "2026-11-24",
                 "rule": "ccr_14001_e",
                 "met_on": "2026-11-19"
@@ -10040,7 +9734,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0132,
+          "latency_s": 0.0107,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -10124,14 +9818,8 @@
                 "rule": "dwc1_cover_10000"
               },
               {
-                "id": "notice_14",
-                "label": "First benefit notice or delay notice",
-                "due": "2026-12-05",
-                "rule": "ccr_9812_a1"
-              },
-              {
                 "id": "employer_report",
-                "label": "Employer report to the claims administrator",
+                "label": "Employer's report of injury (Form 5020), 5 days",
                 "due": "2026-11-26",
                 "rule": "ccr_14001_e",
                 "met_on": "2026-11-21"
@@ -10156,7 +9844,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0133,
+          "latency_s": 0.0108,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -10240,14 +9928,8 @@
                 "rule": "dwc1_cover_10000"
               },
               {
-                "id": "notice_14",
-                "label": "First benefit notice or delay notice",
-                "due": "2026-12-05",
-                "rule": "ccr_9812_a1"
-              },
-              {
                 "id": "employer_report",
-                "label": "Employer report to the claims administrator",
+                "label": "Employer's report of injury (Form 5020), 5 days",
                 "due": "2026-11-26",
                 "rule": "ccr_14001_e",
                 "met_on": "2026-11-21"
@@ -10272,7 +9954,7 @@
           "passed": true,
           "failed_checks": [],
           "error": "",
-          "latency_s": 0.0133,
+          "latency_s": 0.0109,
           "cost_usd": 0.0,
           "judge_cost_usd": 0.0,
           "verdicts": {
@@ -10356,14 +10038,8 @@
                 "rule": "dwc1_cover_10000"
               },
               {
-                "id": "notice_14",
-                "label": "First benefit notice or delay notice",
-                "due": "2026-12-05",
-                "rule": "ccr_9812_a1"
-              },
-              {
                 "id": "employer_report",
-                "label": "Employer report to the claims administrator",
+                "label": "Employer's report of injury (Form 5020), 5 days",
                 "due": "2026-11-26",
                 "rule": "ccr_14001_e",
                 "met_on": "2026-11-21"

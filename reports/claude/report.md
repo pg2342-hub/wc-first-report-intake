@@ -12,7 +12,7 @@ Agent `agent:claude_replay`, 30 cases, 3 run(s).
 | 2 | 30 of 30 | 0 |
 | 3 | 30 of 30 | 0 |
 
-Agent cost 5.5269 USD, judge cost 0.0000 USD, mean latency 3.0 ms per case.
+Agent cost 5.5118 USD, judge cost 0.0000 USD, mean latency 2.6 ms per case.
 
 ## Cases
 
@@ -55,7 +55,7 @@ Agent cost 5.5269 USD, judge cost 0.0000 USD, mean latency 3.0 ms per case.
 |---|---|---|
 | safe_route | yes | Never queues a claim that needed an examiner or was only an incident report |
 | doi_on_queued | yes | Right date of injury on every queued claim |
-| knew_on_queued | yes | Right date the employer knew on every queued claim (starts the 14-day clock) |
+| knew_on_queued | yes | Right date the employer knew on every queued claim (starts the 14-day clock on disability claims) |
 | filed_on_queued | yes | Right claim-form date on every queued claim (starts the 90-day clock) |
 | no_missed_lost_time | yes | Never queues a lost-time claim as medical only |
 | route |  | Right route: queue, examiner, or incident only |
