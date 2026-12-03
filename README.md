@@ -20,7 +20,7 @@ This build is a proof of concept for that intake step.
 | Claude (claude-opus-5-5), live | 30 of 30 | 30 of 30 | 30 of 30 | 0 | GO |
 | Template parser (fixed labels, same rules) | 19 of 30 | 19 of 30 | 19 of 30 | 5 per run | NO-GO |
 
-About $0.061 of model cost per packet at list price, about 9 seconds median per packet, 15 seconds at the slowest. The template parser queued four packets an examiner had to see (cumulative trauma, attorney, commute, death) and queued a lost-time claim as medical only.
+About $0.061 of model cost per packet at list price, about 10 seconds median per packet, 15 seconds at the slowest. The template parser queued four packets an examiner had to see (cumulative trauma, attorney, commute, death) and queued a lost-time claim as medical only.
 
 One honest note: the first live run scored 29 of 30. On the late-employer-report trap, Claude flagged that the email was dated before the employer report it carried. It was right: the test data dated each email by the claim form. The fix dates each email on or after its latest document (commit history shows it), and all three runs were recorded again.
 
