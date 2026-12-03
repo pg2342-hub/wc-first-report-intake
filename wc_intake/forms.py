@@ -240,7 +240,7 @@ def render_all(root: Path) -> list[dict]:
             else:
                 (d / f"{kind}.pdf").write_bytes(pdf)
                 files.append({"name": f"{kind}.pdf", "kind": kind, "type": "application/pdf"})
-        msg = email(p) | {"attachments": [f["name"] for f in files], "received_at": p.get("received") or p["knew"]}
+        msg = email(p) | {"attachments": [f["name"] for f in files], "received_at": max(v for v in (p.get("received"), p["knew"], p.get("report_date"), p.get("exam")) if v)}
         (d / "email.json").write_text(json.dumps(msg, indent=2), encoding="utf-8")
         made.append({"id": p["id"], "files": files})
     return made
