@@ -1,0 +1,13 @@
+{
+  "from": "hr.benefits@lindalehospi.example",
+  "to": "intake@tpa.example",
+  "subject": "New claim packet: Rosa Delgado",
+  "body": "Faxed packet for Rosa Delgado.",
+  "attachments": [
+    "dwc1_fax_p1.png",
+    "dwc1_fax_p2.png",
+    "f5020_fax_p1.png",
+    "f5021_fax_p1.png"
+  ],
+  "received_at": "2026-11-23"
+}

@@ -1,0 +1,10 @@
+{
+  "from": "risk.management@cityoffernha.example",
+  "to": "intake@tpa.example",
+  "subject": "New claim packet: Hannah Price",
+  "body": "FYI only: Hannah Price bumped her shin and saw urgent care. We gave her the DWC-1 on 11/20 but she has not returned it.",
+  "attachments": [
+    "f5020.pdf"
+  ],
+  "received_at": "2026-11-20"
+}

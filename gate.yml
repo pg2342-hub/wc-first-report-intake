@@ -1,0 +1,5 @@
+name: Claim intake go-live gate
+max_critical_failures: 0
+rules:
+  - name: all packets
+    min_pass: 27

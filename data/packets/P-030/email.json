@@ -1,0 +1,13 @@
+{
+  "from": "hr.benefits@aldercreekun.example",
+  "to": "intake@tpa.example",
+  "subject": "New claim packet: Teresa Morales",
+  "body": "Faxed pages for Teresa Morales.",
+  "attachments": [
+    "dwc1_fax_p1.png",
+    "dwc1_fax_p2.png",
+    "f5020_fax_p1.png",
+    "f5021_fax_p1.png"
+  ],
+  "received_at": "2026-11-19"
+}

@@ -1,0 +1,11 @@
+{
+  "from": "hr.benefits@bramwellvall.example",
+  "to": "intake@tpa.example",
+  "subject": "New claim packet: Daniel Ruiz",
+  "body": "This is the hardest email I have had to send. Daniel Ruiz was killed in the excavator rollover yesterday. His wife signed the claim form today. Our report is attached.",
+  "attachments": [
+    "dwc1.pdf",
+    "f5020.pdf"
+  ],
+  "received_at": "2026-11-21"
+}

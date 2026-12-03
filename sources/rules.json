@@ -1,0 +1,40 @@
+{
+  "checked_on": "2026-12-03",
+  "rules": {
+    "dwc1_employer_note": {
+      "url": "https://www.dir.ca.gov/dwc/forms/claimform2010.pdf",
+      "quote": "within one working day of receipt of the form from the employee",
+      "use": "The employer dates the DWC-1 and sends copies to the claims administrator and the employee."
+    },
+    "dwc1_cover_10000": {
+      "url": "https://www.dir.ca.gov/dwc/forms/claimform2010.pdf",
+      "quote": "Within one working day after you file a claim form, your employer shall authorize the provision of all treatment",
+      "use": "Treatment authorization, liable for up to $10,000 until the claim is accepted or rejected."
+    },
+    "ccr_9812_a1": {
+      "url": "https://www.law.cornell.edu/regulations/california/8-CCR-9812",
+      "quote": "sent no later than the 14th day after the employer's date of knowledge of injury and disability",
+      "use": "First temporary disability notice, or a delay notice within the same 14 days (9812(a)(2), (g))."
+    },
+    "ccr_9812_g1": {
+      "url": "https://www.law.cornell.edu/regulations/california/8-CCR-9812",
+      "quote": "presumed to be compensable if not denied within 90 days from the filing of the claim form",
+      "use": "The 90-day decision clock runs from the date the employer received the completed claim form."
+    },
+    "ccr_14001_e": {
+      "url": "https://www.law.cornell.edu/regulations/california/8-CCR-14001",
+      "quote": "within five days after such insured employer obtains knowledge of the injury, illness or death",
+      "use": "Employer's report (Form 5020). Lost time means a full day or shift beyond the date of injury (14001(a))."
+    },
+    "ccr_14001_a_lost_time": {
+      "url": "https://www.law.cornell.edu/regulations/california/8-CCR-14001",
+      "quote": "absence from work for a full day or shift beyond the date of the injury or illness",
+      "use": "Definition of lost time, used to label each packet medical only or indemnity."
+    },
+    "ccr_14003_a": {
+      "url": "https://www.law.cornell.edu/regulations/california/8-CCR-14003",
+      "quote": "within five days after initial examination",
+      "use": "Doctor's first report (Form 5021)."
+    }
+  }
+}

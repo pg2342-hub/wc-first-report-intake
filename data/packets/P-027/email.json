@@ -1,0 +1,12 @@
+{
+  "from": "hr.benefits@lindalehospi.example",
+  "to": "intake@tpa.example",
+  "subject": "New claim packet: Jamal Washington",
+  "body": "Packet for Jamal Washington. He worked his next shift so we put no lost time.",
+  "attachments": [
+    "dwc1.pdf",
+    "f5020.pdf",
+    "f5021.pdf"
+  ],
+  "received_at": "2026-11-16"
+}

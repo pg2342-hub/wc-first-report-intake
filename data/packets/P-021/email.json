@@ -1,0 +1,12 @@
+{
+  "from": "hr.benefits@aldercreekun.example",
+  "to": "intake@tpa.example",
+  "subject": "New claim packet: Denise Carter",
+  "body": "Denise Carter's signed claim form came back today with a letter of representation from her attorney, which I have attached as well.",
+  "attachments": [
+    "dwc1.pdf",
+    "f5020.pdf",
+    "f5021.pdf"
+  ],
+  "received_at": "2026-11-18"
+}

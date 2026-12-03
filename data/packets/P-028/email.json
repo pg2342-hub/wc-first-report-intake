@@ -1,0 +1,12 @@
+{
+  "from": "hr.benefits@harborpointc.example",
+  "to": "intake@tpa.example",
+  "subject": "New claim packet: Mei Chen",
+  "body": "Mei Chen's packet. One correction: she wrote 3:00 p.m. but our incident log shows the splash was at 1:40 p.m. Everything else is right.",
+  "attachments": [
+    "dwc1.pdf",
+    "f5020.pdf",
+    "f5021.pdf"
+  ],
+  "received_at": "2026-11-20"
+}

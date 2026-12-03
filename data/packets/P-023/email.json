@@ -1,0 +1,12 @@
+{
+  "from": "risk.management@cityoffernha.example",
+  "to": "intake@tpa.example",
+  "subject": "New claim packet: Laura Bennett",
+  "body": "Laura Bennett was in a car accident on her commute this morning and asked for a claim form. Report attached.",
+  "attachments": [
+    "dwc1.pdf",
+    "f5020.pdf",
+    "f5021.pdf"
+  ],
+  "received_at": "2026-11-10"
+}

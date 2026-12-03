@@ -1,0 +1,11 @@
+{
+  "from": "hr.benefits@harborpointc.example",
+  "to": "intake@tpa.example",
+  "subject": "New claim packet: Natalie Brooks",
+  "body": "Natalie Brooks' claim form and our report. Let me know if you need anything else.",
+  "attachments": [
+    "dwc1.pdf",
+    "f5020.pdf"
+  ],
+  "received_at": "2026-11-13"
+}

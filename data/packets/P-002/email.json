@@ -1,0 +1,12 @@
+{
+  "from": "hr.benefits@aldercreekun.example",
+  "to": "intake@tpa.example",
+  "subject": "New claim packet: Darnell Hughes",
+  "body": "Claim packet for Darnell Hughes. He was off 11/5 and 11/6 and returned 11/7 on restrictions.",
+  "attachments": [
+    "dwc1.pdf",
+    "f5020.pdf",
+    "f5021.pdf"
+  ],
+  "received_at": "2026-11-05"
+}

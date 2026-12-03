@@ -1,0 +1,12 @@
+{
+  "from": "hr.benefits@harborpointc.example",
+  "to": "intake@tpa.example",
+  "subject": "New claim packet: Elaine Whitford",
+  "body": "Elaine Whitford reported her fall the next morning. Packet attached; she is off this week.",
+  "attachments": [
+    "dwc1.pdf",
+    "f5020.pdf",
+    "f5021.pdf"
+  ],
+  "received_at": "2026-11-18"
+}

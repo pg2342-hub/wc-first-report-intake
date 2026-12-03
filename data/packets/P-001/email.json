@@ -1,0 +1,12 @@
+{
+  "from": "hr.benefits@aldercreekun.example",
+  "to": "intake@tpa.example",
+  "subject": "New claim packet: Marisol Ortega",
+  "body": "Attached are the DWC-1 and employer report for Marisol Ortega. She saw the clinic the same day and is back on modified duty.",
+  "attachments": [
+    "dwc1.pdf",
+    "f5020.pdf",
+    "f5021.pdf"
+  ],
+  "received_at": "2026-11-03"
+}
